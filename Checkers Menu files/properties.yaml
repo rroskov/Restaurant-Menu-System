@@ -1,0 +1,310 @@
+properties:
+  - name: Ingredient Modifiers
+    type: "enum"
+    values:
+      - Only # Just
+      - Add # 1. A lot of an ingredient, could also mean another unit of
+      # - Another # 1. Another unit an ingredient - fits mostly for "dip cup" or patty
+      - Light # Little
+      - 'No' #Remove
+      - On the Side
+      - Extra
+    alias_to_value:
+      Extra: Add
+
+  - name: Double/Triple Patty
+    type: "enum"
+    is_inherited: true
+    values:
+      - Double
+      - Triple
+
+  - name: Single/Double Patty
+    type: "enum"
+    is_inherited: true
+    values:
+      - Single
+      - Double
+
+  - name: V/S/M/L/XL Size # size of fries items
+    type: "enum"
+    values:
+      - Value
+      - Small # Regular
+      - Medium
+      - Large
+      - Extra Large
+      - Regular
+    is_inherited: true
+
+  - name: S/M/L Size # Size of combos, etc. (Shakes use a specific property now)
+    type: "enum"
+    values:
+      - Small # Regular
+      - Medium
+      - Large
+      - Regular
+    is_inherited: true
+
+  - name: Milkshake Size # Size of shakes (includes XL)
+    type: "enum"
+    values:
+      - Small # Regular
+      - Medium
+      - Large
+      - Extra Large
+      - Regular
+    is_inherited: true
+
+  - name: S/L Size # Size of slushies, water (cup) and specific fries items
+    type: "enum"
+    values:
+      - Small
+      - Regular
+      - Large
+    is_inherited: true
+
+  - name: V/S/M/L Size # Used for drinks. Regular drinks can't have value size except those in kid's meal and $5 deals
+    type: "enum"
+    values:
+      - Value
+      - Small
+      - Medium
+      - Large
+      - regular
+    is_inherited: true
+
+  - name: Tea Flavor
+    type: "enum"
+    values:
+      - Sweet
+      # Gold Peak = Sweet
+      - Unsweet
+      - Half sweet half unsweet
+      - Half Lemonade
+      - Raspberry
+
+  - name: Wing Quantity
+    type: "enum"
+    values:
+      - '5'
+      - '10'
+      - '20'
+      - small # TODO: exclude this option from the system missing slot question by setting a flag
+      - large # TODO: exclude this option from the system missing slot question by setting a flag
+    alias_to_value:
+      small: '5'
+      large: '20'
+
+  - name: Wing Flavor
+    type: "enum"
+    min_number_of_values: 1
+    max_number_of_values: 3
+    values:  
+      - Plain flavor
+      - Buffalo  # not an actual flavor, variant for Medium Buffalo
+      - Hot  # not an actual flavor, virtual value for one of the buffalo sauces
+      - Medium Buffalo
+     # Mild Buffalo = Medium Buffalo
+      - Angry Buffalo
+     # Hot Buffalo = Angry Buffalo
+      - Lemon Pepper
+      - Garlic Parmesan
+      - Barbecue # not an actual flavor, variant for Sweet and Smoky barbecue
+      - Sweet and Smoky barbecue
+      - Barbecue Dry Rub
+      - Honey Bourbon Barbecue Wing Flavor
+      - Stinging Honey Garlic
+
+
+  - name: Is Classic
+    type: "enum"
+    values:
+      - classic
+    min_number_of_values: 0
+
+  - name: Is Regular
+    type: "enum"
+    values:
+      - regular
+    min_number_of_values: 0
+
+  - name: Shake Flavor
+    type: "enum"
+    min_number_of_values: 1
+    max_number_of_values: 3
+    values:
+      - Banana
+      - Vanilla
+      - Choco
+      - Strawberry
+      - Butter Pecan
+      - Bubblegum
+      - Blueberry
+      - Mango
+      - Mint
+      - Mocha
+#     - Oreo # Not available
+#     - Pineapple # Not available
+
+  - name: Slushie Flavor
+    type: "enum"
+    values:
+      - Fruit Punch Flavor
+      - Blue Raspberry
+      - Watermelon
+      - Big Surf
+      - Strawberry
+      - Mango
+      - Ghostbusters Boo Raspberry
+      - Ghostbusters Slimer's Green Apple
+      - Orange Sweet Creamery
+      - Strawberry Sweet Creamery
+      - Red and Blue Nerds
+      - Orange and Blue Nerds
+      - Nerds Layered
+      - Peach
+      - Pina colada
+      - Strawberry pina colada
+
+  - name: Fanta Slushie Flavor
+    type: "enum"
+    values:
+      - Fruit Punch Flavor
+      - Blue Raspberry
+      - Watermelon
+      - Big Surf
+
+  - name: Fruity Freeze Slushie Flavor
+    type: "enum"
+    values:
+      - Strawberry
+      - Mango
+      - Peach
+
+  - name: Pina Colada Slushie Flavor
+    type: "enum"
+    values:
+      - Strawberry
+    min_number_of_values: 0
+
+  - name: Tender Quantity
+    type: "enum"
+    values:
+      - '3'
+      - '5'
+      - '8'
+      - small # small is invalid property value, and should be removed by the order fixer
+      - large # TODO: exclude this option from the system missing slot question by setting a flag
+    alias_to_value:
+      large: '8'
+
+  - name: Chicken Box Size
+    type: "enum"
+    values:
+      - Regular
+      - Quarter Pound # same as the regular # TODO: exclude this option from the system missing slot question by setting a flag
+      - Half Pound
+      - One Pound
+      - small # TODO: exclude this option from the system missing slot question by setting a flag
+      - large # TODO: exclude this option from the system missing slot question by setting a flag
+      - Party Box
+    alias_to_value:
+      Small: Regular
+      Quarter Pound: Regular
+      Large: Half Pound
+      Party Box: One Pound
+
+  - name: Ice Cream Flavor
+    type: "enum"
+    values:
+      - Vanilla
+      - Strawberry
+      - Choco
+      - Swirl
+      - Strawberry swirl
+      - Choco swirl
+      # Twist = Mix = Swirl
+      - Plain flavor # this is equal to vanilla
+    alias_to_value:
+      Plain flavor: Vanilla
+
+  - name: Ice Cream Container
+    type: "enum"
+    values:
+      - Cup
+      - Cone
+      - Cone in a Cup # TODO: exclude this option from the system missing slot question by setting a flag
+
+  - name: Water Container
+    type: "enum"
+    values:
+      - Cup
+      - Bottle
+
+  - name: Monsterella Piece Quantity
+    type: "enum"
+    values:
+      - '4'
+      - '6'
+      - '8' # 2 orders of the 4 pieces
+      - '12' # 2 orders of the 6 pieces
+      - small # TODO: exclude this option from the system missing slot question by setting a flag
+      - large # TODO: exclude this option from the system missing slot question by setting a flag
+    alias_to_value:
+      small: '4'
+      large: '12'
+
+  - name: Chili Dog Quantity
+    type: "enum"
+    values:
+      - "1"
+      - "2"
+
+  - name: Tenders Style
+    type: "enum"
+    values:
+     - Classic
+     - Fry seasoned # same as classic
+     - Regular # same as classic
+     - Buffalo
+    alias_to_value:
+      Fry seasoned: Classic
+      Regular: Classic
+
+  - name: Fanta Flavor
+    type: "enum"
+    values:
+      - Cherry
+      - Grape
+      - Orange
+      - Raspberry
+      - Strawberry
+      - fruit punch flavor # unavailable
+      - apple # unavailable
+
+  - name: Soda Flavor
+    type: "enum"
+    values:
+      - Cherry
+      - Grape
+      - Orange
+      - Raspberry
+      - Strawberry
+      - fruit punch flavor # unavailable
+      - apple # unavailable
+
+
+  - name: Sauced Chicken Bites Flavor
+    type: "enum"
+    values:
+      - Barbecue
+      - Medium Buffalo
+      - Angry Buffalo
+      - Garlic Parmesan
+
+  - name: Chicken Patty Type
+    type: "enum"
+    values:
+      - Crispy
+      - Grilled

@@ -1,0 +1,224 @@
+ingredient_templates:
+  - name: ingredient inside item template
+    properties:
+      - name: Ingredient Modifiers
+
+  - name: dippings template
+    properties:
+      - name: Ingredient Modifiers
+    solo_permitted: true # takes effect only in the validation script. Not supported in the simulation.
+
+  - name: ingredient that dont exist in item template # remove the "no" option
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+        - type: "exclusive"
+          values:
+            - Only # Just
+            - Add
+            - Extra
+            - Light # Little
+            - On the Side
+
+  - name: bun type template
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - 'No'
+              - Only
+
+ingredients:
+  - name: Everything
+  - name: Cut in half
+  - name: Plain
+  - name: Separate Bag
+  - name: Well done
+  - name: Condiments
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+        - type: "exclusive"
+          values:
+            - light
+            - 'no'
+
+  - name: sauce # Virtual item, enables the user to ask for "no/light/extra sauce"
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "excludes"
+            values:
+              - only
+  - name: Ketchup Packets
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "excludes"
+            values:
+              - light
+              - 'no'
+  - name: Fries ingredient # limited to readable names: "fries on the burger/sandwich"
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - Add
+              - Extra
+              - Only
+
+  - name: Fry Seasoned Onion Petals Ingredient
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - 'No'
+              - Light
+              - Only
+              - On the Side
+  - name: Energy Shot
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - Add
+              - Extra
+              - 'No'
+  - name: Patty
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+        - type: "exclusive"
+          values:
+            - Only # Just
+            - Add # Extra
+            - Extra
+            - On the Side
+            - 'No'
+
+  - name: Chicken Patty
+
+  #  - name: Cajun seasoning # unavailable item. synonym of chicken seasoning
+  - name: Ice
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+            - 'No'
+            - Light
+            - Add
+            - Extra
+
+  - with_template: ingredient that dont exist in item template
+    ingredients:
+      - name: Relish # unavailable item
+      - name: Burnt Ends
+
+  - with_template: ingredient inside item template
+    ingredients:
+      - name: Egg
+      - name: Cheese # American Cheese = Cheese
+      - name: Chili
+      - name: Bacon
+      - name: Tomato
+      - name: Lettuce
+      - name: Shredded Lettuce
+      - name: Onions
+        is_free_add_on: true
+      - name: Pickles
+        is_free_add_on: true
+      - name: Salt
+      - name: Olives
+      - name: Swiss Cheese
+      - name: Jalapenos
+        # White Cheese = Swiss Cheese
+      - name: Bacon Chips # synonym: Bacon Crumbles
+      - name: Onion Tanglers
+      - name: Grilled Onions
+      - name: Fried Mushrooms
+      - name: Bacon Jam
+      - name: Pepper Jacked Cheese
+      - name: Shredded Cheddar Cheese
+      - name: Philly Steak
+      - name: Brisket
+      - name: Coleslaw
+      #    - name: Philly Steak # will be added in the future if needed
+# Sauces
+      - name: Ketchup
+        is_free_add_on: true
+      - name: Mayo
+        is_free_add_on: true
+      - name: Peppercorn Mayo
+      - name: Mustard
+        is_free_add_on: true
+      - name: Tartar Sauce
+      - name: Squawk Sauce
+      - name: Bacon Brewhouse Sauce
+      - name: Mushroom Sauce
+      - name: Sweet and Smoky barbecue Sauce
+      - name: Maple Whiskey Sauce
+      - name: A1 Steak Sauce
+      - name: Medium Buffalo Sauce
+      - name: Angry Buffalo Sauce
+      - name: Lemon Pepper Sauce
+      - name: Garlic Parmesan Sauce
+      - name: Cholula Chipotle Hot Sauce
+      - name: Sweet Onion Sauce
+      - name: Honey Bourbon Barbecue Sauce
+      - name: Stinging Honey Garlic Sauce
+# Desert toppings / ingredients
+      - name: Cheesecake Ingredient
+      - name: Golden Graham
+      - name: Powder Sugar
+      - name: Cinnamon
+      - name: Strawberry Ingredient
+        solo_permitted: true
+      - name: Caramel Ingredient
+        solo_permitted: true
+      - name: Fudge Ingredient
+        solo_permitted: true
+      - name: Cherry Ingredient
+      - name: Choco Ingredient # probably is fudge - but didn't want to create a general synonym
+      - name: Whipped Cream
+      - name: Mango Topping
+      - name: Vegetables # Virtual item, enables the user to ask for "no vegetables"
+        is_virtual: true
+
+  - with_template: dippings template
+    ingredients:
+      - name: barbecue Sauce
+      - name: Ranch Sauce
+      - name: Honey Mustard Sauce
+      - name: Sweet and Sour Sauce
+      - name: Buffalo Sauce
+      - name: Marinara Sauce
+      - name: Cheese Sauce
+      - name: Blue Cheese Sauce
+      - name: Hot Sauce
+        # A special case of a virtual item - resolved into 'Buffalo Sauce' and not by querying the user.
+        # If in the future we will have another type of hot sauce, we will need to query the user to resolve the ambiguity.
+        is_virtual: true
+      - name: Secret Sauce
+
+
+  - with_template: bun type template
+    ingredients:
+#    - name: Wheat Bun # Doesn't exist in the current menu
+    - name: Premium Bun # without sesame seeds
+    - name: Classic Bun # with sesame seeds
+    - name: Cheddar Bun # chedda burgers event modifier
+    - name: Sourdough Bun # sourdough burgers event
+    - name: Bottom Buns # Use two bottom buns for the sandwich
+    - name: Bun
+      # A special case of a virtual item - resolved into one of the bun types according to the context and not by querying the user.
+      is_virtual: true
+    - name: Texas Toast # for cheesy sandwiches
+    - name: Pretzel Bun
+    - name: Garlic Texas Toast
+    # - name: Tortilla # commented out since it can't be replaced and we still need to find a case where the user refers to it
+

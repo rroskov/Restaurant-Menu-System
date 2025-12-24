@@ -1,0 +1,162 @@
+ingredient_templates:
+  - name: ingredient inside item template
+    properties:
+      - name: Ingredient Modifier
+
+  - name: ingredient inside item in quantity template
+    properties:
+      - name: Ingredient Modifier
+      - name: Ingredient Quantity
+    default_properties:
+      - name: Ingredient Quantity
+        value: '1'
+
+  - name: dippings template
+    properties:
+      - name: Ingredient Modifier
+    solo_permitted: true # takes effect only in the validation script. Not supported in the simulation.
+
+  - name: protein modifier template
+    properties:
+      - name: Ingredient Modifier
+        constraints:
+          - type: "excludes"
+            values:
+            - Light
+    solo_permitted: true
+
+  - name: solo ingredient in item template
+    properties:
+      - name: Ingredient Modifier
+        constraints:
+          - type: "excludes"
+            values:
+            - only
+
+ingredients:
+  - name: Plain
+  - name: Bun
+  - name: Spicy # used when user asks for spicy chicken sandwich or biscuit
+  - name: Made Fresh 
+  - name: Make It A Club # Adds Bacon and Cheese
+  - name: Make It A BLT # Adds Bacon Lettuce Tomato
+  - name: Make It A Deluxe # Adds Lettuce and Tomato
+  - name: Biscuit # used to both order stand alone biscuits and to modify sandwiches that come on a bun to be on a biscuit
+    properties:
+      - name: Biscuit Type
+      - name: Biscuit Quantity
+    solo_permitted: true
+
+  - name: Ice
+    properties:
+      - name: Ingredient Modifier
+        constraints:
+          - type: "exclusive"
+            values:
+            - 'No'
+            - Light
+            - Extra
+
+  - with_template: solo ingredient in item template
+    ingredients:  
+      - name: sauce # Virtual item, enables the user to ask for "no/light/extra/add/on the side sauce"
+      - name: Whipped Cream
+
+  - with_template: ingredient inside item template
+    ingredients:
+      - name: Butter
+      - name: Cheddar Slice
+      - name: Croutons
+      - name: Shredded Cheese
+      - name: Shredded Parmesan Cheese
+      - name: White Cheese
+        is_dont_carry: True      
+      - name: Bo Seasoning
+      - name: Rice
+# Veggies
+      - name: Beans Ingredient
+      - name: Cucumbers
+      - name: Crispy Onions
+      - name: Grape Tomatoes
+      - name: Onions
+# Sauces
+      - name: Ketchup
+      - name: Mayo
+      - name: Mustard
+      - name: Gravy Ingredient
+        properties:
+          - name: Gravy Type
+            value: White
+      - name: Hot Sauce
+      - name: Carolina Gold
+      - name: Bo Berry Honey Glaze
+# Dressings
+      - name: Balsamic
+#      - name: Cajun Gravy # confirming if available in Xenial
+      - name: Honey Dijon
+# Desert toppings / ingredients
+      - name: Icing
+      - name: Cinnamon Toast Crunch Cereal
+
+  - with_template: ingredient inside item in quantity template
+    ingredients:
+# Desert toppings / ingredients
+      - name: Honey
+      - name: Strawberry Jelly
+      - name: Grape Jelly
+      - name: Jelly # virtual item
+        is_virtual: True
+
+# Drinks
+      - name: Lemon
+      - name: Creamer
+      - name: Half and Half # another brand of creamer
+      - name: Splenda
+      - name: Sweetener
+      - name: Sugar
+      - name: French Vanilla Creamer
+
+  - with_template: protein modifier template
+    ingredients:
+      - name: Bacon
+      - name: Bologna
+        solo_permitted: false
+      - name: Bo Chicken
+      - name: Cajun Chicken
+      - name: Egg
+      - name: Bo Bites Ingredient
+        properties:
+          - name: Bo Bites Quantity
+        solo_permitted: false
+      - name: Fish
+      - name: Grilled Chicken Ingredient
+      - name: Ham
+      - name: Pork Chop
+      - name: Sausage
+      - name: Smoked Sausage
+#      - name: Smoked Sausage
+      - name: Southern chicken
+      - name: Steak
+      - name: Tenders
+      - name: Supremes Ingredient
+        solo_permitted: false
+      - name: Bo Berry Waffle
+      - name: Lettuce
+      - name: Cheese
+      - name: Pickles
+      - name: Tomato
+
+  - with_template: dippings template
+    ingredients:
+      - name: Barbecue Sauce
+      - name: Bo Special Sauce
+      - name: Creamy Buffalo
+      - name: Honey Mustard
+      - name: Jalapeno Ranch
+      - name: Ranch Sauce
+      - name: Tartar Sauce
+   #  - name: Creamy Cajun Sauce
+   #  - name: Zesty Sweet Sauce
+      - name: Peach Honey Pepper Sauce
+      - name: Honey Barbecue
+        is_dont_carry: True      

@@ -1,0 +1,1757 @@
+item_groups:
+  - name: fixings group
+    default_properties:
+      - name: R/M/F/C Size
+        value: Regular
+      - name: R/M/F Bo Rounds Size
+        value: Regular
+    items:
+          - name: Fries
+          - name: Bo Rounds
+          - name: Dirty Rice
+          - name: Mashed Potato
+          - name: Mac and Cheese
+          - name: Cole Slaw
+          - name: Cajun Pintos
+          - name: Green Beans
+          - name: Gravy
+            default_properties:
+              - name: Gravy Type
+                value: Brown
+          - name: Grits  # unavailable
+          - name: Hand Breaded Pickles
+          - name: Potato
+
+  - name: family fixings group
+    properties:
+      - name: R/M/F/C Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - Family
+            - Large
+      - name: R/M/F Bo Rounds Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - Family
+            - Large
+    default_properties:
+      - name: R/M/F/C Size
+        value: Family
+      - name: R/M/F Bo Rounds Size
+        value: Family
+    items:
+          - name: Fries
+          - name: Bo Rounds
+          - name: Dirty Rice
+          - name: Mashed Potato
+          - name: Mac and Cheese
+          - name: Cole Slaw
+          - name: Cajun Pintos
+          - name: Green Beans
+          - name: Gravy
+            default_properties:
+              - name: Gravy Type
+                value: Brown
+          - name: Grits  # unavailable
+          - name: Pinto Rice
+          - name: Potato
+
+  - name: medium fixings group
+    properties:
+      - name: R/M/F/C Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - Medium
+      - name: R/M/F Bo Rounds Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - Medium
+    default_properties:
+      - name: R/M/F/C Size
+        value: medium
+      - name: R/M/F Bo Rounds Size
+        value: Medium
+    items:
+      - name: Fries
+      - name: Bo Rounds
+      - name: Potato
+
+  - name: drink group
+    default_properties:
+      - name: V/S/R/L/H Size
+        value: Regular
+      - name: Water Container
+        value: Bottle
+    properties:
+      - name: V/S/R/L/H Size
+        constraints:
+          # Small drinks are available exclusively with kids' meals.
+          # If a user orders a non kids' combo with a "small Pepsi," we key in a
+          # regular-size drink instead, as small drinks are not valid for non kids' combos.
+        - type: "alias"
+          alias: Small
+          value: Regular
+    items:
+          - name: Pepsi
+          - name: Diet Pepsi
+          - name: Starry
+          - name: Doctor Pepper
+          - name: Diet Doctor Pepper
+          - name: Root Beer
+          - name: Cheerwine
+          - name: Mountain Dew
+          - name: Diet Mountain Dew
+          - name: Tropicana Fruit Punch
+          - name: Tropicana Orange
+          - name: Mirinda Strawberry
+          - name: Tea
+          - name: Lemonade
+          - name: Milk
+          - name: Orange Juice
+          - name: Coffee
+          - name: Water
+          - name: drink # virtual item
+          - name: Coke # unavailable item
+          - name: Coke Zero # unavailable item
+          - name: Cherry Soda # unavailable item
+          - name: Diet Coke # unavailable item
+          - name: Pibb # unavailable item
+          - name: Mountain Dew Southern Shock # unavailable item
+          - name: Hi C # unavailable item
+          - name: Sierra Mist # unavailable item
+          - name: Sprite # unavailable item
+          - name: Soda # virtual item
+          - name: Strawberry Lemonade # unavailable item
+          - name: Four Seasones # unavailable item
+
+  - name: large drink group
+    properties:
+      - name: V/S/R/L/H Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - Large
+    default_properties:
+      - name: V/S/R/L/H Size
+        value: Large
+      - name: Water Container
+        value: Bottle        
+    items:
+      - name: Pepsi
+      - name: Diet Pepsi
+      - name: Starry
+      - name: Doctor Pepper
+      - name: Diet Doctor Pepper
+      - name: Root Beer
+      - name: Cheerwine
+      - name: Mountain Dew
+      - name: Diet Mountain Dew
+      - name: Tropicana Fruit Punch
+      - name: Tropicana Orange
+      - name: Mirinda Strawberry
+      - name: Tea
+      - name: Lemonade
+      - name: Water
+      - name: drink # virtual item
+      - name: Diet Drink # virtual item
+      - name: Coke # unavailable item
+      - name: Coke Zero # unavailable item
+      - name: Cherry Soda # unavailable item
+      - name: Diet Coke # unavailable item
+      - name: Pibb # unavailable item
+      - name: Mountain Dew Southern Shock # unavailable item
+      - name: Hi C # unavailable item
+      - name: Sierra Mist # unavailable item
+      - name: Sprite # unavailable item
+      - name: Soda # virtual item
+
+
+  - name: half gallon drink group
+    properties:
+      - name: V/S/R/L/H Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - Half Gallon
+    default_properties:
+      - name: V/S/R/L/H Size
+        value: Half Gallon
+    default_item:
+      name: Tea
+      default_properties:
+        - name: Tea modifier
+          value: Sweet
+    items:
+      - name: Tea
+      - name: Lemonade
+
+  - name: kid's main item group
+    items:
+      - name: kid's supremes
+      - name: Kid's Chicken Leg
+      - name: kid's mac and cheese
+      - name: kid's bo bites
+
+  - name: kid's drink group
+    properties:
+      - name: V/S/R/L/H Size
+        constraints:
+        - type: "alias"
+          alias: Regular
+          value: Small
+    default_properties:
+      - name: V/S/R/L/H Size
+        value: Small 
+    items:
+      - name: Pepsi
+      - name: Diet Pepsi
+      - name: Starry
+      - name: Doctor Pepper
+      - name: Diet Doctor Pepper
+      - name: Root Beer
+      - name: Cheerwine
+      - name: Mountain Dew
+      - name: Diet Mountain Dew
+      - name: Tropicana Fruit Punch
+      - name: Tropicana Orange
+      - name: Mirinda Strawberry
+      - name: Tea
+      - name: Lemonade
+      - name: drink # virtual item
+      - name: Coke # unavailable item
+      - name: Coke Zero # unavailable item
+      - name: Cherry Soda # unavailable item
+      - name: Diet Coke # unavailable item
+      - name: Pibb # unavailable item
+      - name: Mountain Dew Southern Shock # unavailable item
+      - name: Hi C # unavailable item
+      - name: Sierra Mist # unavailable item
+      - name: Sprite # unavailable item
+      - name: Soda # virtual item
+
+
+  - name: biscuit bundle group
+    items:
+      - name: Bacon Egg and Cheese Biscuit
+      - name: Cajun Chicken Fillet Biscuit
+      - name: Egg and Cheese Biscuit
+      - name: Gravy Biscuit
+      - name: Ham Biscuit
+      - name: Sausage Biscuit
+      - name: Smoked Sausage Biscuit 
+      - name: Sausage and Egg Biscuit
+      - name: Sausage Egg and Cheese Biscuit
+      - name: Steak Biscuit
+      
+  - name: two for five biscuit group
+    items:
+      - name: Steak Biscuit
+      - name: Bacon Egg and Cheese Biscuit
+      - name: Sausage and Egg Biscuit
+
+  - name: two for four biscuit group
+    items:
+      - name: Sausage Biscuit
+    default_item:
+      name: Sausage Biscuit
+
+  - name: chicken dark meat group
+    items:
+      - name: chicken leg part
+      - name: chicken thigh part
+
+  - name: chicken white meat group
+    items:
+      - name: chicken wing part
+        default_properties:
+          - name: Wings Quantity
+            value: '1'
+          - name: Wings Flavor
+            value: bo classic wings
+      - name: chicken breast part
+
+  - name: chicken meat parts group
+    items:
+      - name: chicken leg part
+      - name: chicken thigh part
+      - name: chicken wing part
+        default_properties:
+          - name: Wings Quantity
+            value: '1'
+          - name: Wings Flavor
+            value: bo classic wings
+      - name: chicken breast part
+      
+combo_templates:
+  # USE THE TEMPLATES ONLY TO ADD PROPERTIES AT THE COMBO LEVEL.
+  # DO NOT USE TEMPLATES TO OVERRIDE SLOT CONTENTS. USE THE GROUPS FOR THAT
+
+# LUCAS combo template
+#  - name: fixing and drink combo template
+#    properties:
+#      - name: R/M/F/C Size
+#    default_properties:
+#      - name: R/M/F/C Size
+#        value: Regular
+
+  - name: Regular Meal Combo Template
+    properties:
+      - name: S/M/L Size
+    default_properties:
+      - name: S/M/L Size
+        value: Regular
+    item_slots:
+      - name: fixing slot
+        item_group: fixings group
+      - name: drink slot
+        item_group: drink group
+
+  - name: Bo One Meal Combo Template
+    item_slots:
+      - name: fixing slot
+        item_group: medium fixings group
+      - name: drink slot
+        item_group: large drink group
+
+  - name: Bo Two Meal Combo Template
+    item_slots:
+      - name: first fixing slot
+        item_group: fixings group
+      - name: second fixing slot
+        item_group: fixings group
+      - name: drink slot
+        item_group: large drink group
+
+  - name: Dinner with Two fixin template
+    item_slots:
+      - name: first fixing slot
+        item_group: fixings group
+      - name: second fixing slot
+        item_group: fixings group
+    implied_ingredients:
+      - name: Biscuit
+
+  - name: Dinner with One fixin template
+    item_slots:
+      - name: fixing slot
+        item_group: fixings group
+    implied_ingredients:
+      - name: Biscuit
+
+  - name: Family Meal with two fixin template
+    properties:
+      - name: W/D/M Chicken Type
+      - name: Family Chicken Quantity
+    default_properties:
+      - name: W/D/M Chicken Type
+        value: Mix
+    implied_ingredients:
+      - name: Biscuit
+    item_slots:
+      - name: first fixing slot
+        item_group: family fixings group
+      - name: second fixing slot
+        item_group: family fixings group
+      - name: drink slot
+        item_group: half gallon drink group
+
+  - name: Family Meal with three fixin template
+    item_slots:
+      - name: first fixing slot
+        item_group: family fixings group
+      - name: second fixing slot
+        item_group: family fixings group
+      - name: third fixing slot
+        item_group: family fixings group
+      - name: drink slot
+        item_group: half gallon drink group
+
+combos:
+  - with_template: Regular Meal Combo Template
+    combos:
+      - name: Bo Chicken Sandwich Combo
+        implied_items:
+          - name: Bo Chicken Sandwich
+
+      - name: Grilled Chicken Sandwich Combo
+        implied_items:
+          - name: Grilled Chicken Sandwich
+
+      - name: Cajun Chicken Fillet Sandwich Combo
+        implied_items:
+          - name: Cajun Chicken Fillet Sandwich
+
+      - name: Bojangler Fish Sandwich Combo
+        implied_items:
+          - name: Bojangler Fish Sandwich
+
+      - name: Cajun Chicken Fillet Biscuit Combo
+        implied_items:
+          - name: Cajun Chicken Fillet Biscuit
+
+      - name: Cajun Chicken and Egg Biscuit Combo
+        implied_items:
+          - name: Cajun Chicken and Egg Biscuit
+
+      - name: Cajun Chicken and Cheese Biscuit Combo
+        implied_items:
+          - name: Cajun Chicken and Cheese Biscuit
+
+      - name: Cajun Chicken Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Cajun Chicken Egg and Cheese Biscuit
+
+      - name: Steak Biscuit Combo
+        implied_items:
+          - name: Steak Biscuit
+
+      - name: Steak and Egg Biscuit Combo
+        implied_items:
+          - name: Steak and Egg Biscuit
+
+      - name: Steak and Cheese Biscuit Combo
+        implied_items:
+          - name: Steak and Cheese Biscuit
+
+      - name: Steak Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Steak Egg and Cheese Biscuit
+
+      - name: Southern Biscuit Combo
+        implied_items:
+          - name: Southern Biscuit
+
+      - name: Southern Egg Biscuit Combo
+        implied_items:
+          - name: Southern Egg Biscuit
+
+      - name: Southern Cheese Biscuit Combo
+        implied_items:
+          - name: Southern Cheese Biscuit
+
+      - name: Ham Biscuit Combo
+        implied_items:
+          - name: Ham Biscuit
+
+      - name: Ham and Egg Biscuit Combo
+        implied_items:
+          - name: Ham and Egg Biscuit
+
+      - name: Ham and Cheese Biscuit Combo
+        implied_items:
+          - name: Ham and Cheese Biscuit
+
+      - name: Ham Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Ham Egg and Cheese Biscuit
+
+      - name: Gravy Biscuit Combo
+        implied_items:
+          - name: Gravy Biscuit
+
+      - name: Gravy and Egg Biscuit Combo
+        implied_items:
+          - name: Gravy and Egg Biscuit
+
+      - name: Sausage Biscuit Combo
+        implied_items:
+          - name: Sausage Biscuit  
+      # Added 'smoked sausage biscuit' combo
+      - name: Smoked Sausage Biscuit Combo
+        implied_items:
+          - name: Smoked Sausage Biscuit  
+
+      - name: Sausage and Egg Biscuit Combo
+        implied_items:
+          - name: Sausage and Egg Biscuit
+
+      - name: Sausage and Cheese Biscuit Combo
+        implied_items:
+          - name: Sausage and Cheese Biscuit
+
+      - name: Sausage Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Sausage Egg and Cheese Biscuit
+
+      - name: Sausage and Gravy Biscuit Combo
+        implied_items:
+          - name: Sausage and Gravy Biscuit
+
+      - name: Sausage Gravy and Egg Biscuit Combo
+        implied_items:
+          - name: Sausage Gravy and Egg Biscuit
+
+      - name: Bacon Biscuit Combo
+        implied_items:
+          - name: Bacon Biscuit
+
+      - name: Bacon and Egg Biscuit Combo
+        implied_items:
+          - name: Bacon and Egg Biscuit
+
+      - name: Bacon and Cheese Biscuit Combo
+        implied_items:
+          - name: Bacon and Cheese Biscuit
+
+      - name: Bacon Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Bacon Egg and Cheese Biscuit
+
+      - name: Grilled Chicken Biscuit Combo
+        implied_items:
+          - name: Grilled Chicken Biscuit
+
+      - name: Grilled Chicken and Egg Biscuit Combo
+        implied_items:
+          - name: Grilled Chicken and Egg Biscuit
+
+      - name: Grilled Chicken and Cheese Biscuit Combo
+        implied_items:
+          - name: Grilled Chicken and Cheese Biscuit
+
+      - name: Grilled Chicken Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Grilled Chicken Egg and Cheese Biscuit
+
+      - name: Tenders Biscuit Combo
+        implied_items:
+          - name: Tenders Biscuit
+
+      - name: Tenders and Egg Biscuit Combo
+        implied_items:
+          - name: Tenders and Egg Biscuit
+
+      - name: Tenders and Cheese Biscuit Combo
+        implied_items:
+          - name: Tenders and Cheese Biscuit
+
+      - name: Tenders Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Tenders Egg and Cheese Biscuit
+
+      - name: Egg Biscuit Combo
+        implied_items:
+          - name: Egg Biscuit
+
+      - name: Cheese Biscuit Combo
+        implied_items:
+          - name: Cheese Biscuit
+
+      - name: Egg and Cheese Biscuit Combo
+        implied_items:
+          - name: Egg and Cheese Biscuit
+
+      - name: Supremes Combo
+        implied_items:
+          - name: Supremes
+        properties:
+          - name: Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '3'
+                  - '4'
+                  - '5'
+
+      - name: Bo Chicken Bites Combo
+        implied_items:
+          - name: Bo Chicken Bites
+        properties:
+          - name: Bo Bites Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '6'
+                  - '9'
+                  - '12'
+
+      - name: Grilled Chicken Rice Bowl Combo
+        implied_items:
+          - name: Grilled Chicken Rice Bowl
+
+      - name: Supremes Rice Bowl Combo
+        implied_items:
+          - name: Supremes Rice Bowl
+        implied_ingredients:
+          - name: Biscuit
+
+      - name: Bo Bites Rice Bowl Combo
+        implied_items:
+          - name: Bo Bites Rice Bowl
+
+      - name: Rice Bowl Combo # virtual item
+        is_virtual: true
+
+      - name: Biscuit Combo # virtual item combo resolveable by sending a clarification prompt
+        is_virtual: true
+
+      - name: Four Piece Combo # virtual item
+        is_virtual: true
+
+      - name: Five Piece Combo # virtual item
+        is_virtual: true
+      
+      - name: Pork Chop Griller Biscuit Combo
+        implied_items:
+          - name: Pork Chop Griller Biscuit
+
+      - name: Wings Combo
+        is_dont_carry: true
+        implied_items:
+          - name: Chicken Wing Part
+        properties:
+          - name: Wings Quantity
+          - name: Wings Flavor
+
+      - name: Eight Piece # virtual item
+        is_virtual: true
+
+      - name: Twelve Piece Combo # virtual item
+        is_virtual: true
+
+      - name: Sandwich Combo # virtual item
+        is_virtual: true
+
+      - name: Chicken Sandwich Combo # virtual item
+        is_virtual: true
+
+      - name: Chicken Biscuit Combo # virtual item
+        is_virtual: true
+
+      - name: Chicken Combo # virtual item
+        is_virtual: true
+
+      - name: Cajun Chicken Fillet Combo # virtual item
+        is_virtual: true
+
+      - name: Grilled Chicken Combo # virtual item
+        is_virtual: true
+        
+      - name: Two for Five Combo
+        dont_carry: true
+        item_slots:
+          - name: main item slot
+            item_group: two for five biscuit group
+          - name: dependent item slot
+            item_group: two for five biscuit group
+
+      - name: Two for Four Combo
+        item_slots:
+          - name: main item slot
+            item_group: two for four biscuit group
+          - name: dependent item slot
+            item_group: two for four biscuit group
+
+      - name: Breakfast Bowl Combo
+        implied_items:
+          - name: Breakfast Bowl
+          
+      - name: Breakfast Burrito Combo
+        implied_items:
+          - name: Breakfast Burrito
+
+      - name: Bo Berry Waffle Sandwich Combo
+        implied_items:
+          - name: Bo Berry Waffle Sandwich
+
+      - name: Two Piece Combo
+        item_slots:
+          - name: first chicken part
+            item_group: chicken meat parts group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken meat parts group
+            default_item:
+               name: chicken thigh part
+
+      - name: Three Piece Combo # virtual item
+        is_virtual: true
+
+      - name: Bird Dog Supremes Combo
+        implied_items:
+          - name: Bird Dog Supremes
+        properties:
+          - name: Bird Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '2'
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '2'
+
+      - name: Bird Dog Tenders Combo
+        implied_items:
+          - name: Bird Dog Tenders      
+        properties:
+          - name: Bird Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '2'
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '2'
+
+      # New Item: 4pc BoBite Sldrs Combo
+      - name: Four Piece BoBite Sliders Combo
+        implied_items:
+          - name: Four Piece BoBite Sliders
+
+  - with_template: Bo One Meal Combo Template
+    combos:
+      - name: Bo Chicken Sandwich Bo One Meal
+        implied_items:
+          - name: Bo Chicken Sandwich
+
+      - name: Bo Berry Waffle Sandwich Bo One Meal
+        implied_items:
+          - name: Bo Berry Waffle Sandwich
+
+      - name: Grilled Chicken Sandwich Bo One Meal
+        implied_items:
+          - name: Grilled Chicken Sandwich
+
+      - name: Cajun Chicken Fillet Sandwich Bo One Meal
+        implied_items:
+          - name: Cajun Chicken Fillet Sandwich
+
+      - name: Bojangler Fish Sandwich Bo One Meal
+        implied_items:
+          - name: Bojangler Fish Sandwich
+
+      - name: Breakfast Burrito Bo One Meal
+        implied_items:
+          - name: Breakfast Burrito
+
+      - name: Cajun Chicken Fillet Biscuit Bo One Meal
+        implied_items:
+          - name: Cajun Chicken Fillet Biscuit
+
+      - name: Cajun Chicken and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Cajun Chicken and Egg Biscuit
+
+      - name: Cajun Chicken and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Cajun Chicken and Cheese Biscuit
+
+      - name: Cajun Chicken Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Cajun Chicken Egg and Cheese Biscuit
+
+      - name: Steak Biscuit Bo One Meal
+        implied_items:
+          - name: Steak Biscuit
+
+      - name: Steak and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Steak and Egg Biscuit
+
+      - name: Steak and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Steak and Cheese Biscuit
+
+      - name: Steak Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Steak Egg and Cheese Biscuit
+
+      - name: Southern Biscuit Bo One Meal
+        implied_items:
+          - name: Southern Biscuit
+
+      - name: Southern Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Southern Egg Biscuit
+
+      - name: Southern Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Southern Cheese Biscuit
+
+      - name: Ham Biscuit Bo One Meal
+        implied_items:
+          - name: Ham Biscuit
+
+      - name: Ham and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Ham and Egg Biscuit
+
+      - name: Ham and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Ham and Cheese Biscuit
+
+      - name: Ham Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Ham Egg and Cheese Biscuit
+
+      - name: Gravy Biscuit Bo One Meal
+        implied_items:
+          - name: Gravy Biscuit
+
+      - name: Gravy and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Gravy and Egg Biscuit
+
+      - name: Sausage Biscuit Bo One Meal
+        implied_items:
+          - name: Sausage Biscuit  
+      # Added 'smoked sausage biscuit' bo one item
+      - name: Smoked Sausage Biscuit Bo One Meal
+        implied_items:
+          - name: Smoked Sausage Biscuit
+
+      - name: Sausage and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Sausage and Egg Biscuit
+
+      - name: Sausage and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Sausage and Cheese Biscuit
+
+      - name: Sausage Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Sausage Egg and Cheese Biscuit
+
+      - name: Sausage and Gravy Biscuit Bo One Meal
+        implied_items:
+          - name: Sausage and Gravy Biscuit
+
+      - name: Sausage Gravy and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Sausage Gravy and Egg Biscuit
+
+      - name: Bacon Biscuit Bo One Meal
+        implied_items:
+          - name: Bacon Biscuit
+
+      - name: Bacon and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Bacon and Egg Biscuit
+
+      - name: Bacon and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Bacon and Cheese Biscuit
+
+      - name: Bacon Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Bacon Egg and Cheese Biscuit
+
+      - name: Grilled Chicken Biscuit Bo One Meal
+        implied_items:
+          - name: Grilled Chicken Biscuit
+
+      - name: Grilled Chicken and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Grilled Chicken and Egg Biscuit
+
+      - name: Grilled Chicken and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Grilled Chicken and Cheese Biscuit
+
+      - name: Grilled Chicken Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Grilled Chicken Egg and Cheese Biscuit
+
+      - name: Tenders Biscuit Bo One Meal
+        implied_items:
+          - name: Tenders Biscuit
+
+      - name: Tenders and Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Tenders and Egg Biscuit
+
+      - name: Tenders and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Tenders and Cheese Biscuit
+
+      - name: Tenders Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Tenders Egg and Cheese Biscuit
+
+      - name: Egg Biscuit Bo One Meal
+        implied_items:
+          - name: Egg Biscuit
+
+      - name: Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Cheese Biscuit
+
+      - name: Egg and Cheese Biscuit Bo One Meal
+        implied_items:
+          - name: Egg and Cheese Biscuit
+
+      - name: Supremes Bo One Meal
+        implied_items:
+          - name: Supremes
+
+      - name: Bo Chicken Bites Bo One Meal
+        implied_items:
+          - name: Bo Chicken Bites
+        properties:
+          - name: Bo Bites Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '6'
+                  - '9'
+                  - '12'
+
+      - name: Grilled Chicken Rice Bowl Bo One Meal
+        implied_items:
+          - name: Grilled Chicken Rice Bowl
+
+      - name: Supremes Rice Bowl Bo One Meal
+        implied_items:
+          - name: Supremes Rice Bowl
+
+      - name: Bo Bites Rice Bowl Bo One Meal
+        implied_items:
+          - name: Bo Bites Rice Bowl
+
+      - name: Rice Bowl Bo One Meal # virtual item
+        is_virtual: true
+
+      - name: Biscuit Bo One Meal # virtual item combo resolveable by sending a clarification prompt
+        is_virtual: true
+
+      - name: Grilled Chicken Bo One Meal # virtual item
+        is_virtual: true
+
+      - name: Pork Chop Griller Biscuit Bo One Meal
+        implied_items:
+          - name: Pork Chop Griller Biscuit
+          
+      - name: Wings Bo One Meal
+        implied_items:
+          - name: Chicken Wing Part
+
+      - name: Chicken Biscuit Bo One Meal # virtual item
+        is_virtual: true
+
+      - name: Cajun Chicken Fillet Bo One Meal # virtual item
+        is_virtual: true
+
+      - name: Two for Five Bo One Meal
+        dont_carry: true
+        item_slots:
+          - name: main item slot
+            item_group: two for five biscuit group
+          - name: dependent item slot
+            item_group: two for five biscuit group
+
+      - name: Two for Four Bo One Meal
+        item_slots:
+          - name: main item slot
+            item_group: two for four biscuit group
+          - name: dependent item slot
+            item_group: two for four biscuit group
+
+
+      - name: Breakfast Bowl Bo One Meal
+        implied_items:
+          - name: Breakfast Bowl 
+
+      - name: Bird Dog Supremes Bo One Meal
+        implied_items:
+          - name: Bird Dog Supremes      
+        properties:
+          - name: Bird Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '2'
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '2'
+
+      - name: Bird Dog Tenders Bo One Meal
+        implied_items:
+          - name: Bird Dog Tenders      
+        properties:
+          - name: Bird Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values: 
+                  - '2'
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '2'
+
+      # New Item: Bo-4 BB Sliders-1
+      - name: Four Piece BoBite Sliders Bo One Meal
+        implied_items:
+          - name: Four Piece BoBite Sliders
+
+  - with_template: Bo Two Meal Combo Template
+    combos:
+      - name: Bo Chicken Sandwich Bo Two Meal
+        implied_items:
+          - name: Bo Chicken Sandwich
+
+      - name: Bo Berry Waffle Sandwich Bo Two Meal
+        implied_items:
+          - name: Bo Berry Waffle Sandwich
+
+      - name: Grilled Chicken Sandwich Bo Two Meal
+        implied_items:
+          - name: Grilled Chicken Sandwich
+
+      - name: Cajun Chicken Fillet Sandwich Bo Two Meal
+        implied_items:
+          - name: Cajun Chicken Fillet Sandwich
+
+      - name: Bojangler Fish Sandwich Bo Two Meal
+        implied_items:
+          - name: Bojangler Fish Sandwich
+
+      - name: Cajun Chicken Fillet Biscuit Bo Two Meal
+        implied_items:
+          - name: Cajun Chicken Fillet Biscuit
+
+      - name: Cajun Chicken and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Cajun Chicken and Egg Biscuit
+
+      - name: Cajun Chicken and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Cajun Chicken and Cheese Biscuit
+
+      - name: Cajun Chicken Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Cajun Chicken Egg and Cheese Biscuit
+
+      - name: Steak Biscuit Bo Two Meal
+        implied_items:
+          - name: Steak Biscuit
+
+      - name: Steak and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Steak and Egg Biscuit
+
+      - name: Steak and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Steak and Cheese Biscuit
+
+      - name: Steak Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Steak Egg and Cheese Biscuit
+
+      - name: Southern Biscuit Bo Two Meal
+        implied_items:
+          - name: Southern Biscuit
+
+      - name: Southern Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Southern Egg Biscuit
+
+      - name: Southern Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Southern Cheese Biscuit
+
+      - name: Ham Biscuit Bo Two Meal
+        implied_items:
+          - name: Ham Biscuit
+
+      - name: Ham and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Ham and Egg Biscuit
+
+      - name: Ham and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Ham and Cheese Biscuit
+
+      - name: Ham Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Ham Egg and Cheese Biscuit
+
+      - name: Gravy Biscuit Bo Two Meal
+        implied_items:
+          - name: Gravy Biscuit
+
+      - name: Gravy and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Gravy and Egg Biscuit
+
+      - name: Sausage Biscuit Bo Two Meal
+        implied_items:
+          - name: Sausage Biscuit  
+      # Added 'smoked sausage biscuit' bo two item
+      - name: Smoked Sausage Biscuit Bo Two Meal
+        implied_items:
+          - name: Smoked Sausage Biscuit 
+
+      - name: Sausage and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Sausage and Egg Biscuit
+
+      - name: Sausage and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Sausage and Cheese Biscuit
+
+      - name: Sausage Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Sausage Egg and Cheese Biscuit
+
+      - name: Sausage and Gravy Biscuit Bo Two Meal
+        implied_items:
+          - name: Sausage and Gravy Biscuit
+
+      - name: Sausage Gravy and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Sausage Gravy and Egg Biscuit
+
+      - name: Bacon Biscuit Bo Two Meal
+        implied_items:
+          - name: Bacon Biscuit
+
+      - name: Bacon and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Bacon and Egg Biscuit
+
+      - name: Bacon and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Bacon and Cheese Biscuit
+
+      - name: Bacon Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Bacon Egg and Cheese Biscuit
+
+      - name: Grilled Chicken Biscuit Bo Two Meal
+        implied_items:
+          - name: Grilled Chicken Biscuit
+
+      - name: Grilled Chicken and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Grilled Chicken and Egg Biscuit
+
+      - name: Grilled Chicken and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Grilled Chicken and Cheese Biscuit
+
+      - name: Grilled Chicken Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Grilled Chicken Egg and Cheese Biscuit
+
+      - name: Tenders Biscuit Bo Two Meal
+        implied_items:
+          - name: Tenders Biscuit
+
+      - name: Tenders and Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Tenders and Egg Biscuit
+
+      - name: Tenders and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Tenders and Cheese Biscuit
+
+      - name: Tenders Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Tenders Egg and Cheese Biscuit
+
+      - name: Egg Biscuit Bo Two Meal
+        implied_items:
+          - name: Egg Biscuit
+
+      - name: Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Cheese Biscuit
+
+      - name: Egg and Cheese Biscuit Bo Two Meal
+        implied_items:
+          - name: Egg and Cheese Biscuit
+
+      - name: Supremes Bo Two Meal
+        implied_items:
+          - name: Supremes
+
+      - name: Bo Chicken Bites Bo Two Meal
+        implied_items:
+          - name: Bo Chicken Bites
+        properties:
+          - name: Bo Bites Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '6'
+                  - '9'
+                  - '12'
+
+      - name: Grilled Chicken Rice Bowl Bo Two Meal
+        implied_items:
+          - name: Grilled Chicken Rice Bowl
+
+      - name: Supremes Rice Bowl Bo Two Meal
+        implied_items:
+          - name: Supremes Rice Bowl
+
+      - name: Bo Bites Rice Bowl Bo Two Meal
+        implied_items:
+          - name: Bo Bites Rice Bowl
+
+      - name: Rice Bowl Bo Two Meal # virtual item
+        is_virtual: true
+
+      - name: Biscuit Bo Two Meal # virtual item combo resolveable by sending a clarification prompt
+        is_virtual: true
+      
+      - name: Grilled Chicken Bo Two Meal # virtual item
+        is_virtual: true
+
+      - name: Pork Chop Griller Biscuit Bo Two Meal
+        implied_items:
+          - name: Pork Chop Griller Biscuit
+
+      - name: Wings Bo Two Meal
+        implied_items:
+          - name: Chicken Wing Part
+
+      - name: Chicken Biscuit Bo Two Meal # virtual item
+        is_virtual: true
+
+      - name: Cajun Chicken Fillet Bo Two Meal # virtual item
+        is_virtual: true
+
+      - name: Two for Five Bo Two Meal
+        dont_carry: true
+        item_slots:
+          - name: main item slot
+            item_group: two for five biscuit group
+          - name: dependent item slot
+            item_group: two for five biscuit group
+
+      - name: Breakfast Bowl Bo Two Meal
+        implied_items:
+          - name: Breakfast Bowl 
+
+      - name: Breakfast Burrito Bo Two Meal
+        implied_items:
+          - name: Breakfast Burrito
+
+      - name: Bird Dog Supremes Bo Two Meal
+        implied_items:
+          - name: Bird Dog Supremes      
+        properties:
+          - name: Bird Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '2'
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '2'
+
+      - name: Bird Dog Tenders Bo Two Meal
+        implied_items:
+          - name: Bird Dog Tenders     
+        properties:
+          - name: Bird Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - '2'
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '2'
+
+      # New Item: Bo-4 BB Sliders-2
+      - name: Four Piece BoBite Sliders Bo Two Meal
+        implied_items:
+          - name: Four Piece BoBite Sliders      
+
+  - name: Kid's Meal Combo
+    properties:
+      - name: S/M/L Size
+    default_properties:
+      - name: S/M/L Size
+        value: Regular
+    item_slots:
+      - name: kid's main item slot
+        item_group: kid's main item group
+      - name: fixing slot
+        item_group: fixings group
+      - name: drink slot
+        item_group: kid's drink group
+
+  - name: Dinner Deal # virtual combo resolveable by sending the dinner list prompt
+    item_slots:
+      - name: first fixing slot
+        item_group: fixings group
+      - name: second fixing slot
+        item_group: fixings group
+
+  - with_template: Family Meal with two fixin template
+    combos:
+      - name: Bone In Chicken Family Meal with Two Fixin
+        implied_items:
+          - name: Bone In Box
+        properties:
+          - name: Family Chicken Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '8'
+        default_properties:
+          - name: Family Chicken Quantity
+            value: '8'
+      - name: Supremes Family Meal
+        implied_items:
+          - name: Supremes Box
+        properties:
+          - name: Family Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '12'
+        default_properties:
+           - name: Family Supremes Quantity
+             value: '12'
+      - name: Bone In and Supremes Family Meal with Two Fixin
+        implied_items:
+          - name: Bone In Box
+          - name: Supremes Box
+        properties:
+          - name: Family Chicken Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '4'
+          - name: Family Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '8'
+        default_properties:
+          - name: Family Chicken Quantity
+            value: '4'        
+          - name: Family Supremes Quantity
+            value: '8'
+      
+  - with_template: Family Meal with three fixin template
+    combos:
+      - name: Bone In Chicken Family Meal with Three Fixin
+        properties:
+          - name: W/D/M Chicken Type
+          - name: Family Chicken Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '12'
+        default_properties:
+          - name: W/D/M Chicken Type
+            value: Mix
+          - name: Family Chicken Quantity
+            value: '12'
+        implied_items:
+          - name: Bone In Box
+        implied_ingredients:
+          - name: Biscuit
+
+      - name: Bone In and Supremes Family Meal with Three Fixin
+        implied_items:
+          - name: Bone In Box
+          - name: Supremes Box
+        implied_ingredients:
+          - name: Biscuit
+        properties:
+          - name: Family Chicken Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '8'
+          - name: W/D/M Chicken Type
+          - name: Family Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '12'
+        default_properties:
+          - name: W/D/M Chicken Type
+            value: dark
+          - name: Family Chicken Quantity
+            value: '8'        
+          - name: Family Supremes Quantity
+            value: '12'
+
+  - name: Bone In Family Meal with four fixin
+    implied_items:
+      - name: Bone In Box
+    properties:
+      - name: W/D/M Chicken Type
+      - name: Family Chicken Quantity
+        constraints:
+          - type: "exclusive"
+            values:
+            - '20'
+    default_properties:
+      - name: W/D/M Chicken Type
+        value: Mix
+      - name: Family Chicken Quantity
+        value: '20'   
+    item_slots:
+      - name: first fixing slot
+        item_group: family fixings group
+      - name: second fixing slot
+        item_group: family fixings group
+      - name: third fixing slot
+        item_group: family fixings group
+      - name: fourth fixing slot
+        item_group: family fixings group
+      - name: first drink slot
+        item_group: half gallon drink group
+      - name: second drink slot
+        item_group: half gallon drink group
+
+  - with_template: Dinner with Two fixin template
+    combos:
+      - name: Two Piece Dark Dinner with two fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken thigh part
+
+      - name: Two Piece White Dinner with two fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken breast part
+
+      - name: Two Piece Mix Dinner with two fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+
+      - name: Three Piece White Dinner with two fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: third chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+
+        # Specific case of "Three Piece White Dinner with two fixins"
+        # Added as a separate item to support referencing it via the "number seventeen" numeric shortcut.
+      - name: Three Piece Wing Dinner with two fixin
+        implied_items:
+          - name: Chicken Wing Part
+          - name: Chicken Wing Part
+          - name: Chicken Wing Part
+
+      - name: Three Piece Dark Dinner with two fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken thigh part
+          - name: third chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken thigh part
+
+      - name: Three Piece Mix Dinner with two fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: third chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken thigh part
+
+      - name: Four Piece Supremes Dinner
+        implied_item:
+          - name: Supremes
+        properties:
+          - name: Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '4'
+        default_properties:
+          - name: Supremes Quantity
+            value: '4'
+
+      - name: Supremes Platter
+        implied_item:
+          - name: Supremes
+        properties:
+          - name: Family Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '25'
+        default_properties:
+          - name: Family Supremes Quantity
+            value: '25'
+
+      - name: Bojangler Dinner
+        implied_item:
+          - name: Bojangler Fish Sandwich
+
+      - name: Chicken Dinner # virtual item
+        is_virtual: true
+
+  - with_template: Dinner with One fixin template
+    combos:
+      - name: Two Piece Dark Dinner with one fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+
+      - name: Two Piece White Dinner with one fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken breast part
+
+      - name: Two Piece Mix Dinner with one fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+
+      - name: Three Piece White Dinner with one fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: third chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken breast part
+
+      - name: Three Piece Dark Dinner with one fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: third chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken thigh part
+
+      - name: Three Piece Mix Dinner with one fixin
+        item_slots:
+          - name: first chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken leg part
+          - name: second chicken part
+            item_group: chicken white meat group
+            default_item:
+               name: chicken wing part
+          - name: third chicken part
+            item_group: chicken dark meat group
+            default_item:
+               name: chicken thigh part
+
+      - name: One Piece Breast Dinner
+        implied_items:
+          - name: Chicken Breast Part
+
+      - name: Four Piece Wing Dinner
+        implied_items:
+          - name: Chicken Wing Part
+          - name: Chicken Wing Part
+          - name: Chicken Wing Part
+          - name: Chicken Wing Part
+
+  - name: Veggie Plate # composed of four fixings and does not come with a main item
+    item_slots:
+      - name: first fixing slot
+        item_group: fixings group
+      - name: second fixing slot
+        item_group: fixings group
+      - name: third fixing slot
+        item_group: fixings group
+      - name: fourth fixing slot
+        item_group: fixings group
+
+  - name: Family Meal # virtual item # This is a virtual item that doesn't exist in the menu. It needs to be resolved by the system to either bone in, supremes or mixed
+    is_virtual: true
+    implied_items:
+      - name: Box
+    properties:
+      - name: W/D/M Chicken Type
+      - name: Family Chicken Quantity
+    item_slots:
+      - name: first fixing slot
+        item_group: fixings group
+      - name: second fixing slot
+        item_group: fixings group
+      - name: third fixing slot
+        item_group: fixings group
+      - name: fourth fixing slot
+        item_group: fixings group
+      - name: first drink slot
+        item_group: half gallon drink group
+      - name: second drink slot
+        item_group: half gallon drink group
+  
+  - name: Grilled Chicken Platter
+#    implied_ingredients:
+#      - name: Grilled Chicken
+    item_slots:
+      - name: first fixing slot
+        item_group: fixings group
+      - name: second fixing slot
+        item_group: fixings group
+
+  - name: Egg Platter
+    implied_items:
+      - name: Egg Plate
+    item_slots:
+      - name: fixing slot
+        item_group: fixings group
+
+  - name: Two Family Fixin # composed of two fixings and does not come with a main item
+    item_slots:
+      - name: first fixing slot
+        item_group: family fixings group
+      - name: second fixing slot
+        item_group: family fixings group
+
+  - name: Two Family Fixin Combo # composed of two fixings and drink it does not come with a main item
+    item_slots:
+      - name: first fixing slot
+        item_group: family fixings group
+      - name: second fixing slot
+        item_group: family fixings group
+      - name: drink slot
+        item_group: half gallon drink group
+
+  - name: Three Family Fixin Combo # composed of three fixings and drink it does not come with a main item
+    item_slots:
+      - name: first fixing slot
+        item_group: family fixings group
+      - name: second fixing slot
+        item_group: family fixings group
+      - name: third fixing slot
+        item_group: family fixings group
+      - name: drink slot
+        item_group: half gallon drink group
+
+  - name: Two Piece Snack
+    item_slots:
+      - name: first chicken part
+        item_group: chicken meat parts group
+        default_item:
+          name: chicken leg part
+      - name: second chicken part
+        item_group: chicken meat parts group
+        default_item:
+          name: chicken thigh part
+    implied_ingredients:
+      - name: Biscuit
+
+  - name: Biscuit and Bo Rounds Bundle # main item is biscuit and fixed fixing is the bo rounds
+    item_slots:
+      - name: main item slot
+        item_group: biscuit bundle group
+      - name: fixing slot
+        item_group: fixings group
+        default_item:
+           name: Bo Rounds
+
+  - name: Biscuit and Bo Rounds Bundle Combo # main item is biscuit and fixed fixing is the bo rounds
+    item_slots:
+      - name: main item slot
+        item_group: biscuit bundle group
+      - name: fixing slot
+        item_group: fixings group
+        default_item:
+           name: Bo Rounds
+      - name: drink slot
+        item_group: drink group
+
+  - name: Two for Five
+    dont_carry: true
+    item_slots:
+      - name: main item slot
+        item_group: two for five biscuit group
+      - name: dependent item slot
+        item_group: two for five biscuit group
+
+  - name: Two for Four
+    item_slots:
+      - name: main item slot
+        item_group: two for four biscuit group
+      - name: dependent item slot
+        item_group: two for four biscuit group
+
+  - name: five dollar two piece dark chicken
+    item_slots:
+      - name: first chicken part
+        item_group: chicken dark meat group
+        default_item:
+          name: chicken leg part
+      - name: second chicken part
+        item_group: chicken dark meat group
+        default_item:
+          name: chicken thigh part
+      - name: fixing slot
+        item_group: fixings group
+    implied_ingredients:
+      - name: Biscuit

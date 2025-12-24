@@ -1,0 +1,1920 @@
+item_groups:
+  - name: fries group
+    default_properties:
+      - name: V/S/M/L/XL Size # for fries
+        value: small
+      - name: S/L Size # for all other items in the group that have a size property
+        value: Small
+    default_item:
+      name: Fries
+    items:
+      - name: Fries
+      - name: Sweet Potato Fries
+      - name: Chili Cheese Fries
+      - name: Fully Loaded Fries
+      - name: Garlic Parmesan Fries
+#      - name: Garlic Stix and Fries Box
+      - name: Philly Cheese Steak Loaded Fries
+      - name: Monsterella Stix
+        properties:
+          - name: Monsterella Piece Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                 - "6"
+        default_properties:
+          - name: Monsterella Piece Quantity
+            value: '6'
+      - name: fry lovers fry
+        properties:
+          - name: V/S/M/L/XL Size
+            constraints:
+              - type: "exclusive"
+                values:
+                  - Extra Large
+        default_properties: # needs to be redefined so as not to be overriden by the group default
+          - name: V/S/M/L/XL Size
+            value: Extra Large
+
+  - name: drinks group
+    default_properties:
+      - name: V/S/M/L Size # for soft drinks
+        value: small
+      - name: Milkshake Size # for shakes (Updated)
+        value: Small
+      - name: S/L Size # for slushies
+        value: Small
+    properties:
+      - name: V/S/M/L Size
+        constraints:
+          - type: "excludes"
+            values:
+              - value
+    items:
+          - name: Ale Eight
+          - name: Diet Ale Eight
+          - name: Coke
+          - name: Diet Coke
+          - name: Coke Zero
+          - name: Cherry Coke
+          - name: Sprite
+          - name: Mister Pibb
+          - name: Doctor Pepper # unavailable
+          - name: Diet Doctor Pepper # unavailable
+          - name: Barq's root beer
+          - name: Lemonade
+          - name: Fruit Punch
+          - name: Powerade
+          - name: hi c Orange
+          - name: Mellow Yellow
+          - name: Arnold Palmer
+          - name: Tea
+          - name: Shake
+          - name: Slushie
+          - name: Fruity Freeze Slushie
+          - name: Fanta Slushie
+          - name: Water
+          - name: Fanta
+          - name: Soda # virtual item
+          - name: diet pepsi # unavailable item.needs to be replaced by diet coke
+          - name: strawberry lemonade # unavailable item
+          - name: seven up # unavailable item - replace by sprite
+          - name: missing diet sprite variants # unavailable items
+          - name: smoothie # unavailable item
+          - name: coffee # unavailable item
+          - name: apple juice # unavailable item
+          - name: juice # virtual item
+          - name: pepsi # unavailable item
+          - name: drink # unavailable item
+
+  - name: kid's fries group  # This is actually an implied item with no option for choice.
+                             # It is implemented as a slot since we need to override the regular fries size options
+    default_properties:
+      - name: V/S/M/L/XL Size
+        value: Value
+    properties:
+      - name: V/S/M/L/XL Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Value
+    items:
+      - name: Fries
+    default_item:
+      name: Fries
+      properties:
+        - name: V/S/M/L/XL Size
+          value: Value
+
+
+  - name: kid's drinks group
+    default_properties:
+      - name: V/S/M/L Size
+        value: value
+    properties:
+      - name: V/S/M/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - value
+    items:
+          - name: Ale Eight
+          - name: Diet Ale Eight
+          - name: Coke
+          - name: Diet Coke
+          - name: Coke Zero
+          - name: Cherry Coke
+          - name: Sprite
+          - name: Mister Pibb
+          - name: Doctor Pepper # unavailable
+          - name: Diet Doctor Pepper # unavailable
+          - name: Barq's root beer
+          - name: Fanta
+          - name: Soda # virtual item
+          - name: Lemonade
+          - name: Fruit Punch
+          - name: Powerade
+          - name: hi c Orange
+          - name: Mellow Yellow
+          - name: Arnold Palmer
+          - name: Tea
+          - name: Water
+          - name: pepsi # unavailable item
+          - name: diet pepsi # unavailable item.needs to be replaced by diet coke
+          - name: strawberry lemonade # unavailable item
+          - name: seven up # unavailable item - replace by sprite
+          - name: missing diet sprite variants # unavailable items
+          - name: smoothie # unavailable item
+          - name: apple juice # unavailable item
+          - name: juice # virtual item
+
+  - name: $5 meal deal drinks group
+    default_properties:
+      - name: V/S/M/L Size # for soft drinks
+        value: value
+      - name: Milkshake Size # for shakes (Updated)
+        value: Small
+      - name: S/L Size # for slushies
+        value: Small
+    properties:
+      - name: V/S/M/L Size
+        # TODO: uncomment once the drink template exclusions are fixed.
+        # constraints:
+        #   - type: "excludes"
+        #     values:
+        #       - small
+        #   - type: "alias" # Map the regular alias to the default value
+        #     alias: Regular
+        #     value: Value
+    items:
+          - name: Ale Eight
+          - name: Diet Ale Eight
+          - name: Coke
+          - name: Diet Coke
+          - name: Coke Zero
+          - name: Cherry Coke
+          - name: Sprite
+          - name: Mister Pibb
+          - name: Doctor Pepper # unavailable
+          - name: Diet Doctor Pepper # unavailable
+          - name: Barq's root beer
+          - name: Fanta
+          - name: Soda # virtual item
+          - name: Lemonade
+          - name: Fruit Punch
+          - name: Powerade
+          - name: hi c Orange
+          - name: Mellow Yellow
+          - name: Arnold Palmer
+          - name: Tea
+          - name: Shake
+          - name: Slushie
+          - name: Fruity Freeze Slushie
+          - name: Fanta Slushie
+          - name: Water
+          - name: Drink # virtual item
+          - name: pepsi # unavailable item
+          - name: diet pepsi # unavailable item.needs to be replaced by diet coke
+          - name: strawberry lemonade # unavailable item
+          - name: seven up # unavailable item - replace by sprite
+          - name: missing diet sprite variants # unavailable items
+          - name: smoothie # unavailable item
+
+  - name: kid's main item group
+    items:
+      - name: Kid's Burger
+      - name: Kid's Cheese burger
+      - name: Kid's hot dog
+      - name: Kid's Chicken Bites
+      - name: Hot dog
+      - name: Hamburger
+      - name: Cheese burger
+
+  - name: five for five deal main item group
+    items:
+      - name: Crispy Chicken  # Virtual item that should be resolved to Spicy Chicken in this context
+      - name: Spicy Chicken
+      - name: hamburger  # virtual item that should be resolved to Cheese burger in this context
+      - name: Cheese Burger
+        properties:
+          - name: Single/Double Patty
+            constraints:
+             - type: "exclusive"
+               values:
+                - Double
+        default_properties:
+          - name: Single/Double Patty
+            value: Double
+      - name: checker burger # Double cheeseburgers are automatically resolved to checker burgers
+        properties:
+          - name: Single/Double Patty
+            constraints:
+             - type: "exclusive"
+               values:
+                - Double
+      - name: classic burger # Double cheeseburgers are automatically resolved to checker burgers
+        properties:
+          - name: Single/Double Patty
+            constraints:
+             - type: "exclusive"
+               values:
+                - Double
+        default_properties:
+        - name: Single/Double Patty
+          value: Double
+      - name: Barbecue Jacked Burger
+
+  - name: $5 meal deal main item group
+    properties:
+      - name: Single/Double Patty
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    items:
+        - name: Checker Burger # included in double upgrade
+        - name: Cheese Burger # virtual item
+        - name: Hamburger # virtual item
+        - name: Mushroom Swiss Burger
+        - name: Fry lovers Burger
+        - name: All American Cheese Burger
+        - name: Bacon Cheddar Crisp # included in double upgrade
+        - name: Spicy Chicken # included in double upgrade
+        - name: Barbecue Spicy Chicken # included in double upgrade
+        - name: Fish Sandwich # included in double upgrade
+        - name: Chili Dog # included in double upgrade
+        - name: Hot Dog # included in double upgrade
+        - name: A1 Swiss Burger # included in double upgrade
+        - name: Jacked Barbecue Cheese Burger # included in double upgrade
+        - name: Wild West Burger # included in double upgrade
+        - name: Sweet Onion Burger # included in double upgrade
+        - name: Classic Burger
+
+  - name: Tpain meal deal main item group
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_item:
+      name: Checker Burger
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    items:
+      - name: Checker Burger
+      - name: Barbecue Spicy Chicken
+
+  - name: single patty deals sandwiches group
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    items:
+      - name: Fish Sandwich
+      - name: Checker Burger
+      - name: Cheese Burger # virtual item
+      - name: Hamburger # virtual item
+      - name: Spicy Chicken
+      - name: Barbecue Spicy Chicken
+      - name: Spicy Chicken Flat bread Sandwich
+      - name: Crispy Chicken # virtual item = chicken sandwich
+      - name: Fry Seasoned Chicken Tender Wrap
+      - name: Bacon Ranch Burger
+      - name: Chili Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+             - type: "exclusive"
+               values:
+                - "1"
+      - name: Chili Cheese Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "1"
+      - name: Cheese Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "1"
+      - name: Corn Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "1"
+      - name: Hot Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "1"
+      - name: Bacon Cheddar Crisp
+      - name: Mushroom Swiss Burger
+      - name: Fry Lovers Burger
+      - name: BLT
+      - name: Chili Cheese Burger
+      - name: Classic Burger
+      - name: Honey Barbecue Bacon Burger
+      - name: BLT Burger
+
+  - name: double patty deals sandwiches group
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+    items:
+      - name: Deep Sea Double
+      - name: Fish Sandwich
+      - name: Cheese Burger # virtual item
+      - name: Hamburger # virtual item
+      - name: Checker Burger
+      - name: Spicy Chicken
+      - name: Crispy Chicken # virtual item = chicken sandwich
+      - name: Mushroom Swiss Burger
+      - name: Bacon Cheddar Crisp
+      - name: Fry Lovers Burger
+      - name: Double Barbecue Bacon Cheese Burger
+      - name: Classic Burger
+      - name: Spicy Chicken Deluxe
+      - name: TPain Cheesy Bacon Barbecue Buford
+      - name: Chili Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+             - type: "exclusive"
+               values:
+                - "2"
+        default_properties: # This should be removed once we fix the mistaken inheritance of the
+                            # default from the main item
+          - name: Chili Dog Quantity
+            value: "2"
+      - name: Chili Cheese Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "2"
+        default_properties: # This should be removed once we fix the mistaken inheritance of the
+                            # default from the main item
+          - name: Chili Dog Quantity
+            value: "2"
+      - name: Cheese Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "2"
+        default_properties: # This should be removed once we fix the mistaken inheritance of the
+                            # default from the main item
+          - name: Chili Dog Quantity
+            value: "2"
+      - name: Corn Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "2"
+        default_properties: # This should be removed once we fix the mistaken inheritance of the
+                            # default from the main item
+          - name: Chili Dog Quantity
+            value: "2"
+      - name: Hot Dog
+        properties:
+          - name: Chili Dog Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "2"
+        default_properties: # This should be removed once we fix the mistaken inheritance of the
+                            # default from the main item
+          - name: Chili Dog Quantity
+            value: "2"
+
+  - name: special sandwiches deals group
+    items:
+      - name: Big Buford
+        properties:
+          - name: Double/Triple Patty
+            constraints:
+            - type: "exclusive"
+              values:
+               - Double
+        default_properties:
+          - name: Double/Triple Patty
+            value: Double
+      - name: Classic Mother Cruncher
+      - name: Crispy Chicken # virtual item = chicken sandwich
+
+  - name: single and double deal sandwiches group
+    items:
+      - name: Fish Sandwich
+      - name: Checker Burger
+      - name: Classic Burger
+      - name: Cheese Burger # virtual item
+      - name: Hamburger # virtual item
+      - name: Spicy Chicken
+      - name: Chili Dog
+      - name: Chili Cheese Dog
+      - name: Cheese Dog
+      - name: Corn Dog # unavailable item
+      - name: Bacon Cheddar Crisp
+      - name: Mushroom Swiss Burger
+      - name: Big Buford
+      - name: Classic Mother Cruncher
+      - name: Deep Sea Double
+      - name: Spicy Chicken
+      - name: Crispy Chicken # virtual item = chicken sandwich
+      - name: Mushroom Swiss Burger
+      - name: Bacon Cheddar Crisp
+      - name: Fry Lovers Burger
+      - name: Spicy Chicken Deluxe
+#      - name: Rally burger # alias for checker burger
+      - name: BLT
+      - name: Chili Cheese Burger
+      - name: Hot Dog
+
+# coupon groups. For coupons that include two items we are currently representing
+# them as a deal with two slots, one for each item. Each such slot will have a group
+# that includes only one item, and that item would also be the default item.
+  - name: Big Buford Group
+    default_item:
+      name: Big Buford
+    items:
+      - name: Big Buford
+
+  - name: Classic Mother Cruncher Group
+    default_item:
+      name: Classic Mother Cruncher
+    items:
+      - name: Classic Mother Cruncher
+
+  - name: Fish Sandwich Group
+    default_item:
+      name: Fish Sandwich
+    items:
+      - name: Fish Sandwich
+
+  - name: Chicken Bites and Fries Group
+    default_item:
+      name: Chicken Bites and Fries Box
+    items:
+      - name: Chicken Bites and Fries Box
+
+  - name: Regular Chicken Bites and Fries Group
+    default_item:
+      name: Chicken Bites and Fries Box
+      properties:
+        - name: Chicken box size
+          value: Regular
+    default_properties:
+      - name: Chicken box size
+        value: Regular
+    properties:
+      - name: Chicken box size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Regular
+    items:
+      - name: Chicken Bites and Fries Box
+
+  - name: large drinks group # for large drink coupons
+    default_properties:
+      - name: V/S/M/L Size # for soft drinks
+        value: large
+      - name: Milkshake Size # for shakes (Updated)
+        value: Large
+      - name: S/L Size # for slushies
+        value: Large
+    properties:
+      - name: V/S/M/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - large
+    items:
+          - name: Ale Eight
+          - name: Diet Ale Eight
+          - name: Coke
+          - name: Diet Coke
+          - name: Coke Zero
+          - name: Cherry Coke
+          - name: Sprite
+          - name: Mister Pibb
+          - name: Doctor Pepper # unavailable
+          - name: Diet Doctor Pepper # unavailable
+          - name: Barq's root beer
+          - name: Fanta
+          - name: Soda # virtual item
+          - name: Lemonade
+          - name: Fruit Punch
+          - name: Powerade
+          - name: hi c Orange
+          - name: Mellow Yellow
+          - name: Arnold Palmer
+          - name: Tea
+          - name: Water
+          - name: pepsi # unavailable item
+          - name: diet pepsi # unavailable item.needs to be replaced by diet coke
+          - name: strawberry lemonade # unavailable item
+          - name: seven up # unavailable item - replace by sprite
+          - name: missing diet sprite variants # unavailable items
+          - name: slushie
+          - name: Fruity Freeze Slushie
+          - name: Fanta Slushie
+          - name: shake
+
+  - name: Large Fries Group # for large fries coupons
+    default_item:
+      name: Fries
+      properties:
+        - name: V/S/M/L/XL Size
+          value: large
+    properties:
+      - name: V/S/M/L/XL Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - large
+    default_properties:
+      - name: V/S/M/L/XL Size
+        value: Large
+    items:
+      - name: Fries
+
+  - name: Sandwiches Group # For sandwich coupons
+    items:
+      - name: All American Cheese burger
+      - name: BLT
+      - name: All American Hamburger
+      - name: Bacon Cheese Burger
+      - name: Classic Mother Cruncher
+      - name: Bacon barbecue Mother Cruncher
+      - name: Bacon Brew House Mother Cruncher
+      - name: Maple Whiskey Mother Cruncher
+      - name: Mother Cruncher
+      - name: Cheese Champ
+      - name: Smoky barbecue Cheddar
+#      - name: Cajun Burger
+      - name: Wild West Burger
+      - name: Sweet Onion Burger
+      - name: Jacked Barbecue Cheese Burger
+      - name: A1 Swiss Burger
+      - name: Bacon Sourdough Mother Cruncher Melt
+      - name: Cheddar Mother Cruncher Melt
+      - name: Tangled Barbecue Swiss Burger
+      - name: Bacon Cheesy Buford
+      - name: Cheesiest Grilled Cheese burger
+      - name: Cheesiest Grilled Cheese Spicy Chicken
+      - name: Brisket Sandwich # virtual item Barbecue Brisket Melt OR Brisket Bosswich
+      - name: Barbecue Brisket Melt
+      - name: Brisket Bosswich
+      - name: Roadhouse Bacon Burger
+      - name: Double barbecue Bacon Cheese burger
+      - name: Super Loaded Buford
+#      - name: Cheddar Buford
+#      - name: Fried Mushroom Buford
+#      - name: Bistro Buford
+      - name: Bacon Swiss Buford
+      - name: Double Bacon Tangler Burger
+      - name: Steakhouse Double Burger
+      - name: Deep Sea Double
+      - name: Barbecue Baconzilla
+      - name: Bacon Pepper Jack Buford
+      - name: Sourdough Double Melt
+      - name: Bacon Buford Sourdough Melt
+      - name: Tots A Lot Buford
+      - name: Fully Loaded Fry Burger
+      - name: Big Buford
+      - name: Smoky barbecue Bacon Buford
+      - name: Baconzilla
+      - name: hamburger
+      - name: Fry Lovers Burger
+      - name: Checker Burger
+      - name: Chili Cheese Burger
+      - name: Chili Burger
+      - name: Bacon Cheddar Crisp
+      - name: Olive Burger
+      - name: Mushroom Swiss Burger
+      - name: Fish Sandwich
+      - name: Spicy Chicken
+      - name: hot dog
+      - name: Chili Dog
+      - name: Chili Cheese Dog
+      - name: Cheese Dog
+      - name: Texas barbecue Chicken Tender Pile Up
+      - name: Chicken Tender Club Sandwich
+      - name: Chicken Tender Sandwich
+      - name: Fry Seasoned Chicken Tender Wrap
+      - name: Bacon Ranch Burger
+      - name: Philly Cheese Steak Burger
+      - name: Philly Cheese Steak Bosswich
+      - name: Classic Burger
+      - name: Barbecue Pretzel Double Stack
+
+  - name: two for four value burgers Group
+    items:
+      - name: Fully Loaded Fry Burger
+      - name: Tangled Barbecue Swiss Burger
+
+  - name: two for three promo group
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    items:
+      - name: Fish Sandwich
+      - name: Spicy Chicken
+      - name: Crispy Chicken
+
+  - name: sandwich and small fry promo sandwich group
+    items:
+      - name: Fish Sandwich
+      - name: Spicy Chicken
+      - name: Checker Burger
+      - name: Crispy Chicken
+
+  - name: Value Burger Group
+    items:
+      - name: Wild West Burger # can be $1.99/$2.49
+      - name: Sweet Onion Burger # can be $1.99/$2.49
+      - name: Bacon Cheddar Crisp # can be $1.99/$2.49
+      - name: A1 Swiss Burger # $1.99
+      - name: Jacked Barbecue Cheese Burger # $1.99
+
+combo_templates:
+  # USE THE TEMPLATES ONLY TO ADD PROPERTIES AT THE COMBO LEVEL.
+  # DO NOT USE TEMPLATES TO OVERRIDE SLOT CONTENTS. USE THE GROUPS FOR THAT
+  - name: fries and drink combo template
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Medium
+      - name: Milkshake Size 
+    default_properties:
+      - name: S/M/L Size
+        value: Small
+
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: combo with just drink template
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Medium
+      - name: Milkshake Size 
+    default_properties:
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: drinks slot
+        item_group: drinks group
+
+combos:
+  - name: Kid's Meal
+    item_slots:
+      - name: kid's main item slot
+        item_group: kid's main item group
+        parent_inherit_accepted_ingredients: True
+      - name: kid's drinks slot
+        item_group: kid's drinks group
+      - name: kid's fries slot # This is actually an implied item with no option for choice.
+                               # It is implemented as a slot since we need to override the regular fries size options
+        item_group: kid's fries group
+
+  - with_template: fries and drink combo template
+    combos:
+      - name: Big Buford Combo
+        implied_items:
+          - name: Big Buford
+      - name: Barbecue Spicy Chicken Combo
+        implied_items:
+          - name: Barbecue Spicy Chicken
+      - name: Spicy Chicken Flat bread Sandwich Combo
+        implied_items:
+          - name: Spicy Chicken Flat bread Sandwich
+      - name: TPain Cheesy Bacon Barbecue Buford Combo
+        implied_items:
+          - name: TPain Cheesy Bacon Barbecue Buford
+      - name: Coupon $1 off big buford combo
+        implied_items:
+          - name: big buford
+      - name: Smoky barbecue Bacon Buford Combo
+        implied_items:
+          - name: Smoky barbecue Bacon Buford
+      - name: Baconzilla Combo
+        implied_items:
+          - name: Baconzilla
+      - name: Cheese Champ Combo
+        implied_items:
+          - name: Cheese Champ
+      - name: Fry Lovers Burger Combo
+        implied_items:
+          - name: Fry Lovers Burger
+        default_properties:
+          - name: Single/Double Patty
+            value: Double
+
+      - name: Classic Mother Cruncher Combo
+        implied_items:
+          - name: Classic Mother Cruncher
+      - name: Bacon barbecue Mother Cruncher Combo
+        implied_items:
+          - name: Bacon barbecue Mother Cruncher
+      - name: Bacon Brew House Mother Cruncher Combo
+        implied_items:
+          - name: Bacon Brew House Mother Cruncher
+      - name: Mother Cruncher Combo # Virtual item for all types of mother cruncher combo
+        is_virtual: True
+        implied_items:
+          - name: Mother Cruncher
+      - name: Spicy Chicken Combo
+        implied_items:
+          - name: Spicy Chicken
+      - name: Checker Burger Combo
+        implied_items:
+          - name: Checker Burger
+      - name: hamburger Combo # This is a virtual item that doesn't exist in the menu. It needs to be resolved to
+      # one of the existing burger items. TODO: Add unavailable items/virtual items
+        is_virtual: True
+        implied_items:
+          - name: hamburger
+      - name: Cheese burger Combo
+        implied_items:
+          - name: Cheese burger
+      - name: Bacon Cheese burger Combo # This is a virtual item that doesn't exist in the menu. It needs to be resolved to
+      # either a baconzilla combo or an all american cheese burger combo with bacon. TODO: Add unavailable
+      # items/virtual items
+        is_virtual: True
+        implied_items:
+          - name: Bacon Cheese burger
+      - name: Crispy Chicken Combo # This is a virtual item that doesn't exist in the menu. It needs to be resolved to
+        # one of the chicken sandwich combos. TODO: Add unavailable items/virtual items
+        is_virtual: True
+        implied_items:
+          - name: Crispy Chicken
+      - name: Fish Sandwich Combo
+        implied_items:
+          - name: Fish Sandwich
+      - name: Deep Sea Double Combo
+        implied_items:
+          - name: Deep Sea Double
+      - name: hot dog Combo
+        implied_items:
+          - name: hot dog
+      - name: Chili Dog Combo
+        implied_items:
+          - name: Chili Dog
+      - name: Chili Cheese Dog Combo
+        implied_items:
+          - name: Chili Cheese Dog
+      - name: Cheese Dog Combo
+        implied_items:
+          - name: Cheese Dog
+#      - name: Rally Burger Combo # alias for checker burger combo
+#        implied_items:
+#          - name: Rally Burger
+      - name: Mushroom Swiss Burger Combo
+        implied_items:
+          - name: Mushroom Swiss Burger
+      - name: Chili Cheese Burger Combo
+        implied_items:
+          - name: Chili Cheese Burger
+      - name: Super Loaded Buford Combo
+        implied_items:
+          - name: Super Loaded Buford
+      - name: Cheddar Buford Combo
+        is_dont_carry: True
+        implied_items:
+          - name: Cheddar Buford
+      - name: Bacon Cheddar Crisp Combo
+        implied_items:
+          - name: Bacon Cheddar Crisp
+      - name: barbecue Baconzilla Combo
+        implied_items:
+          - name: barbecue Baconzilla
+      - name: Fried Mushroom Buford Combo
+        is_dont_carry: True
+        implied_items:
+          - name: Fried Mushroom Buford
+      - name: Bacon Swiss Buford Combo
+        implied_items:
+          - name: Bacon Swiss Buford
+      - name: Double Bacon Tangler Combo
+        implied_items:
+          - name: Double Bacon Tangler Burger
+      - name: Tender Combo
+        implied_items:
+          - name: Tenders
+        properties:
+          - name: Tender Quantity
+            constraints:
+              - type: "excludes"  # to avoid confusion with the S/M/L size property
+                values:
+                  - small
+                  - large
+      - name: Wing Combo
+        implied_items:
+          - name: Wings
+        properties:
+          - name: Wing Quantity
+            constraints:
+              - type: "excludes"
+                values:
+                  - '20'  # not allowed for combos
+                  - small  # to avoid confusion with the S/M/L size property
+                  - large
+      - name: Boneless Wing Combo
+        implied_items:
+          - name: Boneless Wings
+        properties:
+          - name: Wing Quantity
+            constraints:
+              - type: "excludes"
+                values:
+                  - '20'
+              - type: "alias"
+                alias: large
+                value: '10'
+      - name: All American Cheese burger Combo
+        implied_items:
+          - name: All American Cheese burger
+      - name: All American Hamburger Combo
+        implied_items:
+          - name: All American Hamburger
+      - name: Olive Burger Combo
+        implied_items:
+          - name: Olive Burger
+      - name: BLT Combo
+        implied_items:
+          - name: BLT
+      - name: BLT Burger Combo
+        implied_items:
+          - name: BLT Burger
+      - name: Honey Barbecue Bacon Burger Combo
+        implied_items:
+          - name: Honey Barbecue Bacon Burger
+      - name: Buckle Up Buford Combo
+        implied_items:
+          - name: Buckle Up Buford
+      - name: Texas Barbecue Double Combo
+        implied_items:
+          - name: Texas Barbecue Double
+      - name: Smoky barbecue Cheddar Combo
+        implied_items:
+          - name: Smoky barbecue Cheddar
+      - name: Bistro Buford Combo
+        is_dont_carry: True
+        implied_items:
+          - name: Bistro Buford
+      - name: Chicken Tender Sandwich Combo
+        implied_items:
+          - name: Chicken Tender Sandwich
+      - name: Chicken Tender Club Sandwich Combo
+        implied_items:
+          - name: Chicken Tender Club Sandwich
+      - name: Steakhouse Double Burger Combo
+        implied_items:
+          - name: Steakhouse Double Burger
+#      - name: Memphis barbecue Buford Combo # not offered anymore
+#        implied_items:
+#          - name: Memphis barbecue Buford
+      - name: Wild West Burger Combo
+        implied_items:
+           - name: Wild West Burger
+      - name: Sweet Onion Burger Combo
+        implied_items:
+           - name: Sweet Onion Burger
+      - name: Jacked Barbecue Cheese Burger Combo
+        implied_items:
+           - name: Jacked Barbecue Cheese Burger
+      - name: A1 Swiss Burger Combo
+        implied_items:
+           - name: A1 Swiss Burger
+      - name: Bacon Pepper Jack Buford Combo
+        implied_items:
+           - name: Bacon Pepper Jack Buford
+      - name: Sourdough Double Melt Combo
+        implied_items:
+           - name: Sourdough Double Melt
+      - name: Bacon Buford Sourdough Melt Combo
+        implied_items:
+           - name: Bacon Buford Sourdough Melt
+      - name: Bacon Sourdough Mother Cruncher Melt Combo
+        implied_items:
+           - name: Bacon Sourdough Mother Cruncher Melt
+      - name: Cheddar Mother Cruncher Melt Combo
+        implied_items:
+           - name: Cheddar Mother Cruncher Melt
+      - name: Tots A Lot Buford Combo
+        implied_items:
+           - name: Tots A Lot Buford
+      - name: Barbecue Brisket Melt Combo
+        implied_items:
+           - name: Barbecue Brisket Melt
+      - name: Brisket Sandwich Combo  # Virtual item that should be resolved to either Barbecue Brisket Melt Combo or Brisket Bosswich Combo
+        is_virtual: True
+        implied_items:
+          - name: Barbecue Brisket Melt
+          - name: Brisket Bosswich
+      - name: Brisket Bosswich Combo
+        implied_items:
+           - name: Brisket Bosswich
+      - name: Bacon Cheesy Buford Combo
+        implied_items:
+           - name: Bacon Cheesy Buford
+      - name: Cheesiest Grilled Cheese burger Combo
+        implied_items:
+           - name: Cheesiest Grilled Cheese burger
+      - name: Cheesiest Grilled Cheese Spicy Chicken Combo
+        implied_items:
+           - name: Cheesiest Grilled Cheese Spicy Chicken
+      - name: Fry Seasoned Chicken Tender Wrap Combo
+        implied_items:
+           - name: Fry Seasoned Chicken Tender Wrap
+      - name: Bacon Ranch Burger Combo
+        implied_items:
+          - name: Bacon Ranch Burger
+      - name: Philly Cheese Steak Burger Combo
+        implied_items:
+          - name: Philly Cheese Steak Burger
+      - name: Philly Cheese Steak Bosswich Combo
+        implied_items:
+          - name: Philly Cheese Steak Bosswich
+      - name: Classic Burger Combo
+        implied_items:
+          - name: Classic Burger
+      - name: Barbecue Pretzel Double Stack Combo
+        implied_items:
+          - name: Barbecue Pretzel Double Stack
+      - name: Roadhouse Bacon Burger Combo
+        implied_items:
+          - name: Roadhouse Bacon Burger
+      - name: Double Bacon Philly Burger Combo
+        implied_items:
+          - name: Double Bacon Philly Burger
+      - name: Bacon And Egg Sandwich Combo
+        implied_items:
+          - name: Bacon And Egg Sandwich
+      - name: Cheesy Egg Sandwich Combo
+        implied_items:
+          - name: Cheesy Egg Sandwich
+      - name: Garlic Swiss Clucker Combo
+        implied_items:
+          - name: Garlic Swiss Clucker
+      - name: Cheesy Bacon Clucker Combo
+        implied_items:
+          - name: Cheesy Bacon Clucker
+      - name: Finish Line Burger Combo
+        implied_items:
+          - name: Finish Line Burger
+      - name: Barbecue Buford Combo
+        implied_items:
+          - name: Barbecue Buford
+      - name: Barbecue Double Combo
+        implied_items:
+          - name: Barbecue Double
+      - name: Barbecue Jacked Burger Combo
+        implied_items:
+          - name: Barbecue Jacked Burger
+
+
+  - with_template: combo with just drink template
+    combos:
+      - name: Chicken Bites and Fries Box Combo
+        implied_items:
+          - name: Chicken Bites and Fries Box
+        properties:
+          - name: S/M/L Size
+            constraints:
+              - type: "excludes"
+                values:
+                  - regular # since this can be confused with the amount of chicken property
+          - name: Chicken Box Size
+            constraints:
+              - type: "excludes" # to avoid confusion with the S/M/L size property
+                values:
+                  - small
+                  - large
+      - name: Texas barbecue Chicken Tender Pile Up Combo
+        implied_items:
+          - name: Texas barbecue Chicken Tender Pile Up
+      - name: Bayou Tender Stack Combo
+        implied_items:
+          - name: Bayou Tender Stack
+deals:
+  - name: two for four something
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: first sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+
+  - name: two for four something meal
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: two for five something
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: first sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+
+  - name: two for five something meal
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: two for six something
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: first sandwich
+        item_group: single and double deal sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single and double deal sandwiches group
+        parent_inherit_accepted_ingredients: True
+
+  - name: two for six something meal
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: single and double deal sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single and double deal sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: two for seven something
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+    item_slots:
+      - name: first sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+
+  - name: two for seven something meal
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: two for eight something
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+    item_slots:
+      - name: first sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+
+  - name: two for eight something meal
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: double patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: two for x general
+    properties:
+      - name: Single/Double Patty
+    item_slots:
+      - name: first sandwich
+        item_group: single and double deal sandwiches group
+      - name: second sandwich
+        item_group: single and double deal sandwiches group
+
+  - name: two for x general meal
+    properties:
+      - name: Single/Double Patty
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: single and double deal sandwiches group
+      - name: second sandwich
+        item_group: single and double deal sandwiches group
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: two for x special sandwiches
+    item_slots:
+      - name: first sandwich
+        item_group: special sandwiches deals group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: special sandwiches deals group
+        parent_inherit_accepted_ingredients: True
+
+  - name: two for x special sandwiches meal
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: first sandwich
+        item_group: special sandwiches deals group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: special sandwiches deals group
+        parent_inherit_accepted_ingredients: True
+      - name: first fries slot
+        item_group: fries group
+      - name: first drinks slot
+        item_group: drinks group
+      - name: second fries slot
+        item_group: fries group
+      - name: second drinks slot
+        item_group: drinks group
+
+  - name: Fries and Drink Add-on
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: S/M/L Size
+        value: Small
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: 10 Burgers Bag
+    implied_items:
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+      - name: All American Cheese burger
+
+  - name: Family Bundle All American burger
+    implied_items:
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: All American Hamburger
+      - name: Fries
+      - name: Fries
+      - name: Fries
+      - name: Fries
+      - name: Fries
+
+  - name: Five for Five Deal
+
+    properties:
+      - name: V/S/M/L Size
+        # The 'regular' size will not have a defined alias, as it should be resolved individually for each subitem.
+    default_properties:
+      - name: V/S/M/L Size
+        value: Regular # This isn't accurate since for drinks other than shake and slushie the default size is value
+                     # and there is no "small" size
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+      - name: main item slot
+        item_group: five for five deal main item group
+        parent_inherit_accepted_ingredients: True
+      - name: drinks slot
+        item_group: $5 meal deal drinks group
+    implied_items:
+      - name: Apple Pie
+    # commented out since we don't currently have such an item and the user rarely refers to it
+    #      - name: Small Chicken Bites
+    ingredient_slots: # Currently nothing is done with this slot
+      - name: dipping slot
+        ingredient_group: regular dippings group
+
+  - name: $5 Meal Deal
+    properties:
+      # The 'regular' size will not have a defined alias, as it should be resolved individually for each subitem.
+      - name: V/S/M/L Size
+    default_properties:
+      - name: V/S/M/L Size
+        value: Small
+
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+      - name: main item slot
+        item_group: $5 meal deal main item group
+        parent_inherit_accepted_ingredients: True
+      - name: drinks slot
+        item_group: $5 meal deal drinks group
+    #    implied_items: # commented out since we don't currently have such an item and the user rarely refers to it
+    #      - name: Small Chicken Bites
+    ingredient_slots: # Currently nothing is done with this slot
+      - name: dipping slot
+        ingredient_group: regular dippings group
+
+  - name: $4 Unbeatable Meal Deal
+    properties:
+      # The 'regular' size will not have a defined alias, as it should be resolved individually for each subitem.
+      - name: V/S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Value
+            value: Small
+          - type: "alias"
+            alias: Regular
+            value: Value
+    default_properties:
+      - name: V/S/M/L Size
+        value: Small
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+      - name: main item slot
+        item_group: five for five deal main item group
+        parent_inherit_accepted_ingredients: True
+      - name: drinks slot
+        item_group: $5 meal deal drinks group
+    implied_items: # commented out since we don't currently have such an item and the user rarely refers to it
+      - name: Apple Pie
+
+  - name: Tpain Meal Deal # unavaliable item
+    is_dont_carry: True
+    properties:
+      - name: V/S/M/L Size
+    default_properties:
+      - name: V/S/M/L Size
+        value: Regular # This isn't accurate since for drinks other than shake and slushie the default size is value
+                     # and there is no "small" size
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+      - name: main item slot
+        item_group: Tpain meal deal main item group
+        parent_inherit_accepted_ingredients: True
+      - name: drinks slot
+        item_group: $5 meal deal drinks group
+    #    implied_items: # commented out since we don't currently have such an item and the user rarely refers to it
+    #      - name: 8pc barbecue chicken bite
+    ingredient_slots: # Currently nothing is done with this slot
+      - name: dipping slot
+        ingredient_group: regular dippings group
+
+  - name: Meal Box # Virtual item - should be resolved to either $5 meal deal or the chicken bites box combo
+    is_virtual: True
+    properties:
+       # The 'regular' size will not have a defined alias, as it should be resolved individually for each subitem.
+      - name: V/S/M/L Size
+      - name: Chicken Box Size
+    default_properties:
+      - name: V/S/M/L Size
+        value: small # This isn't accurate since for drinks other than shake and slushie the default size is value
+                     # and there is no "small" size
+    item_slots:
+      - name: fries slot
+        item_group: fries group
+      - name: main item slot
+        item_group: $5 meal deal main item group
+#        parent_inherit_accepted_ingredients: True
+      - name: drinks slot
+        item_group: $5 meal deal drinks group
+    implied_items:
+      - name: Chicken Bites and Fries Box
+    ingredient_slots: # Currently nothing is done with this slot
+      - name: dipping slot
+        ingredient_group: regular dippings group
+
+  - name: five dollar deal # Virtual item - should be resolved to either $5 meal deal or the two for five deal
+    is_virtual: True
+    # The 'regular' size will not have a defined alias, as it should be resolved individually for each subitem.
+    properties:
+      - name: V/S/M/L Size
+    default_properties:
+      - name: V/S/M/L Size
+        value: small # This isn't accurate since for drinks other than shake and slushie the default size is value
+                     # and there is no "small" size
+    item_slots:
+      # $5 dollar meal deal slots
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: $5 meal deal drinks group
+      - name: main item slot
+        item_group: $5 meal deal main item group
+      # 2 for 5 slots
+      - name: first sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: single patty deals sandwiches group
+        parent_inherit_accepted_ingredients: True
+
+# Coupons and promos
+# Coupons should always start with the word "coupon"
+# Promos should always start with the word "promo"
+
+# Representation:
+# Specific single item coupons are represented as a deal with the specific item as an
+# implied item. If there are restrictions on the size or other properties, that property
+# would be added explicitly to the item with the relevant constraints.
+#
+# If the relevant single item is a combo or a deal - it CAN NOT be added as an implied item.
+# In that case please just add a new combo with that item name - right after the original combo
+# or deal. See above the: Coupon $1 off big buford combo
+#
+# If a coupon is for a category of items (like "drink for 1$") - then it should be added as
+# a deal with a slot for the relevant item category.
+#
+# If a single item coupon is dependent on another item (large fries with a purchase of a slushie) you
+# can currently treat it just as a regular single item coupon. We might change this in the future.
+#
+# If a coupon includes two items, it should be represented as a deal with two slots, where each
+# slot's group can contain only one item - the coupon item and that item would also be the slots
+# default value.
+#
+# If the items in a single or double coupon have a special size or other property restriction this
+# needs to be reflected in the group definition.
+
+  - name: Coupon large fry for a dollar
+    Properties:
+      - name: V/S/M/L/XL Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - large
+    default_properties:
+      - name: V/S/M/L/XL Size
+        value: Large
+    implied_items:
+      - name: Fries
+
+  - name: Coupon Free Big Buford
+    implied_items:
+    - name: Big Buford
+
+  - name: Coupon Free 4 pc Monsterella Stix
+    properties:
+      - name: Monsterella Piece Quantity
+        constraints:
+          - type: "exclusive"
+            values:
+              - "4"
+    default_properties:
+      - name: Monsterella Piece Quantity
+        value: "4"
+    implied_items:
+      - name: monsterella stix
+
+  - name: Coupon Free Regular Fully Loaded Fries
+    properties:
+      - name: S/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    implied_items:
+      - name: Fully Loaded Fries
+
+  - name: Coupon Free Three piece Tenders
+    properties:
+      - name: Tender Quantity
+        constraints:
+          - type: "exclusive"
+            values:
+              - "3"
+    default_properties:
+      - name: Tender Quantity
+        value: "3"
+    implied_items:
+      - name: tenders
+
+  - name: Coupon Free Three piece Tenders for a Large Fries Purchase
+    properties:
+      - name: Tender Quantity
+        constraints:
+          - type: "exclusive"
+            values:
+              - "3"
+    default_properties:
+      - name: Tender Quantity
+        value: "3"
+    implied_items:
+      - name: Tenders
+
+  - name: Coupon Free Regular Slushie
+    properties:
+      - name: S/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - large
+    default_properties:
+      - name: S/L Size
+        value: Large
+    implied_items:
+      - name: Slushie
+
+  - name: Coupon Free Chili Cheese Fries
+    properties:
+      - name: S/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    implied_items:
+      - name: chili cheese fries
+
+  - name: Coupon Small Shake for ninety nine cents
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - small
+    default_properties:
+      - name: S/M/L Size
+        value:
+          Small
+    implied_items:
+      - name: Shake
+
+  - name: Coupon Regular Chicken Bites and Fries Box for a dollar
+    properties:
+      - name: Chicken Box Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Regular
+    default_properties:
+      - name: Chicken Box Size
+        value: Regular
+    implied_items:
+      - name: Chicken Bites and Fries Box
+
+  - name: Coupon Regular Fully Loaded Fries for two forty nine
+    properties:
+      - name: S/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    implied_items:
+      - name: Fully Loaded Fries
+
+  - name: Coupon Free Funnel Cake Fries
+    implied_items:
+     - name: Funnel Cake Fries
+
+  - name: Coupon large drink for a dollar
+    item_slots:
+      - name: drinks slot
+        item_group: large drinks group
+
+  - name: Coupon Free Sandwich
+    item_slots:
+      - name: main item slot
+        item_group: Sandwiches Group
+
+  - name: Coupon Free Burger
+    item_slots:
+      - name: main item slot
+        item_group: Sandwiches Group
+
+  - name: Coupon Free Sandwich for a Large Drink
+    item_slots:
+      - name: main item slot
+        item_group: Sandwiches Group
+
+  - name: Coupon Bogo Big Buford
+    item_slots:
+      - name: first sandwich
+        item_group: Big Buford Group
+      - name: second sandwich
+        item_group: Big Buford Group
+
+  - name: Coupon Bogo Fish Sandwich
+    item_slots:
+      - name: first sandwich
+        item_group: Fish Sandwich Group
+      - name: second sandwich
+        item_group: Fish Sandwich Group
+
+  - name: Coupon Bogo Classic Mother Cruncher
+    item_slots:
+      - name: first sandwich
+        item_group: Classic Mother Cruncher Group
+      - name: second sandwich
+        item_group: Classic Mother Cruncher Group
+
+  - name: Coupon Bogo Large Fry
+    item_slots:
+      - name: first bogo slot
+        item_group: Large Fries Group
+      - name: second bogo slot
+        item_group: Large Fries Group
+
+  - name: Coupon Buy One Get one for a dollar Chicken Bites and Fries Box
+    item_slots:
+      - name: first bogo slot
+        item_group: Chicken Bites and Fries Group
+      - name: second bogo slot
+        item_group: Chicken Bites and Fries Group
+
+  - name: Coupon Bogo Chicken Bites and Fries Box
+    item_slots:
+      - name: first bogo slot
+        item_group: Chicken Bites and Fries Group
+      - name: second bogo slot
+        item_group: Chicken Bites and Fries Group
+
+  - name: Promo Value Burger for dollar ninety nine
+    item_slots:
+      - name: main item slot
+        item_group: Value Burger Group
+
+  - name: Promo two dollar regular chicken bites box
+    properties:
+      - name: Chicken Box Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Regular
+    default_properties:
+      - name: Chicken Box Size
+        value: Regular
+    implied_items:
+     - name: Chicken Bites and Fries Box
+
+  - name: Promo dollar Wings
+    implied_items:
+     - name: Wings
+
+  - name: Promo two for four value burgers
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: first sandwich
+        item_group: two for four value burgers Group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: two for four value burgers Group
+        parent_inherit_accepted_ingredients: True
+
+  - name: promo sandwich and small fry for three something
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Small
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: S/M/L Size
+        value: Small
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: main item slot
+        item_group: sandwich and small fry promo sandwich group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+
+  - name: promo cheese double burger and large fry for three dollar
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "exclusive"
+            values:
+              - Large
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+    default_properties:
+      - name: S/M/L Size
+        value: Large
+      - name: Single/Double Patty
+        value: Double
+    implied_items:
+      - name: Cheese Burger
+      - name: Fries
+
+
+  - name: Promo two for three
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: first sandwich
+        item_group: two for three promo group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: two for three promo group
+        parent_inherit_accepted_ingredients: True
+
+  - name: Promo two for three meal
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+    item_slots:
+      - name: first sandwich
+        item_group: two for three promo group
+        parent_inherit_accepted_ingredients: True
+      - name: second sandwich
+        item_group: two for three promo group
+        parent_inherit_accepted_ingredients: True
+      - name: fries slot
+        item_group: fries group
+      - name: drinks slot
+        item_group: drinks group
+
+  - name: Promo Two Apple Pies For A Dollar
+    implied_items:
+     - name: Apple Pie
+     - name: Apple Pie
+
+  - name: 10 Dollar Cheese Double Burger Bag
+    properties:
+      - name: Single/Double Patty
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+    implied_items:
+      - name: Cheese Burger
+      - name: Cheese Burger
+      - name: Cheese Burger
+      - name: Cheese Burger
+      - name: Cheese Burger

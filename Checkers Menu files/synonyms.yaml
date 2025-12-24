@@ -1,0 +1,3080 @@
+# This file contains synonyms for Checkers menu items.
+# This synonym file is used in the LLM service. There, each item will get its name as a synonym of
+# itself even if it is not explicitly stated here.
+
+# items, deals, and ingredient names
+$5 meal deal:
+  - five dollar meal deal
+  - five dollar meal special
+  - five dollar deal with chicken bites
+  - five dollar meal with chicken
+  - five dollar deal with small chicken bites
+  - five dollar biggie bag
+  - five dollar meal
+  - five dollar box
+  - biggie bag
+  #  five dollar special: 5  # can also be two for five
+  #  five dollar deal: 5 # can also be two for five
+$4 unbeatable meal deal:
+- unbeatable deal
+- unbeatable meal
+- four dollar meal
+- four dollar deal
+- four for four dollar
+- four for four something
+- four for four
+- four for four deal
+- four for four meal
+- four dollar meal deal
+- $4 meal deal
+- four dollar combo deal
+- four dollar unbeatable meal
+- $4 unbeatable meal
+- four dollar unbeatable deal
+- unbeatable four dollar deal
+- unbeatable four dollar meal
+- unbeatable meal deal
+- four dollar bundle
+- four dollar unbeatable
+- four dollar bag
+- four dollar combo
+- unbeatable four dollar
+- deal for four dollars
+- four dollar box
+- four dollar
+- glo rillas unbeatable meal deal
+- glo rillas meal deal
+- glo rillas value meal
+- value bundle
+- value meal deal
+- value deal
+- glo's deal
+tpain meal deal:
+- five dollar tpain meal deal
+- five dollar tpain meal
+- five dollar tpain deal
+- five dollar tpain real
+- five dollar tpain for real
+- five dollar tpain real deal
+- five dollar tpain for real deal
+- five dollar tpain real meal
+- five dollar tpain for real meal
+- tpain five dollar deal
+- tpain five dollar meal
+- tpain meal deal
+- tpain deal for five dollars
+- tpain meal for five dollars
+- tpain real meal
+- tpain real deal
+- tpain real for five
+- tpain real deal for five
+- tpain real meal for five
+- tpain real for five dollars
+- tpain real deal for five dollars
+- tpain real meal for five dollars
+- tpain for real meal five dollars
+- tpain for real meal
+- tpain for real deal
+10 burgers bag:
+- ten burger bag
+- ten burger special
+- ten burger deal
+- special ten burger
+- ten all american hamburgers
+- ten all american burgers
+- ten all american cheese burgers
+- ten american cheese burgers
+- ten cheese burgers bag
+- ten cheese burgers deal
+- ten dollar bag
+family bundle all american burger:
+- family bundle all american burger
+- family meal
+- family bundle
+- family burger meal
+- family meal deal
+- family burger bundle
+- all american burger family bundle
+- all american burger for family
+- all american family bundle
+- all american burger family meal
+- all american burger family deal
+- five pm family bundle
+- five pm family deal
+- five pm family
+10 dollar cheese double burger bag:
+- ten dollar burger bag cheese double burger
+- ten dollar cheese double burger bag
+- ten dollar cheese double burger
+- ten dollar double cheese burger
+- five cheese double burger deal
+- five cheese double burger bag
+- five double cheese burger bag
+- five double cheese burger deal
+- special five cheese double burger
+- special five double cheese burger
+- five cheese double burger special
+- five double cheese burger special
+- five burger bag
+a1 steak sauce:
+- a one steak sauce
+- steak sauce
+- a one sauce
+all american cheese burger:
+  - all american cheese burger
+  - american cheese burger
+  - one dollar burger
+  - one dollar cheese burger
+  - dollar burger
+  - dollar cheese burger
+# - regular cheeseburger # we have a special cheese burger item for that  - can't this be the checker burger?
+all american cheese burger combo:
+- all american cheese burger combo
+- american cheese burger combo
+#- regular cheeseburger combo # we have a special cheese burger item for that - can't this be the checker burger?
+all american hamburger:
+- all american hamburger
+- all american burger
+- american hamburger
+- regular hamburger
+all american hamburger combo:
+- all american hamburger combo
+- all american burger combo
+- american hamburger combo
+- regular hamburger combo
+ale eight:
+- ale eight
+- ale
+- ginger ale
+- ginger beer
+- ginger ale soda
+- eight one ginger ale
+- eight one ale
+- ale eight one
+angry buffalo sauce:
+- angry buffalo sauce
+- angry buffalo
+- hot buffalo
+apple juice:
+- apple juice
+apple pie:
+  - apple pie
+  - apple turnover
+  - apple tart # rarely used
+  - cinnamon pie # rarely used
+arnold palmer:
+  - arnold palmer
+  - arnold palmer drink
+#  half lemonade: 1 # rarely used
+  - half tea half lemonade
+  - half sweet tea half lemonade
+  - half lemonade half tea
+  - half lemonade half sweet tea
+bacon:
+- bacon
+bacon and egg sandwich:
+- bacon and egg sandwich
+- bacon egg sandwich
+- egg bacon sandwich
+- bacon egg and cheese sandwich
+- egg and bacon sandwich
+- cheesy bacon egg sandwich
+bacon and egg sandwich combo:
+- bacon and egg sandwich combo
+- bacon egg sandwich combo
+- egg bacon sandwich combo
+- bacon egg and cheese sandwich combo
+- egg and bacon sandwich combo
+- cheesy bacon egg sandwich combo
+- bacon and egg combo
+- bacon egg combo
+- egg bacon combo
+- bacon egg and cheese combo
+- egg and bacon combo
+- cheesy bacon egg combo
+bacon barbecue mother cruncher:
+- bacon barbecue mother cruncher
+- bacon barbecue mother cruncher sandwich
+- bacon mother cruncher
+- bacon mother cruncher sandwich
+- bacon barbecue cruncher
+- bacon barbecue cruncher sandwich
+- number eight sandwich # TODO: Add aliases
+bacon barbecue mother cruncher combo:
+ - bacon barbecue mother cruncher combo
+ - bacon mother cruncher combo
+ - bacon barbecue cruncher combo
+ - number eight # TODO: Add aliases
+ - number eight combo
+bacon brew house mother cruncher:
+- bacon brew house mother cruncher
+- bacon brew house mother cruncher sandwich
+- bacon brew house cruncher
+- brew house mother cruncher
+- brew house mother cruncher sandwich
+- brew house cruncher
+# - bacon mother cruncher - why cant this be the bacon barbecue mother cruncher?
+bacon brew house mother cruncher combo:
+- bacon brew house mother cruncher combo
+- bacon brew house cruncher combo
+- brew house mother cruncher combo
+- brew house cruncher combo
+bacon brewhouse sauce:
+- bacon brew house sauce
+- bacon brew house
+- brew house sauce
+bacon cheddar crisp:
+- bacon cheddar crisp
+- bacon cheddar burger
+- bacon cheddar sandwich
+- bacon crisp
+- bacon crisp sandwich
+- cheddar crisp
+- cheddar crisp sandwich
+bacon cheddar crisp combo:
+- bacon cheddar crisp combo
+- bacon cheddar burger combo
+- bacon crisp combo
+- cheddar crisp combo
+bacon cheese burger:
+- bacon cheese burger
+bacon cheese burger combo:
+- bacon cheese burger combo
+bacon chips:
+- bacon chip
+- bacon chips
+- bacon crumble
+- bacon bit
+- bacon bits
+bacon jam:
+- bacon jam
+bacon ranch burger:
+- ranch bacon burger
+- ranch burger
+- ranch cheese burger
+- bacon ranch cheese burger
+bacon ranch burger combo:
+- bacon ranch burger combo
+- ranch bacon burger combo
+- ranch burger combo
+- ranch cheese burger combo
+- bacon ranch cheese burger combo
+bacon swiss buford:
+- bacon swiss buford
+- bacon swiss buford sandwich
+- swiss buford
+- swiss buford sandwich
+bacon swiss buford combo:
+- bacon swiss buford combo
+- swiss buford combo
+baconzilla:
+- baconzilla
+- bacon deluxe zilla
+- deluxe baconzilla
+- zilla
+- baconzilla sandwich
+- number three sandwich # TODO: Add aliases
+- baconator # - old name
+baconzilla combo:
+- baconzilla combo
+- number three
+- number three combo
+- baconator combo
+bag of ice:
+- bag of ice
+- ice bag
+barbecue baconzilla:
+- barbecue baconzilla
+- barbecue baconzilla sandwich
+- baconzilla barbecue
+- baconzilla barbecue sandwich
+barbecue baconzilla combo:
+- barbecue baconzilla combo
+- baconzilla barbecue combo
+barbecue pretzel double stack:
+- barbecue pretzel double stack
+- barbecue double stack
+- barbecue pretzel stack
+- pretzel double stack
+- barbecue pretzel burger
+- pretzel stack
+- pretzel burger
+barbecue pretzel double stack combo:
+- barbecue pretzel double stack combo
+- barbecue double stack combo
+- barbecue pretzel stack combo
+- pretzel double stack combo
+- barbecue pretzel burger combo
+- pretzel stack combo
+- pretzel burger combo
+barbecue: # sauced chicken box flavor
+- barbecue
+- barbecue sauce
+barbecue dry rub:
+- barbecue dry rub
+- dry rub
+- barbecue rub
+barbecue spicy chicken:
+# - barbecue chicken # this could also refer to Texas barbecue Chicken Tender Pile Up
+- barbecue chicken sandwich
+- barbecue spicy chicken
+- barbecue spicy chicken sandwich
+- spicy barbecue chicken
+- spicy barbecue chicken sandwich
+barbecue spicy chicken combo:
+# - barbecue chicken combo # this could also refer to Texas barbecue Chicken Tender Pile Up combo
+- barbecue chicken sandwich combo
+- barbecue spicy chicken sandwich combo
+- barbecue spicy chicken combo
+- spicy barbecue chicken combo
+- spicy barbecue chicken sandwich combo
+barbecue sauce: # ingredient and dipping cup
+- barbecue sauce
+- barbecue
+barq's root beer:
+- barq's
+- barq's root beer
+- bark # This and the next are defined for typical ASR mistakes
+- bark root beer
+- bark root beer soda
+- root beer # barq's is the only root beer Checkers carries
+- root beer soda
+- barq's soda
+- barq's root beer soda
+bayou tender stack:
+- bayou tender stack
+- bayou tender
+- bayou stack
+- tender stack
+- stack tender
+bayou tender stack combo:
+- bayou tender stack combo
+- bayou tender combo
+- bayou stack combo
+- tender stack combo
+- bayou combo
+- bayou tender stack meal
+- bayou tender meal
+- bayou stack meal
+- tender stack meal
+- bayou meal
+- stack tender combo
+- stack tender meal
+big buford:
+- buford
+- big buford
+- big buford sandwich
+- number one sandwich # TODO: Add aliases
+big buford combo:
+- big buford combo
+- number one
+- number one combo
+- buford combo
+bistro buford:
+- bistro buford
+- bistro buford sandwich
+bistro buford combo:
+- bistro buford combo
+blt:
+- blt
+- blt sandwich
+blt combo:
+- blt combo
+blt burger:
+- blt burger
+blt burger combo:
+- blt burger combo
+blue cheese sauce:
+- blue cheese sauce
+- blue cheese
+boneless wing combo:
+- boneless wing combo
+boneless wings:
+- boneless wing
+bottom buns:
+- bottom buns
+- two bottom buns
+- both bottom buns
+bowl of chili:
+- bowl of chili
+- cup of chili
+- side of chili
+brisket:
+- brisket
+brisket loaded fries:
+- brisket loaded fry
+- brisket loaded french fry
+- brisket fry
+- brisket french fry
+buckle up buford:
+- buckle up buford
+- buckle buford
+- buckle burger
+buckle up buford combo:
+- buckle up buford combo
+- buckle buford combo
+- buckle burger combo
+buffalo sauce:
+- buffalo sauce
+- buffalo
+bun:
+- bun
+- bread
+# buford: # buford virtual item
+# - buford
+# buford combo: # buford virtual item
+# - buford combo
+buford bites:
+- buford bites
+burnt ends:
+- burnt ends
+cajun burger:
+- cajun burger
+#Cajun seasoning:
+#- Cajun seasoning
+#- chicken seasoning
+caramel ingredient:
+- caramel
+- caramel flavor
+checker burger:
+- checker burger
+- rally burger
+- junior checker burger
+- checker burger junior
+- checker junior
+checker burger combo:
+- checker burger combo
+- rally burger combo
+cheddar buford:
+- cheddar buford
+- cheddar buford sandwich
+cheddar buford combo:
+- cheddar buford combo
+cheese:
+- cheese
+- american cheese
+cheese champ:
+- cheese champ
+- cheese champ sandwich
+- cheese champ burger
+- champ
+- champ sandwich
+- champ burger
+- number four sandwich # TODO: Add aliases
+cheese champ combo:
+- cheese champ combo
+- champ combo
+- champ burger combo
+- number four
+- number four combo
+cheese dog:
+- cheese dog
+cheese dog combo: # noise module will also create dog -> hot dog variations
+- cheese dog combo
+cheese fries:
+- cheese fry
+cheese sauce:
+- cheese sauce
+- nacho cheese
+- melted cheese
+- cheddar cheese sauce
+- cheddar cheese
+cheese steak bites:
+- cheese steak bite
+- steak bite
+- cheese bite
+- philly cheese steak bite
+- philly bite
+- philly cheese bite
+- philly steak bite
+cheesecake ingredient:
+- cheesecake filling
+- cheesecake
+cheesy bacon clucker:
+- name: number seven
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+- name: number seven sandwich
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+- cheesy bacon clucker
+- cheesy bacon burger
+- cheesy bacon
+- bacon clucker
+- chicken bacon clucker
+- cheesy chicken bacon burger
+- bacon cheesy burger
+- cheese clucker
+- cheese clucker burger
+cheesy bacon clucker combo:
+- name: number seven combo
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+- cheesy bacon clucker combo
+- cheesy bacon burger combo
+- cheesy bacon combo
+- bacon clucker combo
+- chicken bacon clucker combo
+- cheesy chicken bacon burger combo
+- bacon cheesy burger combo
+- cheese clucker combo
+- cheese clucker burger combo
+- cheesy bacon clucker meal
+- cheesy bacon burger meal
+- cheesy bacon meal
+- bacon clucker meal
+- chicken bacon clucker meal
+- cheesy chicken bacon burger meal
+- bacon cheesy burger meal
+- cheese clucker meal
+- cheese clucker burger meal
+cheesy egg sandwich:
+- cheesy egg sandwich
+- egg cheesy sandwich
+- cheese and egg sandwich
+- egg and cheese sandwich
+- cheesy egg
+- egg cheesy
+- cheese and egg
+- egg and cheese
+cheesy egg sandwich combo:
+- cheesy egg sandwich combo
+- egg cheesy sandwich combo
+- cheese and egg sandwich combo
+- egg and cheese sandwich combo
+- cheesy egg combo
+- egg cheesy combo
+- cheese and egg combo
+- egg and cheese combo
+cherry ingredient: # Dessert ingredient in ice cream, shake and Sundae
+- cherry
+cherry coke:
+- cherry coke
+- cherry cola
+- cherry coke soda
+- cherry cola soda
+chicken bites and fries box:
+- chicken bite and fry box
+- chicken bite and fry
+- chicken bite box
+- chicken fry bites box
+- chicken bite
+- bite and fry
+- bite box
+- chicken box
+- popcorn chicken
+- popcorn chicken box
+- nugget box
+- nugget in a box
+#- number nine box # commented out since it could also mean the bite box combo
+- bites
+chicken bites and fries box combo:
+- chicken bite and fry box combo
+- chicken bite and fry combo
+- bites and fry or drink combo
+- bites and fry and drink combo
+- chicken bite combo
+- bite and fry combo
+- bite box combo
+- chicken box combo
+- popcorn chicken combo
+- popcorn chicken box combo
+- number nine
+- number nine combo
+- bites combo
+- chicken bites with the drink
+- chicken bites and a drink
+- bites with drink
+- bites box with the drink
+- bites box and a drink
+- bites plus the drink
+- chicken bites plus the drink
+- chicken bites box with the drink
+- chicken bites box plus a drink
+- nugget box combo
+- nugget in a box combo
+chicken patty:
+- chicken patty
+chicken tender club sandwich:
+- chicken tender club sandwich
+- tender club sandwich
+- chicken club sandwich
+- club sandwich
+chicken tender club sandwich combo:
+- chicken tender club sandwich combo
+- tender club sandwich combo
+- chicken club sandwich combo
+- club sandwich combo
+chicken tender sandwich:
+- chicken tender sandwich
+- tender sandwich
+chicken tender sandwich combo:
+- chicken tender sandwich combo
+- tender sandwich combo
+chili:
+- chili
+chili burger:
+- chili burger
+chili cheese burger:
+- chili cheese burger
+chili cheese burger combo:
+- chili cheese burger combo
+chili cheese dog: # noise module will also create dog -> hot dog variations
+- chili cheese dog
+chili cheese dog combo: # noise module will also create dog -> hot dog variations
+- chili cheese dog combo
+chili cheese fries:
+ - chili cheese fry
+ - chili cheese french fry
+ - chili cheese loaded fry
+ - chili cheese loaded french fry
+ - loaded chili cheese fry
+ - loaded chili cheese french fry
+ - spicy fry with cheese
+ - spicy french fry with cheese
+ - spicy fry loaded with cheese
+ - spicy french fry loaded with cheese
+chili fries:
+  - chili fry
+  - chili french fry
+  - spicy fry
+chili dog: # noise module will also create dog -> hot dog variations
+- chili dog
+chili dog combo: # noise module will also create dog -> hot dog variations
+- chili dog combo
+# chili lovers meal deal: # currently served in Fz only
+# - chili lovers meal deal
+# - chili lovers deal
+# - chili lovers special
+# - seven dollar deal
+# - seven dollar meal deal
+# - seven dollar special
+choco chip brookie:
+# noise of brookie -> cookie
+# noise of choco -> chocolate
+  - choco chip brookie
+  - chocolate chip brookie
+  - choco brookie
+  - chocolate brookie
+  - brookie
+  - cookie # we have in the noise augmentations: brookie -> cookie
+choco chip brookie with vanilla:
+  - choco chip brookie with vanilla
+  - chocolate chip brookie with vanilla
+  - choco chip brookie with soft serve
+  - chocolate chip brookie with soft serve
+  - brookie with soft vanilla
+  - brookie with soft serve
+  - brookie with the side of ice cream
+choco ingredient:
+  - chocolate
+  - choco
+cinnamon:
+- cinnamon
+classic bun:
+- classic bun
+- value bun
+- regular bun
+- bun with seed
+- bun with sesame seed
+classic burger:
+- classic burger
+classic burger combo:
+- classic burger combo
+classic mother cruncher:
+- classic mother cruncher
+- classic mother cruncher sandwich
+- classic chicken sandwich
+- classic cruncher
+- number seven sandwich # TODO: Add aliases
+classic mother cruncher combo:
+  - classic mother cruncher combo
+  - classic chicken sandwich combo
+  - classic cruncher combo
+  - number seven
+  - number seven combo
+coffee:
+  - coffee
+  - cappuccino
+  - latte
+  - decaf
+  - espresso
+  - cup of joe
+coke:
+- coke
+- coca cola
+- cola
+- regular coke
+- regular cola
+- coke regular
+- coke soda
+- coca cola soda
+- cola soda
+coke zero:
+- coke zero
+- coke zero soda
+condiments:
+- condiments
+crispy chicken:
+- crispy chicken
+- crispy chicken sandwich
+- chicken sandwich
+- chicken sandwich crispy
+crispy chicken combo:
+- crispy chicken combo
+- chicken sandwich combo
+cup of ice:
+- cup of ice
+- ice cup
+cup of mushrooms:
+- cup of mushroom
+- mushroom cup
+cut in half:
+- cut in half
+- cut it to two
+deep sea double:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+#- deep sea double
+- deep sea
+- deep sea sandwich
+#- double fish - DO NOT add these synonyms. They should only represent the "fish sandwich: double", if not the model
+# will have to equal probability labels for this readable name.
+#- double fish sandwich
+deep sea double combo:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+#- deep sea double combo
+- deep sea combo
+#- double fish combo - DO NOT add this synonym. It should only represent the "fish sandwich combo: double"
+diet ale eight:
+- diet ale eight
+- diet ale eight soda
+- ale eight diet
+- diet ale
+- diet ale sode
+- diet ginger ale
+- diet ginger ale soda
+- diet eight one ginger ale
+- diet eight one ale
+- diet ale eight one
+- eight one diet ginger ale
+- eight one diet ale
+- ale eight one diet
+- eight one ginger ale diet
+diet coke:
+  - diet coke
+  - diet cola
+  - diet soda
+  - diet
+  - coke diet
+  - diet coke soda
+  - diet cola soda
+  - coke diet soda
+diet doctor pepper:
+  - diet doctor pepper
+  - doctor pepper diet
+  - diet r pepper
+  - diet dr pepper
+diet pepsi: # unavailable item in Checkers
+  - diet pepsi
+  - pepsi diet
+  - diet pepsi soda
+  - pepsi diet soda
+missing diet sprite variants:
+- diet sprite
+- diet sprite soda
+- sprite zero
+- sprite zero soda
+- cherry sprite # TODO: move this to a separate item + create a cherry alternative drinks category
+- cherry sprite soda
+doctor pepper:
+- doctor pepper
+- doctor pepper soda
+- dr pepper
+- r pepper
+double bacon tangler burger:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+- tangler burger
+- bacon tangler
+- bacon tangler sandwich
+- bacon tangler burger
+double bacon tangler combo:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+- tangler burger combo
+- bacon tangler combo
+- bacon tangler burger combo
+double bacon philly burger:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+- bacon philly burger
+- bacon philly cheese steak burger
+- bacon steak burger
+- bacon cheese steak burger
+- philly bacon burger
+- philly bacon cheese steak burger
+- philly bacon steak burger
+double bacon philly burger combo:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+- bacon philly burger combo
+- bacon philly cheese steak burger combo
+- bacon steak burger combo
+- bacon cheese steak burger combo
+- philly bacon burger combo
+- philly bacon cheese steak burger combo
+- philly bacon steak burger combo
+double barbecue bacon cheese burger:
+# Removed the word double from all readable names - so as not to confuse the model if it needs to be emitted
+- barbecue bacon cheese burger
+#- bacon cheese burger # this couldn be confused with the cheese burger + bacon
+#- barbecue cheese burger # this couldn be confused with the cheese burger + barbecue?
+drink:
+- drink
+- soft drink
+egg:
+- egg
+everything:
+- everything
+- all the way
+fanta:
+- fanta
+- fanta soda
+- soda fanta
+#family meal:
+#- family meal
+#- big buford family meal
+#- four big buford family meal
+#- family big buford meal
+fanta slushie:
+- fanta slushie
+finish line burger:
+- secret burger
+- signature burger
+- finish burger
+- line burger
+- secret sauce burger
+- signature sauce burger
+- finish line sauce burger
+- finish line secret sauce burger
+- finish line signature sauce burger
+- burger with sauce burger
+- finish line burger with sauce
+- name: number four sandwich
+  priority: 2
+  locations:
+    - checkers_group3
+finish line burger combo:
+- secret burger combo
+- secret burger meal
+- signature burger combo
+- finish burger combo
+- finish burger meal
+- line burger combo
+- secret sauce burger combo
+- secret sauce burger meal
+- signature sauce burger combo
+- finish line sauce burger combo
+- finish line secret sauce burger combo
+- finish line signature sauce burger combo
+- burger with sauce burger combo
+- finish line burger with sauce combo
+- name: number four
+  priority: 2
+  locations:
+    - checkers_group3
+- name: number four combo
+  priority: 2
+  locations:
+    - checkers_group3
+fish sandwich:
+- fish sandwich
+- fish burger
+- crispy fish
+- crispy fish sandwich
+- fish sandwich crispy
+fish sandwich combo:
+- fish sandwich combo
+- crispy fish sandwich combo
+- crispy fish combo
+- fish combo
+- fish burger combo
+five dollar deal:
+- five dollar deal
+- five dollar special
+five for five deal:
+- five for five
+- five for five deal
+- five for five meal
+- five for five meal deal
+- five for five dollar special
+- five dollar deal with apple pie
+- apple pie five dollar deal
+- apple pie five dollar meal
+- five dollar meal with apple pie
+- five dollar meal deal with apple pie
+# The following are names that also include the main item - so they can't represent only the deal
+#- spicy chicken deal with apple pie
+#- spicy chicken meal with apple pie
+#- cheese double burger deal with apple pie
+#- double cheese burger meal with apple pie
+#fourth drinks slot:
+#- fourth drink
+#fourth fries slot:
+#- fourth fries
+fried mushroom buford:
+- fried mushroom buford
+- fried mushroom burger
+- mushroom buford
+- mushroom buford sandwich
+fried mushroom buford combo:
+- fried mushroom buford combo
+- mushroom buford combo
+fried mushroom side:
+- fried mushroom side
+- fried mushroom
+- mushroom side
+fried mushrooms:
+- fried mushrooms
+fries:
+  - fry
+  - french fry
+  - seasoned fry
+  - seasoned french fry
+  - cajun fry
+  - cajun french fry
+fries and drink add-on:
+- fry and drink add on
+#- three dollar combo
+fries ingredient:
+- fry on the sandwich
+- fry on the burger
+fruit punch:
+  - fruit punch
+  - hi c
+  - hi c drink
+  - hi c fruit punch
+  - fruit punch hi c
+  - hawaiian punch
+fruity freeze slushie:
+- fruity freeze slushie
+- fruity freeze
+- chill stop
+- chill stop slushie
+fry lovers:
+- fry lover
+fry lovers fry:
+- fry lover fry
+- fry lover xl
+- fry lover x l
+- fry lover extra large
+fry lovers burger:
+  - fry lover burger
+  - fry lover sandwich
+  - fry burger
+  - number five sandwich # TODO: Add aliases
+fry lovers burger combo:
+  - fry lover burger combo
+  - fry lover combo
+  - fry burger combo
+  - number five # TODO: Add aliases
+  - number five combo
+fry seasoned:
+  - fry seasoned
+fry seasoned chicken tender wrap:
+  - fry seasoned chicken tender wrap
+  - seasoned chicken tender wrap
+  - chicken tender wrap
+  - tender wrap
+  - chicken wrap
+fry seasoned chicken tender wrap combo:
+  - fry seasoned chicken tender wrap combo
+  - seasoned chicken tender wrap combo
+  - chicken tender wrap combo
+  - tender wrap combo
+  - chicken wrap combo
+fry seasoned onion petals:
+- fry seasoned onion petals
+- fried onion petals
+- fried onions
+- fry seasoned onions
+- fried petals
+- fried seasoned petals
+- onion petals
+fry seasoned onion petals ingredient:
+- fry seasoned onion petals
+- fried onion petals
+- fried onions
+- fry seasoned onions
+- fried petals
+- fried seasoned petals
+- onion petals
+fudge ingredient:
+- fudge
+- fudge flavor
+fully loaded fries:
+  - loaded fries # Although other special fries items are also called "loaded fries", the policy is to treat "loaded fries" as "fully loaded fries"
+  - fully loaded fry
+  - fully loaded french fry
+  - loaded fry
+  - loaded french fry
+  - nacho fry
+  - bacon cheese fry
+  - baconator fry
+funnel cake fries:
+  - funnel cake fry
+  - funnel cake
+  - cake fry
+  - funnel fry
+  - churros
+garlic parmesan fries:
+  - garlic parmesan fry
+  - garlic parmesan french fry
+  - garlic parm loaded fry
+  - garlic parmesan loaded french fry
+  - garlic parm fry
+  - garlic parm french fry
+  - garlic fry
+  - garlic french fry
+  - garlic loaded fry
+  - garlic loaded french fry
+  - parmesan fry
+  - parmesan french fry
+  - parmesan loaded fry
+  - parmesan loaded french fry
+  - loaded fry garlic parmesan
+  - loaded french fry garlic parmesan
+  - loaded garlic fry
+  - loaded garlic french fry
+  - loaded garlic parmesan fry
+  - loaded garlic parmesan french fry
+  - loaded garlic parm fry
+  - loaded garlic parm french fry
+garlic parmesan sauce:
+- garlic parmesan sauce
+- garlic parm sauce
+- garlic parmesan
+- garlic parm
+- parmesan sauce
+# garlic stix and fries box:
+# - garlic stick and fry box
+# - garlic stick fry box
+garlic texas toast:
+  - garlic texas toast
+  - garlic toast
+#gold peak:
+#  - gold peak
+#  - gold peak tea
+garlic swiss clucker:
+- garlic swiss clucker
+- garlic swiss burger
+- garlic swiss
+- garlic clucker
+- swiss garlic clucker
+- swiss garlic burger
+- garlic swiss chicken burger
+- garlic chicken burger
+- name: number six
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+clucker sandwich:
+- clucker sandwich
+- clucker
+garlic swiss clucker combo:
+- name: number six combo
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+- garlic swiss clucker combo
+- garlic swiss burger combo
+- garlic swiss combo
+- garlic clucker combo
+- swiss garlic clucker combo
+- swiss garlic burger combo
+- garlic swiss chicken burger combo
+- garlic chicken burger combo
+- garlic swiss clucker meal
+- garlic swiss burger meal
+- garlic swiss meal
+- garlic clucker meal
+- swiss garlic clucker meal
+- swiss garlic burger meal
+- garlic swiss chicken burger meal
+- garlic chicken burger meal
+golden graham:
+- golden graham
+- golden graham cracker
+- graham cracker
+- golden graham cookies
+- graham cookies
+- graham biscuits
+- graham cookie
+grilled chicken:
+- grilled chicken
+grilled onions:
+  - grill onion
+half lemonade:
+  - half lemonade
+  - arnold palmer
+hi c orange:
+  - hi c orange
+  - orange hi c
+  - orange juice # TODO: remove this when we have an alias item for orange juice
+honey barbecue bacon burger:
+  - honey barbecue bacon burger
+  - honey barbecue burger
+  - honey bacon burger
+  - bourbon burger
+  - honey bourbon burger
+  - honey bourbon bacon burger
+  - honey barbecue bourbon burger
+  - bourbon bacon burger
+  - barbecue bourbon burger
+  - barbecue bourbon bacon burger
+honey barbecue bacon burger combo:
+  - honey barbecue bacon burger combo
+  - honey barbecue burger combo
+  - honey bacon burger combo
+  - bourbon burger combo
+  - honey bourbon burger combo
+  - honey bourbon bacon burger combo
+  - honey barbecue bourbon burger combo
+  - bourbon bacon burger combo
+  - barbecue bourbon burger combo
+  - barbecue bourbon bacon burger combo
+honey bourbon barbecue sauce:
+  - honey bourbon barbecue sauce
+  - honey barbecue sauce
+  - bourbon barbecue sauce
+  - honey bourbon sauce
+  - honey bourbon barbecue
+  - honey barbecue
+  - bourbon barbecue
+  - honey bourbon
+honey bourbon barbecue wing flavor:
+  - honey bourbon sauce
+  - honey bourbon barbecue
+  - honey barbecue
+  - bourbon barbecue
+  - honey bourbon
+honey mustard sauce:
+- honey mustard sauce
+- honey mustard
+hot dog:
+- hot dog
+- grill hot dog
+- grill beef hot dog
+hot dog combo:
+- hot dog combo
+- grill hot dog combo
+- grill dog combo
+hot sauce:
+- hot sauce
+ice:
+- ice
+ice cream:
+- ice cream
+- soft serve
+jalapenos:
+- jalapenos
+- jalapenos peppers
+- hot peppers
+juice:
+- juice
+- fruit juice
+ketchup:
+- ketchup
+ketchup packets:
+- ketchup packets
+- packs of ketchup
+- ketchup packs
+kid's burger:
+- kid's burger
+- kid's hamburger
+kid's cheese burger:
+- kid's cheese burger
+- cheese burger the kid's one
+kid's chicken bites:
+- kid's chicken bites
+- kid's bites
+kid's hot dog:
+- kid's hot dog
+- kid's dog
+kid's meal:
+- kid's meal
+- kid's deal
+- kid's combo
+lemon pepper sauce:
+- lemon pepper sauce
+- lemon pepper
+lemonade:
+  - lemonade
+  - lemonade drink
+  - minute maid
+  - minute maid lemonade
+lettuce:
+- lettuce
+shredded lettuce:
+- shredded lettuce
+mango topping:
+- mango topping
+- mango
+maple whiskey sauce:
+- maple whiskey sauce
+- maple whiskey
+maple whiskey mother cruncher:
+- maple whiskey mother cruncher
+- maple whiskey mother cruncher sandwich
+- maple whiskey chicken cruncher
+- maple whiskey chicken cruncher sandwich
+- maple whiskey cruncher
+- maple whiskey cruncher sandwich
+marinara sauce:
+- marinara sauce
+- marinara
+mayo:
+- mayo
+- mayonnaise
+# made fresh:
+# - made fresh
+# - fresh
+# - made fresh to order
+# - cooked to order
+# - fresh off the grill
+# - make sure it hasn't been sitting for too long
+# - hot and fresh
+# - fresh and hot
+# - straight out of the grill
+# - straight out of the fryer
+# - cooked fresh
+# - made fresh to go
+# - fresh and crispy
+meal box:
+- meal box
+- box meal
+#meal deal:
+#- meal deal: 10  # can also be two for x meal
+medium buffalo sauce:
+- medium buffalo sauce
+- medium buffalo
+- mild buffalo
+mellow yellow:
+  - mellow yellow
+  - mellow yellow drink
+  - mellow yellow soda
+#memphis barbecue buford:  # not offered anymore
+#- memphis barbecue buford
+#- memphis buford
+#memphis barbecue buford combo:  # not offered anymore
+#- memphis barbecue buford combo
+#- memphis buford combo
+mister pibb:
+- mister pibb
+- mister pibb soda
+- doctor pibb
+- doctor pibb soda
+- dr pibb
+- dr pibb soda
+- pibb extra soda
+- pibb extra # This is a new name for the mister pibb. They are exactly the same thing
+monsterella stix:
+- monsterella stick
+- cheese stick
+- mozzarella stick
+- fry seasoned mozzarella stick
+- fried seasoned mozzarella stick
+mother cruncher:
+  - mother cruncher
+  - mother cruncher sandwich
+  - non spicy chicken sandwich
+  - non spicy chicken cruncher
+mother cruncher combo:
+  - mother cruncher combo
+  - non spicy chicken sandwich combo
+  - non spicy chicken cruncher combo
+mountain dew:
+  - mountain dew
+mushroom sauce:
+- mushroom sauce
+- mushroom
+mushroom swiss burger:
+- mushroom swiss burger
+- mushroom and swiss burger
+- mushroom burger
+- mushroom swiss
+- mushroom and swiss
+- mushroom swiss sandwich
+- mushroom and swiss sandwich
+- swiss burger
+mushroom swiss burger combo:
+- mushroom swiss burger combo
+- mushroom and swiss burger combo
+- mushroom burger combo
+- mushroom swiss combo
+- mushroom and swiss combo
+- swiss burger combo
+mustard:
+- mustard
+olive burger:
+- olive burger
+olive burger combo:
+- olive burger combo
+olives:
+- olive
+onion rings:
+- onion ring
+- onion rings
+onion tanglers:
+- onion tangler
+- onion straw
+onions:
+- onion
+patty:
+- patty
+- meat
+peppercorn mayo:
+- peppercorn mayo
+pepsi: # unavailable item
+- pepsi
+- pepsi soda
+philly cheese steak burger:
+- philly cheese steak burger
+- cheese steak burger
+- philly steak burger
+- philly cheese burger
+philly cheese steak burger combo:
+- philly cheese steak burger combo
+- cheese steak burger combo
+- philly steak burger combo
+- philly cheese burger combo
+philly cheese steak bosswich:
+- philly cheese steak bosswich
+- cheese steak bosswich
+- philly steak bosswich
+- philly cheese bosswich
+- philly cheese steak sandwich
+philly cheese steak bosswich combo:
+- philly cheese steak bosswich combo
+- cheese steak bosswich combo
+- philly steak bosswich combo
+- philly cheese bosswich combo
+- philly cheese steak sandwich combo
+philly cheese steak loaded fries:
+  - philly cheese steak loaded fries
+  - philly loaded fries
+  - cheese steak loaded fries
+  - philly fries
+  - steak fries
+  - cheese steak fries
+  - steak loaded fries
+  - cheese philly loaded fries
+  - philly bacon cheese steak loaded fries
+  - philly bacon loaded fries
+  - bacon cheese steak loaded fries
+  - philly bacon fries
+  - bacon steak fries
+  - bacon cheese steak fries
+  - bacon steak loaded fries
+  - bacon cheese philly loaded fries
+philly steak:
+- philly steak
+pickles:
+- pickle
+plain:
+- plain
+- nothing on it
+plain flavor:
+  - plain
+powder sugar:
+- powder sugar
+- sugar
+powerade:
+  - powerade
+  - mountain blast powerade
+  - mountain powerade
+  - blast powerade
+  - mountain blast drink
+  - powerade drink
+premium bun:
+- premium bun
+- kaiser bun
+- no sesame seed bun
+- bun with no seed
+- bun with no sesame seed
+- seedless bun
+pretzel bun:
+- pretzel bun
+#rally burger: # alias of checker burger
+#- rally burger
+#rally burger combo: # alias of checker burger combo
+#- rally burger combo
+ranch sauce:
+- ranch sauce
+- ranch
+red and blue nerds:
+- red and blue nerds
+- red nerds
+- red blue nerds
+- blue red nerds
+- blue and red nerds
+# layer # augmented in the noise module to layered
+- red and blue nerds layer
+- red nerds layer
+- red blue nerds layer
+- blue red nerds layer
+- blue and red nerds layer
+relish:
+- relish
+roadhouse bacon burger:
+- roadhouse bacon burger
+- roadhouse burger
+roadhouse bacon burger combo:
+- roadhouse bacon burger combo
+- roadhouse burger combo
+salt:
+- salt
+sauce:
+  - sauce
+  - dressing
+sauced chicken bites and fries box:
+- sauced chicken bites and fry box
+- sauced chicken bites
+- sauced bites box
+- sauced chicken and fry
+- sauced chicken and fry box
+- sauced bite and fry
+- sauced chicken box
+- sauced popcorn chicken
+- sauced popcorn chicken box
+- sauced bites
+- sauced nugget box
+secret sauce:
+- secret sauce
+- burger sauce
+separate bag:
+- separate bag
+seven up:
+- seven up
+- diet seven up
+- mountain dew
+- seven up soda
+- diet seven up soda
+- mountain dew soda
+shake:
+- shake
+- milkshake
+sierra mist:
+- sierra mist
+- sierra mist soda
+slushie:
+- slushy
+small chicken bites:
+- small chicken bites
+- small bites
+smoky barbecue bacon buford:
+  - smoky barbecue bacon buford
+  - smoky barbecue bacon buford sandwich
+  - smoky bacon buford
+  - smoky bacon buford sandwich
+  - number two sandwich
+smoky barbecue bacon buford combo:
+  - smoky barbecue bacon buford combo
+  - smoky bacon buford combo
+  - number two
+  - number two combo
+smoky barbecue cheddar:
+  - smoky barbecue cheddar
+  - smoky barbecue cheddar burger
+  - smoky barbecue cheddar sandwich
+smoky barbecue cheddar combo:
+- smoky barbecue cheddar combo
+smoothie:
+- smoothie
+soda:
+- soda
+spicy chicken:
+- spicy chicken
+- spicy chicken sandwich
+- chicken sandwich spicy
+- number ten sandwich # TODO: Add aliases
+spicy chicken combo:
+  - spicy chicken combo
+  - spicy chicken sandwich combo
+  - number ten
+  - number ten combo
+spicy chicken deluxe:
+- spicy chicken deluxe
+- chicken deluxe
+- spicy deluxe
+- deluxe chicken
+- deluxe spicy chicken
+spicy chicken flat bread sandwich:
+- chicken flat bread
+- spicy chicken flat bread
+- flat bread chicken
+- flat bread spicy
+- flat bread chicken sandwich
+- flat bread spicy chicken
+- spicy chicken flat bread sandwich
+- chicken flat bread sandwich
+- spicy flat bread sandwich
+spicy chicken flat bread sandwich combo:
+- chicken flat bread combo
+- spicy chicken flat bread combo
+- flat bread chicken combo
+- flat bread spicy combo
+- flat bread chicken sandwich combo
+- flat bread spicy chicken combo
+- spicy chicken flat bread sandwich combo
+- chicken flat bread sandwich combo
+- spicy flat bread sandwich combo
+sprite:
+- sprite
+squawk sauce:
+- squawk sauce
+- squawk
+steakhouse double burger:
+- steakhouse burger
+- steakhouse burger sandwich
+steakhouse double burger combo:
+- steakhouse burger combo
+- steakhouse combo
+stinging honey garlic:
+- stinging honey garlic
+stinging honey garlic sauce:
+- stinging honey garlic sauce
+- stingin sauce
+- honey garlic
+- honey garlic sauce
+- new stingin honey garlic
+#strawberry funnel cake fries: not available any more and not in the benchmark
+#- strawberry funnel cake fry
+#- strawberry cake fry
+#- strawberry churros
+strawberry ingredient:
+- strawberry topping
+- strawberry flavor
+- strawberry
+strawberry lemonade: # unavailable item in Checkers
+  - strawberry lemonade
+  - strawberry lemonade drink
+  - pink lemonade
+  - pink lemondate drink
+sundae:
+- sundae
+- cheesecake sundae # Many times the user ask for cheesecake sunday or "flavor cheesecake sundae"
+- stacker
+super loaded buford:
+- super loaded buford
+- super loaded buford sandwich
+- super big buford
+- loaded buford
+- loaded big buford
+- loaded buford sandwich
+super loaded buford combo:
+- super loaded buford combo
+- super loaded big buford combo
+- loaded buford combo
+- buford loaded combo
+sweet and smoky barbecue sauce:
+- sweet and smoky barbecue sauce
+- sweet and smoky barbecue
+- sweet barbecue
+- sweet barbecue sauce
+- smoky barbecue
+- smoky barbecue sauce
+- sweet and smoky sauce
+- sweet and smoky
+sweet and sour sauce:
+- sweet and sour sauce
+- sweet and sour
+sweet potato fries:
+- sweet potato fry
+- sweet potato
+swiss cheese:
+- swiss cheese
+- white cheese
+tartar sauce:
+- tartar sauce
+- tartar
+tea:
+- tea
+- gold peak tea
+- gold peak
+- ice tea
+- iced tea
+tender combo:
+  - tender combo
+  - chicken tender combo
+  - chicken strips combo
+  - strips combo
+  - number six # TODO: Add aliases
+  - number six combo
+  - name: number nine
+    priority: 2
+    locations:
+      - checkers_group2
+      - checkers_group3
+  - name: number nine combo
+    priority: 2
+    locations:
+      - checkers_group2
+      - checkers_group3
+tenders:
+  - tender
+  - chicken tender
+  - chicken strips
+  - strips
+  - tender nugget
+  - chicken nugget tender
+texas barbecue chicken tender pile up:
+- texas barbecue chicken tender pile up
+- texas pile up
+- pile up
+- tender pile up
+- barbecue pile up
+- chicken tender pile up
+texas barbecue chicken tender pile up combo:
+- texas barbecue chicken tender pile up combo
+- texas pile up combo
+- pile up combo
+- tender pile up combo
+- barbecue pile up combo
+- chicken tender pile up combo
+texas barbecue double:
+- texas barbecue burger
+- texas burger
+texas barbecue double combo:
+- texas barbecue burger combo
+- texas burger combo
+- texas combo
+#third drinks slot:
+#- third drink
+#third fries slot:
+#- third fries
+texas loaded fries:
+- texas loaded fries
+- texas fries
+- texas cheese fries
+- cheese texas fries
+- loaded texas fries
+tpain cheesy bacon barbecue buford:
+- cheesy bacon barbecue buford
+- cheesy barbecue tpain buford
+- cheesy barbecue tpain burger
+- cheesy bacon tpain burger
+- cheesy bacon tpain buford
+- cheesy bacon barbecue tpain burger
+- tpain buford
+- tpain burger
+- tpain buford burger
+- tpain cheesy bacon barbecue buford
+- tpain bacon barbecue buford
+- tpain barbecue bacon buford
+- tpain cheesy barbecue buford
+- tpain cheesy bacon buford
+- tpain cheesy bacon burger
+- tpain cheesy barbecue burger
+- tpain bacon barbecue burger
+- bacon barbecue tpain buford
+- bacon barbecue tpain burger
+tpain cheesy bacon barbecue buford combo:
+- cheesy bacon barbecue buford combo
+- cheesy barbecue tpain buford combo
+- cheesy barbecue tpain burger combo
+- cheesy bacon tpain burger combo
+- cheesy bacon barbecue tpain burger combo
+- tpain buford combo
+- tpain buford burger combo
+- tpain cheesy bacon barbecue buford combo
+- tpain bacon barbecue buford combo
+- tpain barbecue bacon buford combo
+- tpain cheesy barbecue buford combo
+- tpain cheesy bacon buford combo
+- tpain cheesy bacon burger combo
+- tpain cheesy barbecue burger combo
+- tpain bacon barbecue burger combo
+- bacon barbecue tpain buford combo
+- bacon barbecue tpain burger combo
+tomato:
+- tomato
+- tomatoes
+two for six something:
+  - pick two for six
+  - pick two for six menu
+  - mix and match pick two for six
+  - mix and match menu pick two for six
+  - mix and match pick two for six menu
+  - pick two for six mix and match
+  - pick two for six mix and match menu
+  - two for six
+  - two for six menu
+  - mix and match two for six
+  - mix and match two for six menu
+  - two for six mix and match
+  - pick two for six fifty
+  - pick two for six fifty menu
+  - mix and match pick two for six fifty
+  - mix and match pick two for six fifty menu
+  - pick two for six fifty mix and match
+  - pick two for six fifty mix and match menu
+  - two for six fifty
+  - two for six fifty menu
+  - mix and match two for six fifty
+  - mix and match two for six fifty menu
+  - two for six fifty mix and match
+  - two for six fifty menu mix and match
+two for six something meal:
+-  pick two for six meal
+-  pick two for six menu meal
+-  pick two for six meal menu
+-  pick two for six meal mix and match
+-  pick two for six meal mix and match menu
+-  mix and match pick two for six meal
+-  two for six meal
+-  two for six menu meal
+-  two for six meal menu
+-  two for six meal mix and match
+-  two for six meal mix and match menu
+-  mix and match two for six meal
+-  mix and match menu two for six meal
+-  mix and match two for six meal menu
+-  two for six fifty meal mix and match
+-  pick two for six fifty meal
+-  pick two for six fifty menu meal
+-  pick two for six fifty meal menu
+-  pick two for six fifty meal mix and match
+-  pick two for six fifty meal mix and match menu
+-  mix and match pick two for six fifty meal
+-  two for six fifty meal
+-  two for six fifty meal menu
+-  mix and match two for six fifty meal
+-  mix and match menu two for six fifty meal
+-  mix and match two for six fifty meal menu
+-  two for six fifty meal mix and match menu
+-  six dollar fifty meal
+-  six dollar fifty combo
+-  six dollar meal
+-  six dollar combo
+two for seven something:
+  - pick two for seven
+  - pick two for seven menu
+  - mix and match pick two for seven
+  - mix and match pick two for seven menu
+  - pick two for seven mix and match
+  - two for seven
+  - two for seven menu
+  - mix and match two for seven
+  - mix and match menu two for seven
+  - mix and match two for seven menu
+  - two for seven mix and match
+  - two for seven menu mix and match
+  - two for seven mix and match menu
+two for seven something meal:
+  - pick two for seven meal
+  - pick two for seven meal menu
+  - pick two for seven meal mix and match
+  - pick two for seven meal mix and match menu
+  - mix and match pick two for seven meal
+  - mix and match pick two for seven meal menu
+  - mix and match menu pick two for seven meal
+  - two for seven meal
+  - two for seven meal menu
+  - mix and match two for seven meal
+  - mix and match menu two for seven meal
+  - mix and match two for seven meal menu
+  - two for seven meal mix and match
+  - two for seven meal mix and match menu
+  - seven dollar meal
+  - seven dollar combo
+two for eight something:
+  - pick two for eight
+  - pick two for eight menu
+  - mix and match pick two for eight
+  - mix and match pick two for eight menu
+  - pick two for eight mix and match
+  - two for eight
+  - mix and match two for eight
+  - mix and match menu two for eight
+  - mix and match two for eight menu
+  - two for eight mix and match
+  - two for eight menu mix and match
+  - two for eight mix and match menu
+two for eight something meal:
+  - pick two for eight meal
+  - pick two for eight meal menu
+  - pick two for eight meal mix and match
+  - pick two for eight meal mix and match menu
+  - mix and match pick two for eight meal
+  - mix and match pick two for eight meal menu
+  - mix and match menu pick two for eight meal
+  - two for eight meal
+  - two for eight meal menu
+  - mix and match two for eight meal
+  - mix and match menu two for eight meal
+  - mix and match two for eight meal menu
+  - two for eight meal mix and match
+  - two for eight meal mix and match menu
+  - eight dollar meal
+  - eight dollar combo
+two for x general:
+  - pick two
+  - pick two menu
+  - pick two mix and match
+  - pick two mix and match menu
+  - mix and match pick two
+  - mix and match pick two menu
+  - pick two sandwiches
+  - pick two sandwiches menu
+  - mix and match pick two sandwiches
+  - mix and match pick two sandwiches menu
+  - pick two sandwiches mix and match
+  - pick two sandwiches mix and match menu
+  - mix and match
+  - mix and match menu
+two for x general meal:
+  - pick two meal
+  - pick two meal menu
+  - pick two meal mix and match menu
+  - mix and match pick two meal
+  - pick two sandwiches meal
+  - mix and match pick two sandwiches meal
+  - pick two sandwiches meal mix and match
+  - mix and match meal
+  - mix and match meal menu
+  - mix and match menu meal
+two for four something:
+  - pick two for four
+  - pick two for four menu
+  - mix and match pick two for four
+  - mix and match pick two for four menu
+  - mix and match menu pick two for four
+  - pick two for four mix and match
+  - pick two for four menu mix and match
+  - pick two for four mix and match menu
+  - two for four
+  - two for four menu
+  - mix and match two for four
+  - mix and match menu two for four
+  - mix and match two for four menu
+  - two for four mix and match
+  - two for four menu mix and match
+  - two for four mix and match menu
+  - pick two for four fifty
+  - pick two for four fifty menu
+  - mix and match pick two for four fifty
+  - mix and match pick two for four fifty menu
+  - mix and match menu pick two for four fifty
+  - pick two for four fifty mix and match
+  - two for four fifty
+  - two for four fifty menu
+  - mix and match two for four fifty
+  - mix and match two for four fifty menu
+  - mix and match two menu for four fifty
+  - two for four fifty mix and match
+  - two for four fifty mix and match menu
+  - two for four fifty menu mix and match
+  - pick any two for four fifty
+  - pick any two for four fifty menu
+  - pick any two for four fifty mix and match
+  - mix and match pick any two for four fifty
+  - mix and match menu pick any two for four fifty
+  - mix and match pick any two for four fifty menu
+two for four something meal:
+  - pick two for four meal
+  - pick two for four meal menu
+  - mix and match pick two for four meal
+  - mix and match menu pick two for four meal
+  - pick two for four meal mix and match
+  - two for four meal
+  - two for four meal menu
+  - mix and match two for four meal
+  - mix and match menu two for four meal
+  - two for four meal mix and match
+  - two for four meal mix and match menu
+  - pick two for four fifty meal
+  - pick two for four fifty meal menu
+  - mix and match pick two for four fifty meal
+  - mix and match menu pick two for four fifty meal
+  - pick two for four fifty meal mix and match
+  - pick two for four fifty meal mix and match menu
+  - pick two for four fifty mix and match meal
+  - pick two for four fifty menu mix and match meal
+  - two for four fifty meal
+  - two for four fifty meal menu
+  - mix and match two for four fifty meal
+  - mix and match menu two for four fifty meal
+  - two for four fifty mix and match meal
+  - two for four fifty mix and match meal menu
+  - two for four fifty meal mix and match
+  - two for four fifty meal mix and match menu
+  - pick any two for four fifty meal
+  - pick any two for four fifty menu meal
+  - pick any two for four fifty mix and match meal
+  - mix and match pick any two for four fifty meal
+  - mix and match menu pick any two for four fifty meal
+  - mix and match pick any two for four fifty menu meal
+  - pick any two for four fifty meal menu
+  - pick any two for four fifty meal mix and match
+  - mix and match meal  pick any two for four fifty
+  - mix and match menu meal pick any two for four fifty
+  - mix and match pick any two for four fifty meal menu
+two for five something:
+  - pick two for five
+  - pick two for five menu
+  - mix and match pick two for five
+  - mix and match pick two for five menu
+  - mix and match menu pick two for five
+  - pick two for five mix and match
+  - pick two for five menu mix and match
+  - pick two for five mix and match menu
+  - two for five
+  - two for five menu
+  - mix and match two for five
+  - mix and match menu two for five
+  - mix and match two for five menu
+  - two for five mix and match
+  - two for five menu mix and match
+  - two for five mix and match menu
+two for five something meal:
+  - pick two for five meal
+  - pick two for five menu meal
+  - mix and match pick two for five meal
+  - mix and match pick two for five meal menu
+  - mix and match menu pick two for five meal
+  - pick two for five mix and match meal
+  - pick two for five mix and match meal menu
+  - pick two for five menu mix and match meal
+  - pick two for five meal mix and match
+  - pick two for five meal mix and match menu
+  - two for five meal
+  - two for five meal menu
+  - mix and match two for five meal
+  - mix and match two for five meal menu
+  - mix and match menu two for five meal
+  - two for five mix and match meal
+  - two for five menu mix and match meal
+  - two for five meal mix and match
+two for x special sandwiches:
+  - pick two special
+  - pick two special menu
+  - mix and match pick two special
+  - mix and match pick two special menu
+  - pick two special mix and match
+  - two for thirteen
+  - two for thirteen menu
+#  - two for thirteen combo # this could be the meal item
+  - two for thirteen deal
+  - mix and match two for thirteen
+  - mix and match two for thirteen menu
+  - two for thirteen mix and match
+  - two for twelve
+  - two for twelve menu
+#  - two for twelve combo  # this could be the meal item
+  - two for twelve deal
+  - mix and match two for twelve
+  - two for twelve mix and match
+  - two for twelve mix and match menu
+two for x special sandwiches meal:
+  - pick two special meal
+  - two for twelve meal
+  - pick two for twelve meal
+  - two for thirteen meal
+  - two for fifteen
+  - two for fifteen special
+  - two for fifteen meal
+  - two for fifteen deal
+  - two for fifteen meal deal
+  - two for fifteen special meal
+  - two for fifteen combos
+  - two for fourteen
+  - two for fourteen meal
+  - two for fourteen menu
+  - two for fourteen special
+  - two for fourteen special meal
+  - two for fourteen deal
+  - two for fourteen meal deal
+  - two for fourteen combos
+  - mix and match two for fourteen
+  - mix and match two for fourteen menu
+  - pick two for thirteen meal
+  - pick two special menu meal
+  - mix and match pick two special meal
+  - mix and match menu pick two special meal
+  - pick two special mix and match meal
+  - pick two special menu mix and match meal
+  - pick two special meal mix and match
+  - pick two special menu meal mix and match
+  - pick two special meal mix and match menu
+  - thirteen dollar meal
+  - thirteen dollar combo
+  - fourteen dollar meal
+  - fourteen dollar combo
+taco:
+- taco
+vegetables:
+- vegetable
+- veggie
+water:
+- water
+well done:
+  - well done
+whipped cream:
+- whipped cream
+- whip cream
+- whip topping
+wing combo:
+- wing combo
+- name: number eight sandwich
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+- name: number eight
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+- name: number eight combo
+  priority: 2
+  locations:
+    - checkers_group2
+    - checkers_group3
+wings:
+- wing
+
+# property values (except those unique to ingredients)
+'1':
+  - one
+'10':
+  - ten
+  - ten piece
+  - ten count
+'12':
+  - twelve
+  - twelve piece
+  - twelve count
+'2':
+  - two
+'20':
+  - twenty
+  - twenty piece
+'3':
+  - three
+  - three piece
+  - three count
+'4':
+  - four
+  - four piece
+  - four count
+#  - small # in the context of monsterella sticks
+'5':
+  - five
+  - five piece
+  - five count
+'6':
+  - six
+  - six piece
+  - six count
+#  - large # in the context of monsterella sticks
+'8':
+  - eight
+  - eight piece
+  - eight count
+angry buffalo:
+  - angry buffalo
+apple:
+  - apple
+banana:
+  - banana
+big surf:
+  - big surf
+blue raspberry:
+  - blue raspberry
+blueberry:
+  - blueberry
+bottle:
+  - bottle
+  - bottled
+buffalo: # tender style
+- buffalo
+- buffalo style
+bubblegum:
+  - bubblegum
+butter pecan:
+  - butter pecan
+cherry: # Fanta flavor
+  - cherry flavor
+  - cherry
+choco:
+  - choco
+  - chocolate
+choco swirl:
+  - choco swirl
+  - chocolate swirl
+  - swirl chocolate
+  - swirl choco
+  - chocolate vanilla mix
+  - chocolate vanilla
+  - choco vanilla
+  - choco vanilla mix
+  - vanilla chocolate mix
+  - vanilla chocolate
+  - vanilla choco mix
+  - vanilla choco
+  - chocolate vanilla twist
+  - choco vanilla twist
+  - vanilla choco twist
+classic:
+  - classic
+  - classic style
+cone:
+  - cone
+cone in a cup:
+  - cone in a cup
+  - cone flip it into a cup
+cup:
+  - cup
+  - cup of # fits water not ice cream
+  - in a cup
+crispy:
+  - crispy
+  - fried
+
+double:
+  - double
+  - double meat
+  - double patty
+  - two patty
+  - double decker
+# Synonyms for Extra Large size already exist, added - 'the biggest one'
+extra large:
+  - extra large
+  - xl
+  - x l
+#  the biggest one
+#  the biggest: 2
+#  the largest: 2
+fruit punch flavor:
+  - fruit punch flavor
+  - fruit punch
+  - hawaiian punch
+garlic parmesan: # Wing flavor
+  - garlic parmesan
+  - garlic parm
+grape:
+  - grape
+grilled:
+  - grilled
+half pound:
+  - half pound
+  - half pound box
+half sweet half unsweet:
+  - mix
+  - mix sweet and unsweet
+  - half sweet half unsweet
+  - half unsweet half sweet
+  - half and half
+hot:
+  - hot
+#hawaiian punch:
+#  - hawaiian punch
+large: # this is also an ingredient property value (patty size)
+  - large
+lemon pepper:
+  - lemon pepper
+mango:
+  - mango
+mocha:
+  - mocha
+medium:
+  - medium
+medium buffalo:
+  - medium buffalo
+mint:
+  - mint
+party box:
+  - party
+  - party box
+  - party size
+peach:
+  - peach
+orange:
+  - orange
+one pound:
+  - one pound
+quarter pound:
+  - quarter pound
+  - quarter pound box
+raspberry:
+  - raspberry
+regular:
+  - regular
+single:
+  - single patty
+  - one patty
+  - single
+small: # this is also an ingredient property value (patty size)
+  - small
+strawberry:
+  - strawberry
+strawberry swirl:
+  - strawberry swirl
+  - swirl strawberry
+  - strawberry vanilla mix
+  - strawberry vanilla
+  - vanilla strawberry mix
+  - vanilla strawberry
+  - strawberry vanilla twist
+  - vanilla strawberry twist
+sweet:
+  - sweet
+sweet and smoky barbecue:
+  - sweet and smoky barbecue
+  - sweet and smoky
+  - sweet barbecue
+  - smoky barbecue
+swirl:
+  - swirl
+  - mix
+  - twist
+triple:
+  - triple
+  - triple meat
+unsweet:
+  - unsweet
+value:
+  - value
+vanilla:
+  - vanilla
+watermelon:
+  - watermelon
+
+# ingredient property values
+add:
+  - add
+extra:
+  - extra
+  - heavy
+  - a lot of
+  - lots of
+  - loads of
+light:
+  - light
+  - easy on the
+  - light touch of
+  - light on the
+  - a touch of
+'no':
+  - 'no'
+  - without
+  - hold the
+  - take off the
+  - minus the
+  - but the
+  - remove
+on the side:
+  - on the side
+  - separate
+  - side of
+# the following two only fit sauces -> need to devise a mechanism to allow them only on them
+# In the benchmark "in a cup" is only used for ice cream - no rush on this :-)
+#  - in a cup
+#  - separate, in a cup
+only:
+  - only
+  - just
+#sub:
+#  - substitute
+
+# unavailable items
+breaded wings:
+  - breaded wings
+burrito:
+  - burrito
+coleslaw:
+  - coleslaw
+corn dog: # noise module will also create dog -> hot dog variations
+  - corn dog
+curly fries:
+  - curly fry
+frosty:
+  - frosty
+jalapeno poppers:
+  - jalapeno poppers
+  - jalapeno popper
+mac and cheese:
+  - mac and cheese
+mashed potatoes:
+  - mashed potatoes
+salad:
+  - salad
+senior discounts:
+  - senior discounts
+tater tots:
+  - tater tots
+whopper:
+  - whopper
+  - whopper sandwich
+
+# aliases / virtual items
+cheese burger:
+  - cheese burger
+  - regular cheese burger
+  - classic cheese burger
+cheese burger combo:
+  - cheese burger combo
+  - regular cheese burger combo
+  - classic cheese burger combo
+coupon:
+  - i have a coupon
+  - i am using a coupon
+  - i have a reward
+  - i have a mobile reward
+  - i have rewards
+  - i have an in app reward
+hamburger:
+  - hamburger
+  - burger
+hamburger combo:
+  - hamburger combo
+  - burger combo
+#hi c fruit punch:
+#  - hi c
+#  - fruit punch # TODO: Add aliases
+#  - hi c fruit punch # TODO: Add aliases
+#number one:
+#  - number one
+#number one sandwich:
+#  - number one sandwich
+##number two:
+##  - number two
+#number two sandwich:
+#  - number two sandwich
+##number three:
+##  - number three
+#number three sandwich:
+#  - number three sandwich
+##number four:
+##  - number four
+#number four sandwich:
+#  - number four sandwich
+##number five:
+##  - number five
+#number five sandwich:
+#  - number five sandwich
+##number six:
+##  - number six
+#number six only tenders:
+#  - number six only tenders
+##number seven:
+##  - number seven
+#number seven sandwich:
+#  - number seven sandwich
+##number eight:
+##  - number eight
+#number eight sandwich:
+#  - number eight sandwich
+##number nine:
+##  - number nine
+#number nine box:
+#  - number nine just the box
+##number ten:
+##  - number ten
+#number ten sandwich:
+#  - number ten sandwich
+#pick two for four:
+#  - pick two for four
+#pick two for four fifty:
+#  - pick two for four fifty
+#pick two for five:
+#  - pick two for five
+#pick two for six:
+#  - pick two for six
+#pick two for six fifty:
+#  - pick two for six fifty
+
+# new menu updates
+wild west burger:
+  - west burger
+  - wild west burger
+  - wild west
+wild west burger combo:
+  - west burger combo
+  - wild west burger combo
+  - wild west combo
+sweet onion burger:
+  - sweet onion burger
+sweet onion burger combo:
+  - sweet onion burger combo
+jacked barbecue cheese burger:
+  - jacked barbecue cheese burger
+  - jacked cheese burger
+jacked barbecue cheese burger combo:
+  - jacked barbecue cheese burger combo
+  - jacked cheese burger combo
+  - jacked barbecue burger combo
+a1 swiss burger:
+  - a one swiss burger
+  - a one burger
+  - a one swiss
+  - a one swiss sandwich
+a1 swiss burger combo:
+  - a one swiss burger combo
+  - a one burger combo
+  - a one swiss combo
+bacon pepper jack buford:
+  - bacon pepper jack buford
+  - bacon pepper jack buford sandwich
+  - pepper jack buford
+  - pepper jack buford sandwich
+  - bacon pepper jack sandwich
+  - bacon jack buford
+  - bacon jack buford sandwich
+  - jacked buford
+  - jacked buford sandwich
+bacon pepper jack buford combo:
+  - bacon pepper jack buford combo
+  - bacon pepper jack combo
+  - bacon jack buford combo
+  - jack buford combo
+sourdough double melt:
+  - sourdough double melt
+sourdough double melt combo:
+  - sourdough double melt combo
+bacon buford sourdough melt:
+  - bacon buford sourdough melt
+  - bacon buford sourdough melt sandwich
+  - sourdough buford
+  - sourdough buford sandwich
+  - bacon buford melt
+  - bacon buford melt sandwich
+  - buford melt
+  - buford melt sandwich
+  - buford sourdough
+  - buford sourdough sandwich
+  - bacon buford sourdough
+  - bacon buford sourdough sandwich
+bacon buford sourdough melt combo:
+  - bacon buford sourdough melt combo
+  - sourdough buford combo
+  - buford melt combo
+bacon sourdough mother cruncher melt:
+  - bacon sourdough mother cruncher melt
+  - bacon sourdough mother cruncher melt sandwich
+  - bacon sourdough mother cruncher
+  - bacon sourdough mother cruncher sandwich
+  - mother cruncher bacon sourdough
+  - mother cruncher bacon sourdough sandwich
+  - sourdough mother cruncher
+  - sourdough mother cruncher sandwich
+  - mother cruncher sourdough
+  - mother cruncher sourdough sandwich
+bacon sourdough mother cruncher melt combo:
+  - bacon sourdough mother cruncher melt combo
+  - sourdough mother cruncher combo
+cheddar mother cruncher melt:
+  - chedda mother cruncher melt
+  - chedda mother cruncher melt sandwich
+  - cheddar mother cruncher melt
+  - cheddar mother cruncher melt sandwich
+  - chedda mother cruncher
+  - chedda mother cruncher sandwich
+  - cheddar mother cruncher
+  - cheddar mother cruncher sandwich
+cheddar mother cruncher melt combo:
+  - chedda mother cruncher melt combo
+  - cheddar mother cruncher melt combo
+  - chedda mother cruncher combo
+  - cheddar mother cruncher combo
+tots a lot buford:
+  - tots a lot buford
+  - tots a lot buford sandwich
+  - tots a lot
+  - tots a lot sandwich
+  - tots buford
+  - tots buford sandwich
+tots a lot buford combo:
+  - tots a lot buford combo
+  - tots a lot combo
+  - tots buford combo
+barbecue brisket melt:
+  - barbecue brisket melt
+  - barbecue brisket melt sandwich
+  - barbecue brisket
+  - barbecue brisket sandwich
+  - brisket barbecue sandwich
+  - brisket melt
+  - brisket melt sandwich
+barbecue brisket melt combo:
+  - barbecue brisket melt combo
+  - barbecue brisket combo
+  - brisket melt combo
+brisket sandwich:
+- brisket burger
+- brisket sandwich
+brisket sandwich combo:
+- brisket burger combo
+- brisket sandwich combo
+brisket bosswich:
+  - brisket bosswich
+  - brisket bosswich sandwich
+  - bosswich
+  - bosswich sandwich
+brisket bosswich combo:
+  - brisket bosswich combo
+  - bosswich combo
+bacon cheesy buford:
+  - bacon cheesy buford
+  - bacon cheesy buford sandwich
+bacon cheesy buford combo:
+  - bacon cheesy buford combo
+#cheese double burger: # disabled - included in cheese burger
+#  - cheese double burger
+#  - double cheese burger
+#  - cheese burger double
+cheesiest grilled cheese burger:
+    - cheesiest grilled cheese burger
+    - grilled cheese burger
+    - cheesiest cheese burger
+cheesiest grilled cheese burger combo:
+    - cheesiest grilled cheese burger combo
+    - grilled cheese burger combo
+    - cheesiest cheese burger combo
+cheesiest grilled cheese spicy chicken:
+   - cheesiest grilled cheese spicy chicken
+   - cheesiest grilled cheese spicy chicken sandwich
+   - grilled spicy chicken
+   - grilled cheese spicy chicken
+   - grilled spicy chicken sandwich
+   - grilled cheese spicy chicken sandwich
+   - cheesiest spicy chicken
+   - cheesiest spicy chicken sandwich
+cheesiest grilled cheese spicy chicken combo:
+  - cheesiest grilled cheese spicy chicken combo
+  - grilled spicy chicken combo
+  - cheesiest spicy chicken combo
+fully loaded fry burger:
+  - fully loaded fry burger
+  - fully loaded burger
+  - loaded fry burger
+tangled barbecue swiss burger:
+  - tangled barbecue swiss burger
+  - tangled swiss burger
+ghostbusters boo raspberry:
+  - ghostbusters boo raspberry
+ghostbusters slimer's green apple:
+  - ghostbusters slimer's green apple
+  - green apple
+orange sweet creamery:
+  - orange sweet creamery
+  - orange cream
+  - orange
+  - sweet creamy orange
+strawberry sweet creamery:
+  - strawberry sweet creamery
+  - strawberry cream
+  - sweet creamy strawberry
+orange and blue nerds:
+  - orange and blue nerds
+  - orange nerds
+  - orange blue nerds
+  - blue orange nerds
+  - blue and orange nerds
+  # layer # augmented in the noise module to layered
+  - orange and blue nerds layer
+  - orange blue nerds layer
+  - blue orange nerds layer
+  - blue and orange nerds layer
+shredded cheddar cheese:
+  - shredded cheddar cheese
+  - shredded cheese
+pepper jacked cheese:
+  - pepper jacked cheese
+  - pepper cheese
+cholula chipotle hot sauce:
+  - cholula chipotle hot sauce
+sweet onion sauce:
+  - sweet onion sauce
+texas toast:
+  - texas toast
+sourdough bun:
+  - sourdough bun
+  - sourdough bread
+cheddar bun:
+  - cheddar bun
+  - cheese bun
+pina colada slushie:
+  - pina colada slushie
+  - slushie pina colada
+  - tropical pina colada slushie
+  - tropical slushie
+energy shot:
+  - energy shot
+  - energy
+  - shot of energy
+  - with energy shot
+pina colada:
+  - pina colada
+  - piña colada
+  - tropical
+strawberry pina colada:
+  - strawberry pina colada
+  - strawberry piña colada
+  - tropical strawberry
+nerds layered:
+  # layer # augmented in the noise module to layered
+  - nerds layer
+  - layer nerds
+  - nerds
+coupon large fry for a dollar:
+  - large fry i have a coupon
+  - large fry for a dollar
+  - large fry for a dollar coupon
+  - dollar large fry
+  - dollar fry large
+  - coupon dollar large fry
+  - large fry coupon
+  - coupon for a large fry
+  - coupon for one fry
+  - coupon for one dollar fry
+  - coupon for a large fry for a dollar
+  - coupon for a dollar fry
+coupon $1 off big buford combo:
+  - coupon for one dollar off the big buford combo
+  - one dollar off the big buford combo
+  - coupon for one dollar off the buford combo
+  - one dollar off the buford combo
+  - dollar off buford combo i have a coupon
+  - coupon for a dollar off big buford combo
+  - coupon for a dollar off buford combo
+  - the buford combo one dollar off i have a coupon
+coupon large drink for a dollar:
+  - large drink i have a coupon
+  - large drink for a dollar coupon
+  - large drink for a dollar
+  - dollar large drink
+  - dollar drink large
+  - large drink coupon
+  - coupon dollar large drink
+  - coupon for a large drink
+  - coupon for one dollar large drink
+  - coupon for one dollar drink
+  - coupon for a dollar drink
+coupon free big buford:
+  - coupon free big buford
+  - free big buford coupon
+  - free big buford
+  - free big buford i have a coupon
+  - coupon for a big buford
+  - coupon for a free big buford
+coupon free burger:
+  - coupon free burger
+  - free burger coupon
+  - free burger i have coupon
+  - free burger
+  - coupon for a free burger
+coupon free sandwich:
+  - coupon free sandwich
+  - coupon for a free sandwich
+  - free sandwich coupon
+  - free sandwich i have a coupon
+  - free sandwich
+coupon free 4 pc monsterella stix:
+  - coupon free four pc monsterella stix
+  - coupon free monsterella stix
+  - coupon for free monsterella stix
+  - free four pc monsterella stix coupon
+  - four pc monsterella coupon
+  - four pc monsterella stix coupon
+  - four pc monsterella stix i have a coupon
+  - free four pc monsterella stix
+coupon free sandwich for a large drink:
+  - coupon free sandwich for a large drink
+  - free sandwich for a large drink coupon
+  - free sandwich for a large drink i have a coupon
+  - free sandwich for a large drink
+  - buy a large soda and get a free sandwich coupon
+  - buy a large drink and get a free sandwich coupon
+  - buy a large soda and get a free sandwich
+  - buy a large soda and get a sandwich
+  - buy a large drink and get a free sandwich
+  - buy a large drink and get a sandwich
+  - coupon to buy a large soda and get a free sandwich
+  - coupon to buy a large drink and get a free sandwich
+  - coupon to buy a large drink and get a sandwich
+coupon free regular fully loaded fries:
+  - coupon free regular fully loaded fry
+  - coupon free regular loaded fry
+  - coupon free fully loaded fry
+  - coupon free loaded fry
+  - free regular fully loaded fry coupon
+  - free fully loaded fry coupon
+  - free loaded fry coupon
+  - free regular fully loaded fry
+  - free regular loaded fry
+  - free regular fully loaded fry i have a coupon
+  - free fully loaded fry i have a coupon
+  - free regular loaded fry i have a coupon
+  - free loaded fry i have a coupon
+  - coupon for a free regular loaded fry
+  - coupon for a free loaded fry
+  - coupon for a free regular fully loaded fry
+  - coupon for a free fully loaded fry
+coupon free three piece tenders for a large fries purchase:
+  - coupon free three piece tender for a large fry purchase
+  - coupon three piece tender for a large fry purchase
+  - coupon free three piece tender when buying a large fry
+  - coupon three piece tender when buying a large fry
+  - coupon three piece tender for a a large fry
+  - free three piece tender for a large fry purchase coupon
+  - free three piece tender with a large fry
+  - three piece tender with a large fry coupon
+  - free three piece tender with a large fry i have a coupon
+  - three piece tender with a large fry i have a coupon
+  - buy a large fry and get three piece tender coupon
+  - coupon for free three piece tender for a large fry purchase
+  - coupon for three piece tender for a large fry purchase
+  - coupon for three piece tender when buying large fry purchase
+coupon free regular slushie:
+  - coupon free regular slushie
+  - free regular slushie i have a coupon
+  - free regular slushie coupon
+  - regular slushie coupon
+  - free regular slushie
+  - coupon for free regular slushie
+  - coupon for regular slushie
+coupon free three piece tenders:
+  - coupon free three piece tender
+  - coupon for three piece tender
+  - coupon three piece tender for free
+  - free three piece tender coupon
+  - free three piece tender
+  - three piece tender coupon
+  - three piece tender i have a coupon
+coupon free chili cheese fries:
+  - coupon free regular chili cheese fry
+  - coupon regular chili cheese fry
+  - coupon for regular chili cheese fry
+  - coupon for chili cheese fry
+  - regular chili cheese fry i have a coupon
+  - regular chili cheese fry coupon
+  - chili cheese fry i have a coupon
+  - chili cheese fry coupon
+  - coupon free chili cheese fry
+  - free regular chili cheese fry coupon
+  - free chili cheese fry coupon
+  - free regular chili cheese fry
+  - free chili cheese fry
+  - free chili cheese fry i have a coupon
+#  - free chili fry
+#  - coupon free chili fry
+#  - coupon free chili fry
+coupon regular fully loaded fries for two forty nine:
+  - coupon regular fully loaded fry for two forty nine
+  - coupon fully loaded fry for two forty nine
+  - regular fully loaded fry for two forty nine coupon
+  - fully loaded fry for two forty nine coupon
+  - regular fully loaded fry for two forty nine
+  - fully loaded fry for two forty nine
+  - regular loaded fry for two forty nine
+  - loaded fry for two forty nine
+  - fully loaded fry for two forty nine i have a coupon
+  - regular loaded fry for two forty nine i have a coupon
+  - loaded fry for two forty nine i have a coupon
+  - two forty nine regular loaded fry
+  - two forty nine fully loaded fry
+  - two forty nine regular loaded fry coupon
+  - two forty nine fully loaded fry coupon
+coupon free funnel cake fries:
+  - coupon free funnel cake fry
+  - coupon free funnel cake
+  - free funnel cake fry coupon
+  - free funnel cake coupon
+  - free funnel cake fry
+  - free funnel cake
+  - free funnel cake i have a coupon
+  - free funnel cake fry i have a coupon
+  - coupon for free funnel cake
+  - coupon for funnel cake
+  - coupon for free funnel cake fry
+  - coupon for funnel cake fry
+coupon small shake for ninety nine cents:
+  - coupon small shake for ninety nine cents
+  - coupon small shake for ninety nine
+  - small shake for ninety nine cents coupon
+  - small shake for ninety nine cents
+  - ninety nine cents small shake
+  - small shake for ninety nine cents i have a coupon
+  - ninety nine cents small shake i have a coupon
+  - coupon for a small shake for ninety nine cents
+  - coupon for ninety nine cents small shake
+coupon regular chicken bites and fries box for a dollar:
+  - coupon regular chicken bites and fry box for a dollar
+  - regular chicken bites and fry box for a dollar coupon
+  - regular chicken bites and fry box for a dollar
+  - one dollar regular chicken bites and fry box
+  - regular bites and fry box for a dollar
+  - one dollar regular bites and fry box
+  - regular bites box for a dollar
+  - chicken popcorn box for a dollar
+  - popcorn chicken box for a dollar
+  - popcorn chicken for a dollar
+  - one dollar regular bites box
+  - one dollar popcorn chicken box
+  - bites and fry box for a dollar i have a coupon
+  - coupon for bites and fry box for a dollar
+  - coupon for a dollar bites and fry box
+  - coupon for one dollar bites and fry box
+  - coupon for one dollar chicken bites and fry box
+  - coupon for a dollar chicken bites and fry box
+  - one dollar nugget box
+coupon buy one get one for a dollar chicken bites and fries box:
+  - coupon buy one get one for a dollar regular chicken bites and fry box
+  - buy one get one for a dollar regular chicken bites and fry box coupon
+  - buy one get one for a dollar regular chicken bites and fry box
+  - regular chicken bites and fry box buy one get one for a dollar
+  - regular bites and fry box buy one get one for a dollar
+  - buy one get one for a dollar regular bites and fry box
+  - regular bites box buy one get one for a dollar
+  - regular bites box buy one get one for a dollar coupon
+  - coupon for a buy one get one for a dollar regular bites box
+  - buy one get one for a dollar regular bites box
+  - coupon bogo for a dollar regular chicken bites and fry box
+  - coupon bogo for a dollar chicken bites and fry box regular
+  - buy one get one for a dollar regular chicken bites
+  - regular chicken bites and fry bogo for a dollar
+  - coupon for regular bites and fry box buy one get one for a dollar
+  - regular bites and fry box buy one get one for a dollar coupon
+  - buy one get one for a dollar regular bites and fry box coupon
+  # readable names without the word regular
+  - coupon buy one get one for a dollar chicken bites and fry box
+  - buy one get one for a dollar chicken bites and fry box coupon
+  - buy one get one for a dollar chicken bites and fry box
+  - chicken bites and fry box buy one get one for a dollar
+  - bites and fry box buy one get one for a dollar
+  - buy one get one for a dollar bites and fry box
+  - bites box buy one get one for a dollar
+  - buy one get one for a dollar bites box
+  - bites box buy one get one for a dollar i have a coupon
+  - coupon for a bites box buy one get one for a dollar
+  - coupon for chicken bites box buy one get one for a dollar
+  - coupon bogo for a dollar chicken bites and fry box
+  - buy one get one for a dollar chicken bites
+  - chicken bites and fry bogo for a dollar
+  - coupon for bites and fry box buy one get one for a dollar
+  - bites and fry box buy one get one for a dollar coupon
+  - buy one get one for a dollar bites and fry box coupon
+  - bites box buy one get one for a dollar coupon
+coupon bogo large fry:
+  - buy one get one free large fry
+  - buy one get one large fry
+  - buy one get one free large fry coupon
+  - buy one get one large fry coupon
+  - buy one large fry get one for free
+  - coupon for two large fry
+  - two large fry coupon
+  - two large fry i have a coupon
+coupon bogo chicken bites and fries box:
+  - buy one get one bites box
+  - buy one get one bites box coupon
+  - buy one get one chicken bites
+  - buy one get one chicken bites coupon
+  - buy one get one chicken bites box
+  - buy one get one chicken bites box coupon
+  - buy one get one free chicken bites and fry box
+  - buy one get one chicken bites and fry box
+  - buy one get one free chicken bites and fry box coupon
+  - buy one get one chicken bites and fry box coupon
+  - buy one chicken bites and fry box get one for free
+  - chicken bites and fry box buy one get one coupon
+  - chicken bites buy one get one coupon
+  - chicken bites buy one get one free coupon
+  - chicken bites buy one get one free
+  - coupon for two bites box
+  - coupon for two chicken bites
+  - coupon for two chicken boxes
+  - buy one get one bites and fry box i have a coupon
+  - buy one get one bites and fry box
+coupon bogo big buford:
+  - buy one get one free big buford
+  - buy one get one free big buford sandwich
+  - buy one get one free big buford coupon
+  - buy one get one big buford
+  - buy one get one big buford sandwich
+  - buy one get one big buford coupon
+  - buy one big buford get one for free
+  - coupon for two big bufords
+  - buy one get one big buford i have a coupon
+coupon bogo fish sandwich:
+  - buy one get one free fish sandwich
+  - buy one get one free fish sandwich coupon
+  - buy one get one fish sandwich coupon
+  - buy one fish sandwich get one for free
+  - coupon for two fish sandwiches
+  - buy one get one fish sandwich i have a coupon
+coupon bogo classic mother cruncher:
+  - buy one get one free classic mother cruncher
+  - buy one get one free mother cruncher
+  - buy one get one free mother cruncher sandwich
+  - buy one get one classic mother cruncher
+  - buy one get one mother cruncher
+  - buy one get one mother cruncher sandwich
+  - buy one get one free classic mother cruncher coupon
+  - buy one get one free mother cruncher coupon
+  - buy one get one classic mother cruncher coupon
+  - buy one get one mother cruncher coupon
+  - buy one get one mother cruncher sandwich coupon
+  - buy one classic mother cruncher get one for free
+  - buy one mother cruncher get one for free
+  - buy one mother cruncher sandwich get one for free
+  - coupon for two mother crunchers
+  - coupon for two classic mother crunchers
+  - two mother crunchers i have a coupon
+  - buy one get one mother cruncher i have a coupon
+promo two for four value burgers:
+  - two for four value burgers
+  - two value burgers
+  - two value burgers promo
+  - two value burgers special
+  - two value burgers deal
+  - pick any two value burgers
+promo dollar wings:
+  - dollar wings
+  - wings for a dollar
+promo two dollar regular chicken bites box:
+  - two dollar bite box
+  - two forty nine bite box
+  - two dollar box
+  - two forty nine box
+  - two dollar chicken bites
+  - two forty nine chicken bites
+  - two dollar chicken bites box
+  - two forty nine chicken bites box
+  - two dollar chicken box
+  - two forty nine chicken box
+  - chicken box for two dollars
+  - chicken box for two forty nine
+  - chicken bites for two dollars
+  - chicken bites for two forty nine
+  - chicken bites box for two dollars
+  - chicken bites box for two forty nine
+  - bites box for two dollars
+  - bites box for two forty nine
+promo value burger for dollar ninety nine:
+  - value burger deal
+  - value burger for dollar ninety nine
+  - value burger special
+promo sandwich and small fry for three something:
+  - three twenty nine sandwich and small fry
+  - sandwich and small fry for three twenty nine
+  - three twenty nine deal
+  - three twenty nine special
+promo cheese double burger and large fry for three dollar:
+  - three dollar cheese burger and large fry
+  - three dollar cheese burger and large fry special
+  - three dollar cheese burger and large fry deal
+promo two for three:
+  - two for three
+  - two for three special
+  - two for three dollars special
+  - two for three deal
+  - two for three dollars deal
+  - two sandwiches for three
+  - two sandwiches for three dollars
+promo two for three meal:
+  - two for three meal
+  - two for three special meal
+  - two for three meal special
+  - two for three dollars meal special
+  - two for three dollars special meal
+  - two for three meal deal
+  - two for three deal meal
+  - two for three dollars meal deal
+  - two sandwiches for three dollars meal
+promo two apple pies for a dollar:
+  - two apple pie for a dollar
+  - two apple pie for a dollar fifty
+  - a dollar two apple pie
+  - a dollar fifty two apple pie
+  - two apple pie promo
+  - two apple pie special
+  - two pie for a dollar
+  - two apple pies for a dollar
+  - two apple pies for a dollar fifty
+  - two apple pies promo
+  - two apple pies special
+  - two pies for a dollar
+chicken nuggets:
+  - chicken nugget
+  - nugget
+  - nuggets
+fried strawberry cheesecake bites:
+- strawberry bites
+- cheesecake bites
+- fried cheesecake bites
+- fried strawberry bites
+- fried cheesecake
+- strawberry cheesecake bites
+- cheesecake strawberry bites
+- fried strawberry
+- bites cheesecake strawberry
+fried bites:
+- fried bites
+barbecue buford:
+- big glo's barbecue buford
+- glo rillas buford
+- big barbecue Buford
+- barbecue Buford
+- barbecue Big Buford
+barbecue buford combo:
+- big glo's barbecue buford combo
+- glorilla buford combo
+- big barbecue buford combo
+- barbecue buford combo
+- barbecue big buford combo
+barbecue double:
+- glo da p barbecue double
+- glo rillas barbecue double
+- glo da p's barbecue double
+- glo da p's double
+- glo barbecue double
+- glo da barbecue double
+- da p's barbecue double
+barbecue double combo:
+- glo da p barbecue double combo
+- glorilla barbecue double combo
+- glo da p's barbecue double combo
+- glo da p's double combo
+- glo barbecue double combo
+- glo da barbecue double combo
+- da p's barbecue double combo
+barbecue jacked burger:
+- glo's barbecue jacked burger
+- glo rillas jack burger
+- glo rillas barbecue jack
+- glo's barbecue jack burger
+- glo's barbecue burger
+- barbecue jack burger
+- glo's jack burger
+- jack burger
+barbecue jacked burger combo:
+- glo's barbecue jacked burger combo
+- glo rillas jack burger combo
+- glo rillas barbecue jack combo
+- glo's barbecue jack burger combo
+- glo's barbecue burger combo
+- barbecue jack burger combo
+- glo's jack burger combo
+- jack burger combo
+- glo's burger combo
+fry seasoned onion fries:
+- fry seasoned onion fries
+- onion fries
+- fry onion fries
+- seasoned onion fries

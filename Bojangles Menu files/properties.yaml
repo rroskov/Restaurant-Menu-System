@@ -1,0 +1,277 @@
+properties:
+  - name: Ingredient Modifier
+    type: "enum"
+    values:
+      - Only # Just
+      - Add # 1. A lot of an ingredient, could also mean another unit of
+            # Should only be added if the user explicitly said add
+      - Light # Little, Lite
+      - 'No' #Remove
+      - On the Side #On side
+      - Extra
+    min_number_of_values: 0
+
+  - name: R/M/F/C Size # size of fries items
+    type: "enum"
+    values:
+      - Regular
+      - Medium
+      - Family
+      - Catering # only applicable for fries
+      - Small # regular
+      - Large # Family
+      - Bo Size # Medium
+      - Picnic # Family
+    is_inherited: true
+    alias_to_value:
+      Small: Regular
+      Large: Family
+      Bo Size: Medium
+      Picnic: Family
+
+  - name: S/M/L Size
+    type: "enum"
+    values:
+      - Regular
+      - Small
+      - Medium
+      - Large
+    is_inherited: true
+    
+  - name: V/S/R/L/H Size # Used for drinks.
+    type: "enum"
+    values:
+      - VIP # smallest size
+      - Small
+      - Regular
+      - Medium # Regular
+      - Large
+      - Half Gallon
+    is_inherited: true
+    alias_to_value:
+      Medium: Regular
+
+  - name: Biscuit Type
+    type: "enum"
+    values:
+      - Light
+      - Dark
+      - Hollowed Out
+      - Bo Berry Biscuit Type
+      - Butter Biscuit Type
+      - No Biscuit
+#      - Heart Shaped Bo Berry Biscuit # currently not supported and is present in related_property_values_categories
+    min_number_of_values: 0 # Optional property - the default biscuit type is determined by the store
+
+  - name: Biscuit Quantity
+    type: "enum"
+    values:
+      - '1'
+      - '2'
+      - '4'
+      - '6'
+      - '10'
+      - '12'
+    min_number_of_values: 0      
+
+  - name: Bo Bites Quantity
+    type: "enum"
+    values:
+      - '4'
+      - '5'
+      - '6'
+      - '9'
+      - '12'
+      - '20'
+      - '40'
+      - '100'
+
+  - name: Coffee Modifier
+    type: "enum"
+    values:
+      - Black
+      - Decaff
+      - Iced Black
+      - Iced Sweet
+      - Iced Vanilla
+    
+  - name: Lemonade Type
+    type: "enum"
+    values:
+      - Pink
+      - Premium # not used in most xenial locations
+
+  - name: Milkshake Flavor
+    type: "enum"
+    values:
+      - Bo Berry
+      - Chocolate
+      - Vanilla
+
+  - name: Rice Bowl Single/Double
+    type: "enum"
+    values:
+      - Single
+      - Double
+    
+  - name: Tea Modifier
+    type: "enum"
+    values:
+      - Sweet
+      - Unsweet
+      - Half Sweet Half Unsweet
+
+  - name: Tea Flavor
+    type: "enum"
+    values:
+      - Watermelon
+    min_number_of_values: 0
+
+  - name: Family Chicken Quantity
+    type: "enum"
+    values:
+      - '4'
+      - '8'
+      - '12'
+      - '20'
+
+  - name: Family Supremes Quantity
+    type: "enum"
+    values:
+      - '8'
+      - '10'
+      - '12'
+      - '25'
+
+  - name: Supremes Quantity
+    type: "enum"
+    values:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+
+  - name: Water Container
+    type: "enum"
+    values:
+      - Cup
+      - Bottle
+
+  - name: W/D/M Chicken Type
+    type: "enum"
+    values:
+      - White
+      - Dark
+      - Mix
+
+  - name: Gravy type
+    type: "enum"
+    values:
+      - Brown
+      - White
+
+  - name: R/M/F Bo Rounds Size
+    type: "enum"
+    values:
+      - Regular
+      - Medium
+      - Bo Size # Medium
+      - Family
+      - Small # regular
+      - Large # Family
+      - '4' # Regular
+      - '6' # Medium or Bo Size
+      - '10' # Family
+      - '12' # not a legal and should be resolved by DM to 2 X 6
+    alias_to_value:
+      Small: Regular
+      Bo Size: Medium
+      Large: Family
+      '4': Regular
+      '6': Medium
+      '10': Family
+      
+  - name: Wings Quantity
+    type: "enum"
+    values:
+      - '1'
+      - '3'
+      - '5'
+      - '10'
+      - '20'
+      - '30'
+      - '40'
+      - '60'
+
+  - name: Wings Flavor
+    type: "enum"
+    values:
+      - buffalo
+      - honey pepper
+      - bo classic wings
+      - barbecue
+
+  - name: Ingredient Quantity
+    type: "enum"
+    values:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '8'
+      - '9'
+      - '10'
+      - '11'
+      - '12'
+      - '13'
+      - '14'
+      - '15'
+      - '16'
+      - '17'
+      - '18'
+      - '19'
+      - '20'
+      
+  - name: Cookie Quantity
+    type: "enum"
+    values:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '8'
+      - '9'
+      - '10'
+      - '11'
+      - '12'
+
+  - name: Hand Breaded Pickles Quantity
+    type: "enum"
+    values:
+      - '6'
+      - '12'
+      - '20'
+
+  - name: Chicken Box Quantity # property defined only for supporting virtual item box
+    type: "enum"
+    values:
+      - '8'
+      - '10'
+      - '12'
+      - '20'
+      - '25'
+
+  - name: Bird Dog Quantity
+    type: "enum"
+    values:
+      - '1'
+      - '2'
+      - '6'
+      - '12'

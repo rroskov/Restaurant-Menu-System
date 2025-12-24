@@ -1,0 +1,893 @@
+ingredient_groups:
+  - name: dessert toppings group
+    ingredients:
+      - name: Icing
+      - name: Honey
+      - name: Jelly
+      - name: Grape Jelly
+      - name: Strawberry Jelly
+
+  - name: drink add ons group
+    ingredients:
+      - name: Lemon
+      - name: Creamer
+      - name: Half and Half # another brand of creamer
+      - name: Splenda
+      - name: Sweetener
+      - name: Sugar
+      - name: French Vanilla Creamer
+      - name: Ice
+
+  - name: regular dippings group
+    properties:  # This takes effect only in a slot defined over this group. Accepted ingredients defined by this
+                 # group won't be affected.
+      - name: Ingredient Modifier
+        constraints:
+          - type: "exclusive"
+            values:
+              - Add
+              - Extra
+              - On The Side
+    ingredients:
+      - name: Ketchup
+      - name: Barbecue Sauce
+      - name: Bo Special Sauce
+      - name: Creamy Buffalo
+      - name: Honey Mustard
+      - name: Jalapeno Ranch
+      - name: Peach Honey Pepper Sauce
+      - name: Ranch Sauce
+      - name: Tartar Sauce
+      - name: Hot Sauce
+      - name: Honey Barbecue
+      - name: Sauce
+        properties:
+        - name: Ingredient Modifier
+          constraints:
+            - type: "exclusive"
+              values:
+                - "no"
+
+  - name: fixing add ons group
+    ingredients:
+      - name: Bo Seasoning
+      - name: Hot Sauce
+      - name: Gravy Ingredient
+        properties:
+          - name: Gravy Type
+        default_properties:
+          - name: Gravy Type
+            value: Brown
+      - name: Mustard
+      - name: Ketchup
+      - name: Mayo
+      - name: Lettuce
+
+  - name: item free add ons group
+    ingredients:
+      - name: Butter
+      - name: Beans ingredient
+      - name: Bologna
+      - name: Carolina Gold
+      - name: Cucumbers
+      - name: Fish
+      - name: Hot Sauce
+      - name: Ketchup
+      - name: Made Fresh
+      - name: Mayo
+      - name: Mustard
+      - name: Pickles
+      - name: Plain
+      - name: Spicy
+
+  - name: item pay add ons group
+    ingredients:
+      - name: Bacon
+      - name: Bo Chicken
+      - name: Cajun Chicken
+      - name: Cheddar Slice
+      - name: Cheese
+      - name: Egg
+      - name: Grilled Chicken Ingredient
+      - name: Gravy Ingredient
+      - name: Ham
+      - name: Lettuce
+      - name: Pork Chop
+      - name: Sausage
+      - name: Smoked Sausage # Added smoked sausage
+      - name: Shredded Cheese
+      - name: Southern chicken
+      - name: Steak
+      - name: Supremes Ingredient
+      - name: Tomato
+      - name: Make It A Club
+      - name: Make It A BLT
+      - name: Make It A Deluxe
+      - name: White Cheese
+
+item_templates:
+  # USE THE TEMPLATES ONLY TO ADD PROPERTIES AT THE ITEM LEVEL.
+  # DO NOT USE TEMPLATES TO OVERRIDE INGREDIENTS CONSTRAINTS AND DEFAULTS.
+  # USE THE GROUPS FOR THAT
+
+  - name: fixing template
+    properties:
+      - name: R/M/F/C Size
+        constraints:
+          - type: "excludes"
+            values:
+            - Catering
+    default_properties:
+      - name: R/M/F/C Size
+        value: Regular
+    accepted_ingredient_groups:
+         - regular dippings group
+         - fixing add ons group
+
+  - name: bowl template
+    properties:
+      - name: Rice Bowl Single/Double
+    default_properties:
+      - name: Rice Bowl Single/Double
+        value: Single
+    implied_ingredients:
+      - name: Cheese
+      - name: Rice   
+
+  - name: sandwich template 
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+      - dessert toppings group
+    accepted_ingredients:
+      - name: Biscuit # Requesting a biscuit instead of a bun with the same content of the sandwich
+
+  - name: biscuit template
+    properties:
+      - name: Biscuit Type
+#    default_properties: # for gravy -> we currently don't support such definitions
+#      - name: Gravy type
+#        value: white
+    # We aren't adding this ingredient explicitly since the user can't modify it, only ask for
+    # extra standalone biscuits
+    #    implied_ingredients:
+    #      - Biscuit
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+      - dessert toppings group
+    accepted_ingredients:
+      - name: Bun # Requesting a bun instead of a biscuit with the same content of the biscuit
+      
+  - name: drink template
+    properties:
+      - name: V/S/R/L/H Size
+    accepted_ingredient_groups:
+        - drink add ons group
+    implied_ingredients:
+        - name: ice
+
+  - name: dipping template
+    accepted_ingredient_groups:
+         - regular dippings group
+
+  - name: salad template
+    accepted_ingredients:
+     - name: Lettuce
+     - name: Shredded Cheese
+     - name: Cucumbers
+     - name: Grape Tomatoes
+     - name: Ranch Sauce
+     - name: Honey Dijon
+     - name: Balsamic
+  
+  - name: cobbler template
+    accepted_ingredient_groups:
+      - dessert toppings group
+
+items:
+  - with_template: sandwich template
+    items:
+      - name: Bo Chicken Sandwich
+        implied_ingredients:
+         - name: Pickles
+         - name: Mayo
+      - name: Grilled Chicken Sandwich
+        implied_ingredients:
+        - name: Lettuce
+        - name: Tomato
+        - name: Mayo
+      - name: Cajun Chicken Fillet Sandwich
+        implied_ingredients:
+        - name: Lettuce
+        - name: Tomato
+        - name: Mayo
+      - name: Bojangler Fish Sandwich
+        implied_ingredients:
+        - name: Bo Seasoning
+        - name: Cheese
+        - name: Fish
+        - name: Tartar Sauce
+      - name: Chicken Sandwich # virtual item
+        is_virtual: True
+      - name: Sandwich # virtual item # This is a virtual item that doesn't exist in the menu. It needs to be resolved by the system to one of the sandwiches
+        is_virtual: True
+      - name: Hamburger # virtual item # This is a virtual item that doesn't exist in the menu. It needs to be resolved by the system
+        is_virtual: True
+      - name: Bird Dog Supremes
+        properties:
+          - name: Bird Dog Quantity
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '1'
+        implied_ingredients: 
+          - name: Carolina Gold
+          - name: Pickles
+      - name: Bird Dog Tenders
+        properties:
+          - name: Bird Dog Quantity
+        implied_ingredients: 
+          - name: Carolina Gold
+          - name: Pickles
+        default_properties:
+          - name: Bird Dog Quantity
+            value: '1'
+
+  - with_template: salad template
+    items: 
+      - name: Bo's House Salad # includes Bo's Salad which do not accept for 5 bo bites
+        implied_ingredients:
+          - name: Cucumbers
+          - name: Crispy Onions
+          - name: Croutons
+          - name: Grape Tomatoes
+          - name: Lettuce
+          - name: Onions
+          - name: Shredded Cheese
+        accepted_ingredients:
+         - name: Crispy Onions
+         - name: Croutons
+         - name: Shredded Parmesan Cheese
+         - name: Grape Tomatoes
+         - name: Grilled Chicken Ingredient
+         - name: Tenders
+         - name: Bo Bites Ingredient
+           properties:
+             - name: Bo Bites Quantity
+               constraints:
+                - type: "exclusive"
+                  values:
+                    - '5'
+      - name: Garden Salad
+        implied_ingredients:
+          - name: Lettuce
+          - name: Cucumbers
+          - name: Shredded Cheese
+          - name: Grape Tomatoes
+        accepted_ingredients:
+         - name: Grilled Chicken Ingredient
+      - name: Grilled Salad
+        implied_ingredients:
+          - name: Lettuce
+          - name: Cucumbers
+          - name: Shredded Cheese
+          - name: Grape Tomatoes
+          - name: Grilled Chicken Ingredient
+      - name: Supreme Salad
+        implied_ingredients:
+          - name: Lettuce
+          - name: Cucumbers
+          - name: Shredded Cheese
+          - name: Grape Tomatoes
+          - name: Supremes Ingredient
+      - name: Tenders Salad
+        implied_ingredients:
+          - name: Lettuce
+          - name: Cucumbers
+          - name: Shredded Cheese
+          - name: Grape Tomatoes
+          - name: Tenders
+          
+  - with_template: biscuit template
+    items:
+      - name: Cajun Chicken Fillet Biscuit
+        implied_ingredients:
+          - name: Cajun Chicken
+      - name: Cajun Chicken and Egg Biscuit 
+        implied_ingredients:
+          - name: Cajun Chicken
+          - name: Egg
+      - name: Cajun Chicken and Cheese Biscuit
+        implied_ingredients:
+          - name: Cajun Chicken
+          - name: Cheese
+      - name: Cajun Chicken Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Cajun Chicken
+          - name: Egg
+          - name: Cheese
+      - name: Steak Biscuit
+        implied_ingredients:
+          - name: Steak
+      - name: Steak and Egg Biscuit
+        implied_ingredients:
+          - name: Steak
+          - name: Egg
+      - name: Steak and Cheese Biscuit
+        implied_ingredients:
+          - name: Steak
+          - name: Cheese
+      - name: Steak Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Steak
+          - name: Egg
+          - name: Cheese
+      - name: Ham Biscuit
+        implied_ingredients:
+          - name: Ham
+      - name: Ham and Egg Biscuit
+        implied_ingredients:
+          - name: Ham
+          - name: Egg
+      - name: Ham and Cheese Biscuit
+        implied_ingredients:
+          - name: Ham
+          - name: Cheese
+      - name: Ham Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Ham
+          - name: Egg
+          - name: Cheese
+      - name: Gravy Biscuit
+        implied_ingredients:
+          - name: Gravy Ingredient
+      - name: Gravy and Egg Biscuit
+        implied_ingredients:
+          - name: Gravy Ingredient
+          - name: Egg
+      - name: Sausage Biscuit
+        implied_ingredients:
+          - name: Sausage
+      # Added smoked sausage biscuit item
+      - name: Smoked Sausage Biscuit
+        implied_ingredients:
+          - name: Smoked Sausage
+      - name: Sausage and Egg Biscuit
+        implied_ingredients:
+          - name: Sausage
+          - name: Egg
+      - name: Sausage and Cheese Biscuit
+        implied_ingredients:
+          - name: Sausage
+          - name: Cheese
+      - name: Sausage Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Sausage
+          - name: Egg
+          - name: Cheese
+      - name: Sausage and Gravy Biscuit
+        implied_ingredients:
+          - name: Sausage
+          - name: Gravy Ingredient
+      - name: Sausage Gravy and Egg Biscuit
+        implied_ingredients:
+          - name: Sausage
+          - name: Gravy Ingredient
+          - name: Egg
+      - name: Southern Biscuit
+        implied_ingredients:
+          - name: Southern Chicken
+      - name: Southern Egg Biscuit
+        implied_ingredients:
+          - name: Southern Chicken
+          - name: Egg
+      - name: Southern Cheese Biscuit
+        implied_ingredients:
+          - name: Southern Chicken
+          - name: Cheese
+      - name: Bacon Biscuit
+        implied_ingredients:
+          - name: Bacon
+      - name: Bacon and Egg Biscuit
+        implied_ingredients:
+          - name: Bacon
+          - name: Egg
+      - name: Bacon and Cheese Biscuit
+        implied_ingredients:
+          - name: Bacon
+          - name: Cheese
+      - name: Bacon Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Bacon
+          - name: Egg
+          - name: Cheese
+      - name: Grilled Chicken Biscuit
+        implied_ingredients:
+          - name: Grilled Chicken Ingredient
+      - name: Grilled Chicken and Egg Biscuit
+        implied_ingredients:
+          - name: Grilled Chicken Ingredient
+          - name: Egg
+      - name: Grilled Chicken and Cheese Biscuit
+        implied_ingredients:
+          - name: Grilled Chicken Ingredient
+          - name: Cheese
+      - name: Grilled Chicken Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Grilled Chicken Ingredient
+          - name: Egg
+          - name: Cheese
+      - name: Tenders Biscuit
+        implied_ingredients:
+          - name: Tenders
+      - name: Tenders and Egg Biscuit
+        implied_ingredients:
+          - name: Tenders
+          - name: Egg
+      - name: Tenders and Cheese Biscuit
+        implied_ingredients:
+          - name: Tenders
+          - name: Cheese
+      - name: Tenders Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Tenders
+          - name: Egg
+          - name: Cheese
+      - name: Egg Biscuit
+        implied_ingredients:
+          - name: Egg
+      - name: Cheese Biscuit
+        implied_ingredients:
+          - name: Cheese
+      - name: Egg and Cheese Biscuit
+        implied_ingredients:
+          - name: Egg
+          - name: Cheese
+      - name: Chicken Biscuit # virtual item
+        is_virtual: True
+      - name: Pork Chop Griller Biscuit
+        implied_ingredients:
+          - name: Pork Chop
+
+  - name: Egg Plate
+    properties:
+      - name: Biscuit Quantity
+        constraints:
+        - type: "exclusive"
+          values:
+          - '1'
+      - name: Biscuit Type
+    implied_ingredients:
+      - name: Egg
+
+  - with_template: fixing template
+    items:
+      - name: Dirty Rice
+      - name: Mac and Cheese
+      - name: Mashed Potato
+        implied_ingredients:
+          - name: Gravy Ingredient # The default is brown gravy
+            default_properties:
+              - name: Gravy Type
+                value: Brown
+      - name: Cole Slaw
+      - name: Beans # virtual item - can be resolved to either Cajun Pintos or Green Beans
+        is_virtual: True
+      - name: Cajun Pintos
+      - name: Green Beans
+      - name: Gravy
+        properties:
+          - name: Gravy Type
+        default_properties:
+          - name: Gravy Type
+            value: Brown
+      - name: Grits
+      - name: Hand Breaded Pickles
+        properties:
+        - name: Hand Breaded Pickles Quantity
+        accepted_ingredient_groups:
+          - regular dippings group
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+            default_item:
+              name: Ranch Sauce
+  
+  - name: Pinto Rice
+    properties:
+      - name: R/M/F/C Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - family
+    default_properties:
+      - name: R/M/F/C Size
+        value: Family
+
+  - name: Potato # virtual item to be resolved to either fries and bo rounds
+    is_virtual: true
+    properties:
+      - name: R/M/F/C Size
+    default_properties:
+      - name: R/M/F/C Size
+        value: Regular
+    implied_ingredients:
+      - name: Bo Seasoning
+                
+  - name: Fries # Seasoned Fries = Fries
+    properties:
+      - name: R/M/F/C Size
+    default_properties:
+      - name: R/M/F/C Size
+        value: Regular
+    implied_ingredients:
+      - name: Bo Seasoning
+      
+  - name: Bo Rounds
+    properties:
+      - name: R/M/F Bo Rounds Size
+    default_properties:
+      - name: R/M/F Bo Rounds Size
+        value: Regular
+# Protein
+  - name: Chicken Leg Part
+  - name: Chicken Thigh Part
+  - name: Chicken Breast Part
+  - name: Chicken Wing Part
+    properties:
+      - name: Wings Quantity
+      - name: Wings Flavor
+  
+  - name: Kid's Chicken Leg
+  - name: Kid's Mac and Cheese
+
+  - with_template: dipping template
+    items:
+      - name: Supremes
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+        properties:
+          - name: Supremes Quantity
+            constraints:
+              - type: "excludes"
+                values:
+                - '2'
+        implied_ingredients:
+          - name: biscuit
+      - name: Supremes Box
+        properties:
+          - name: Family Supremes Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '10'
+                - '12'
+                - '25'
+        default_properties:
+          - name: Family Supremes Quantity
+            value: '12'
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+      - name: kid's supremes # only comes in 2 piece. Not modifiable
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+      - name: kid's bo bites
+        properties:
+          - name: Bo Bites Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '4'
+      - name: Bo Chicken Bites
+        properties:
+          - name: Bo Bites Quantity
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+      - name: Box # virtual item # This is a virtual item that doesn't exist in the menu. It needs to be resolved by the system to either supremes box or bone in box
+        is_virtual: True
+        properties:
+          - name: Chicken Box Quantity
+          - name: W/D/M Chicken Type
+        default_properties:
+          - name: W/D/M Chicken Type
+            value: Mix
+
+  - name: Bone In Box
+    properties:
+      - name: Family Chicken Quantity
+        constraints:
+          - type: "excludes"
+            values: 
+            - '4'
+      - name: W/D/M Chicken Type
+    default_properties:
+      - name: W/D/M Chicken Type
+        value: Mix
+
+  - with_template: bowl template
+    items:
+      - name: Grilled Chicken Rice Bowl
+      - name: Supremes Rice Bowl
+      - name: Bo Bites Rice Bowl
+        properties:
+          - name: Bo Bites Quantity
+            constraints:
+              - type: "exclusive"
+                values:
+                - '5'
+      - name: Rice Bowl # virtual item
+
+  - name: Cajun Chicken Fillet # virtual item
+    is_virtual: True
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+      - dessert toppings group
+    accepted_ingredients:
+      - name: Biscuit
+      - name: Bun
+    properties:  
+      - name: Biscuit Type
+      - name: Biscuit Quantity
+
+  - name: Grilled Chicken # virtual item
+    is_virtual: True
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+      - dessert toppings group
+    accepted_ingredients:
+      - name: Biscuit
+      - name: Bun
+    properties:  
+      - name: Biscuit Type
+      - name: Biscuit Quantity
+
+  - name: Breakfast Bowl
+    implied_ingredients:
+      - name: Sausage
+      - name: Egg
+      - name: Gravy Ingredient
+      - name: Cheese
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+
+  - name: Bo Berry Waffle Sandwich
+    implied_ingredients:
+      - name: Cajun Chicken
+      - name: Bo Berry Waffle
+      - name: Bo Berry Honey Glaze
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+      - dessert toppings group
+    accepted_ingredients:
+      - name: Biscuit # Requesting a biscuit instead of a waffle with the same content of the sandwich
+      - name: Bun # Requesting a bun instead of a waffle with the same content of the sandwich
+
+  - name: Breakfast Burrito
+    implied_ingredients:
+      - name: Shredded Cheese
+      - name: Sausage
+      - name: Egg
+      - name: Cheese
+      - name: Gravy Ingredient
+    accepted_ingredient_groups:
+      - item free add ons group
+      - item pay add ons group
+
+  - name: Two Piece # virtual item
+    is_virtual: true 
+
+  - name: Three Piece # virtual item
+    is_virtual: true  
+  
+  - name: Four Piece # virtual item
+    is_virtual: true  
+  # BoBite Sliders(4pc, 20pc)
+  - name: Four Piece BoBite Sliders
+    properties:
+      - name: Bo Bites Quantity
+        constraints:
+          - type: "exclusive"
+            values:
+              - '4'
+    default_properties:
+      - name: Bo Bites Quantity
+        value: '4'
+    implied_ingredients:
+      - name: Bo Bites Ingredient
+
+  - name: Twenty Piece BoBite Sliders
+    properties:
+      - name: Bo Bites Quantity
+        constraints:
+          - type: "exclusive"
+            values:
+              - '20'
+    default_properties:
+      - name: Bo Bites Quantity
+        value: '20'
+    implied_ingredients:
+      - name: Bo Bites Ingredient
+
+# Desserts
+  - with_template: cobbler template
+    items:
+      - name: Bo Berry Cobbler
+      - name: Peach Cobbler
+      - name: Peach Cobbler with Ice Cream
+        implied_ingredients:
+          - name: Icing
+      - name: Strawberry Cobbler
+
+  - name: bo berry # Virtual item
+    is_virtual: True
+  - name: Sweet Potato Pie
+  - name: Bo Berry Cookie
+    properties:
+      - name: Cookie Quantity
+    default_properties:
+      - name: Cookie Quantity
+        value: '1'
+  - name: Chocolate Chunk Cookie
+    properties:
+      - name: Cookie Quantity
+    default_properties:
+      - name: Cookie Quantity
+        value: '1'
+  - name: Apple Pie # unavailable item
+    is_dont_carry: True
+  - name: Salted Caramel Apple Crisp # unavailable
+    is_dont_carry: True
+  - name: Cinnamon Twist # unavailable
+    is_dont_carry: True
+    properties:
+      - name: Biscuit Quantity
+  - name: Cinnamon Toast Crunch Roll
+    is_dont_carry: True
+    implied_ingredients:
+      - name: Icing
+      - name: Cinnamon Toast Crunch Cereal
+
+  - name: Bo's Seasoning Shaker
+        
+  - name: Bag of Ice
+
+  - name: Cup of Ice
+    properties:
+      - name: S/M/L Size
+
+  - name: Water
+    properties:
+      - name: V/S/R/L/H Size # This property is only relevant for the cup container. Bottles don't have a size property
+        constraints:
+          - type: "exclusive"
+            values:
+            - Small
+            - Regular
+            - Large
+      - name: Water Container
+    default_properties:
+      - name: V/S/R/L/H Size
+        value: Small
+    constraints:
+      - type: "alias"
+        alias: Regular
+        value: Small
+    accepted_ingredients:
+      - name: ice # Relevant only in the cup
+
+  - name: Chocolate Milk # unavailable item
+    is_dont_carry: True
+  
+  - name: Coffee # only limited to VIP and Regular size
+    properties:
+      - name: Coffee Modifier
+      - name: V/S/R/L/H Size
+        constraints:
+          - type: "exclusive"
+            values:
+            - VIP
+            - Regular
+            - Small # Regular
+            - Medium # Regular - alias is already defined in the properties
+            - Large # Regular
+          - type: "alias"
+            alias: Large
+            value: Regular
+          - type: "alias"
+            alias: Small
+            value: Regular
+    default_properties:
+      - name: Coffee Modifier
+        value: Black
+      - name: V/S/R/L/H Size
+        value: Regular
+    accepted_ingredients:
+      - name: Creamer
+      - name: Half and Half # another brand of creamer
+      - name: Splenda
+      - name: Sweetener
+      - name: Sugar
+      - name: French Vanilla Creamer
+      - name: Ice
+      
+  - name: Milk
+  
+  - name: Orange Juice
+  - name: Apple Juice
+    is_dont_carry: True
+  - name: Four Seasones
+    is_dont_carry: True
+  - name: Strawberry Lemonade
+    is_dont_carry: True
+
+  - name: Milkshake
+    properties:
+      - name: Milkshake Flavor
+      - name: V/S/R/L/H Size
+    implied_ingredients:
+      - name: Whipped Cream
+
+  - with_template: drink template
+    items:
+     - name: Arnold Palmer # Half Lemonade Half Sweet = Arnold Palmer
+     - name: Pepsi
+     - name: Diet Pepsi
+     - name: Pepsi Zero
+     - name: Starry
+     - name: Doctor Pepper
+     - name: Diet Doctor Pepper
+     - name: Root beer
+     - name: Cheerwine
+     - name: Mountain Dew
+     - name: Diet Mountain Dew
+     - name: Tropicana Fruit Punch
+     - name: Tropicana Orange
+     - name: Manzanita Sol
+     - name: Mirinda Strawberry
+     - name: Tea
+       properties:
+         - name: Tea Flavor
+         - name: Tea Modifier
+       default_properties:
+         - name: Tea Modifier
+           value: Sweet
+     - name: Lemonade
+       properties:
+         - name: Lemonade Type
+       default_properties:
+         - name: Lemonade Type
+           value: Pink
+     - name: Coke # unavailable item
+       is_dont_carry: True
+     - name: Coke Zero # unavailable item
+       is_dont_carry: True
+     - name: Cherry Soda # unavailable item
+       is_dont_carry: True
+     - name: Diet Coke # unavailable item
+       is_dont_carry: True
+     - name: Pibb # unavailable item
+       is_dont_carry: True
+     - name: Mountain Dew Southern Shock # unavailable item
+       is_dont_carry: True
+     - name: Hi C # unavailable item
+       is_dont_carry: True
+     - name: Sierra Mist # unavailable item
+       is_dont_carry: True
+     - name: Sprite # unavailable item
+       is_dont_carry: True
+     - name: Drink # virtual item
+       is_virtual: True
+     - name: Diet Drink # virtual item
+       is_virtual: True
+     - name: Soda # virtual item
+       is_virtual: True
+
+  - name: Round Up # not an actual item  # only added when user accepts the round up inquiry to round up the total to the nearest dollar

@@ -1,0 +1,1582 @@
+ingredient_groups:
+  - name: dessert toppings group
+    ingredients:
+      - name: Whipped cream
+      - name: Fudge Ingredient
+      - name: Caramel Ingredient
+      - name: Cherry Ingredient
+      - name: Cheesecake Ingredient
+
+  - name: sweet dippings ingredients group
+    ingredients:
+      - name: Caramel Ingredient
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - Add # On top of the funnel cake
+              - Extra
+              - On The Side # On the side as a dipping sauce
+
+  - name: sundae main ingredient group
+    ingredients:
+      - name: Fudge Ingredient
+      - name: Caramel Ingredient
+      - name: Strawberry Ingredient
+      - name: Choco Ingredient
+    properties:
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - Only # Just
+              - Add
+              - Extra
+              - Light # Little
+
+  - name: regular dippings group
+    default_ingredient: # This takes effect only in a slot defined over this group
+      name: Sauce
+      properties:
+        - name: Ingredient Modifiers
+          value: 'No'
+    properties:  # This takes effect only in a slot defined over this group. Accepted ingredients defined by this
+                 # group won't be affected.
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - Add
+              - Extra
+              - On The Side
+    ingredients:
+      - name: Ketchup
+      - name: Mayo
+      - name: barbecue Sauce
+      - name: Ranch Sauce
+      - name: Honey Mustard Sauce
+      - name: Sweet and Sour Sauce
+      - name: Buffalo Sauce
+      - name: Marinara Sauce
+      - name: Cheese Sauce
+      - name: Blue Cheese Sauce
+      - name: Hot Sauce
+      - name: Sauce
+        properties: # This and the default properties takes effect only in a slot defined over this group.
+                    # Accepted ingredients defined by this group won't be affected.
+        - name: Ingredient Modifiers
+          constraints:
+            - type: "exclusive"
+              values:
+                - "no"
+        default_properties:
+          - name: Ingredient Modifiers
+            value: "no"
+
+  - name: wing dippings group
+    default_ingredient: # This doesn't affect anything now, since this group isn't defined over any slot
+      name: Sauce
+      properties:
+        - name: Ingredient Modifiers
+          value: 'No'
+    properties: # This doesn't affect anything now, since this group isn't defined over any slot
+      - name: Ingredient Modifiers
+        constraints:
+          - type: "exclusive"
+            values:
+              - Add
+              - Extra
+              - On The Side
+    ingredients:
+      - name: Medium Buffalo Sauce
+      - name: Angry Buffalo Sauce
+      - name: Lemon Pepper Sauce
+      - name: Garlic Parmesan Sauce
+      - name: Sweet and Smoky barbecue Sauce
+      - name: Hot Sauce
+      - name: Stinging Honey Garlic Sauce
+      - name: Sauce
+        properties: # This doesn't affect anything now, since this group isn't defined over any slot
+          - name: Ingredient Modifiers
+            constraints:
+              - type: "exclusive"
+                values:
+                  - "no"
+        default_properties:
+          - name: Ingredient Modifiers
+            value: "no"
+
+  - name: sandwich free add ons # inside sandwiches
+    ingredients:
+      - name: Mayo
+      - name: Mustard
+      - name: Ketchup
+      - name: Pickles
+      - name: Onions
+      - name: Everything
+      - name: Plain
+      - name: Well Done
+      - name: Sauce # Virtual item, enables the user to ask for "no/light/extra sauce"
+      - name: Separate Bag # indicates that the sandwich should have a separate bag
+      - name: Vegetables # Virtual item, enables the user to ask for "no vegetables"
+      - name: cut in half
+      - name: Cholula Chipotle Hot Sauce
+      - name: Sweet Onion Sauce
+      - name: Bottom Buns
+      - name: Salt
+      - name: Condiments
+
+  - name: sandwich pay add ons # inside sandwiches
+    ingredients:
+      - name: Tomato
+      - name: Lettuce
+      - name: Cheese
+      - name: Tartar Sauce
+      - name: Cheese Sauce
+      - name: Squawk Sauce
+      - name: Chili
+      - name: Swiss Cheese
+      - name: Bacon
+      - name: Bacon Chips
+      - name: Bacon Jam
+      - name: Onion Tanglers
+      - name: Grilled Onions
+      - name: barbecue Sauce
+      - name: Ranch Sauce
+      - name: Mushroom Sauce
+      - name: Bacon Brewhouse Sauce
+      - name: Honey Mustard Sauce
+      - name: Buffalo Sauce
+      - name: Sweet and Sour Sauce
+      - name: Marinara Sauce
+      - name: Blue Cheese Sauce
+      - name: Patty
+      - name: Maple Whiskey Sauce
+      - name: Olives
+      - name: Premium Bun
+      - name: Classic Bun
+      - name: Bun
+      - name: Jalapenos
+      - name: A1 Steak Sauce
+      - name: Pepper Jacked Cheese
+      - name: Cheddar Bun
+      - name: Sourdough Bun
+      - name: Fries Ingredient
+      - name: Brisket
+      - name: Honey Bourbon Barbecue Sauce
+      - name: Coleslaw
+
+item_templates:
+  # USE THE TEMPLATES ONLY TO ADD PROPERTIES AT THE ITEM LEVEL.
+  # DO NOT USE TEMPLATES TO OVERRIDE INGREDIENTS CONSTRAINTS AND DEFAULTS.
+  # USE THE GROUPS FOR THAT
+  - name: s/l size fries template
+    properties:
+      - name: S/L Size
+        constraints:
+        - type: "alias"
+          alias: Regular
+          value: Small
+    accepted_ingredient_groups:
+      - regular dippings group
+      - wing dippings group
+    accepted_ingredients:
+      - name: sauce
+      - name: bacon chips
+
+  - name: single/double sandwich template # Sandwiches that can come in single/double where single is the default
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+    properties:
+      - name: Single/Double Patty
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+
+  - name: single sandwich template  # Sandwiches that only come in a single version. Patty can be added?
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+
+  - name: clucker sandwich template
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+    properties:
+      - name: Chicken Patty Type
+
+  - name: single sandwich template  # Sandwiches that only come in double. Patty can be added
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Single
+    default_properties:
+      - name: Single/Double Patty
+        value: Single
+
+  - name: double sandwich template  # Sandwiches that only come in double. Patty can be added
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+    properties:
+      - name: Single/Double Patty
+        constraints:
+          - type: "exclusive"
+            values:
+              - Double
+    default_properties:
+      - name: Single/Double Patty
+        value: Double
+
+  - name: double/triple patty template # Sandwiches that can come with double/triple patties - double as default
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+    properties:
+      - name: Double/Triple Patty
+    default_properties:
+      - name: Double/Triple Patty
+        value: Double
+
+  - name: other sandwich template
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+
+  - name: kid's sandwich template
+    solo_permitted: False # Not supported yet in the simulation
+    accepted_ingredient_groups:
+      - sandwich free add ons
+      - sandwich pay add ons
+
+  - name: drink template
+    properties:
+      - name: V/S/M/L Size
+        constraints:
+          # TODO: Remove exclusive constraint from the template and add it to the required groups
+          - type: "excludes"
+            values:
+              - Value
+          - type: "alias"
+            alias: Regular
+            value: Small
+    accepted_ingredients:
+        - name: ice
+    implied_ingredients:
+        - name: ice
+
+  - name: dipping template
+    accepted_ingredient_groups:
+      - regular dippings group
+      - wing dippings group
+    accepted_ingredients:
+      - name: bacon chips # This is true only for fries items. TODO: fix in the future for DM
+      - name: Separate Bag # indicates that the sandwich should have a separate bag
+
+items:
+  - with_template: single sandwich template  # Sandwiches that only come in a single version. Patty can be added?
+    items:
+      - name: All American Cheese burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Ketchup
+         - name: Mustard
+         - name: Pickles
+         - name: Mustard
+         - name: Cheese
+         - name: Patty
+      - name: Barbecue Spicy Chicken
+        implied_ingredients:
+        - name: Cheese
+        - name: Mayo
+        - name: Barbecue Sauce
+        - name: Classic Bun
+      - name: BLT
+        implied_ingredients:
+         - name: Mayo
+         - name: Lettuce
+         - name: Tomato
+         - name: Bacon
+      - name: BLT Burger
+        implied_ingredients:
+         - name: Patty
+         - name: Lettuce
+         - name: Tomato
+         - name: Bacon
+         - name: Classic Bun
+      - name: All American Hamburger
+        properties:
+          - name: Is Regular 
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Ketchup
+         - name: Mustard
+         - name: Pickles
+         - name: Mustard
+         - name: Patty
+      - name: Bacon Cheese Burger # virtual item for either baconzilla or all american cheeseburger with bacon
+        is_virtual: True
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Ketchup
+         - name: Mustard
+         - name: Pickles
+         - name: Mustard
+         - name: Cheese
+         - name: Bacon
+         - name: Patty
+      - name: Classic Mother Cruncher
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Pickles
+         - name: Lettuce
+         - name: Tomato
+         - name: Mayo
+         - name: Squawk Sauce
+
+      - name: Bacon barbecue Mother Cruncher
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Sweet and Smoky barbecue Sauce
+         - name: Pickles
+         - name: Bacon
+         - name: Onion Tanglers
+         - name: Lettuce
+         - name: Mayo
+      - name: Bacon Brew House Mother Cruncher
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Bacon Brewhouse Sauce
+         - name: Pickles
+         - name: Cheese Sauce
+         - name: Onion Tanglers
+         - name: Bacon
+         - name: Bacon Chips
+      - name: Maple Whiskey Mother Cruncher
+        implied_ingredients:
+         - name: Pickles
+         - name: Mayo
+         - name: Bacon
+         - name: Onion Tanglers
+         - name: Cheese
+         - name: Maple Whiskey Sauce
+      - name: Mother Cruncher # This is a virtual item that doesn't exist in the menu. It needs to be resolved by the
+        is_virtual: True
+      # system to one of the mother crunchers
+      - name: Cheese Champ
+       # Double Cheese Champ = Big Buford
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Mustard
+         - name: Onions
+         - name: Cheese
+         - name: Lettuce
+         - name: Tomato
+         - name: Patty
+      - name: Smoky barbecue Cheddar
+        implied_ingredients:
+         - name: Lettuce
+         - name: Patty
+         - name: Cheese Sauce
+         - name: Onion Tanglers
+         - name: Barbecue Sauce
+      - name: Cajun Burger
+        is_dont_carry: True
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Pickles
+         - name: Shredded Lettuce
+         - name: Onions
+         - name: barbecue Sauce
+         - name: Patty
+      - name: Wild West Burger
+        implied_ingredients:
+        - name: Classic Bun
+        - name: Cholula Chipotle Hot Sauce
+        - name: Cheese
+        - name: Barbecue Sauce
+        - name: Onion Tanglers
+        - name: Patty
+      - name: Spicy Chicken Flat bread Sandwich
+        implied_ingredients:
+        - name: Cheese
+        - name: Lettuce
+        - name: Tomato
+      - name: Sweet Onion Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Sweet Onion Sauce
+         - name: Cheese
+         - name: Onions
+         - name: Onion Tanglers
+         - name: Patty
+      - name: A1 Swiss Burger
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Swiss Cheese
+         - name: A1 Steak Sauce
+         - name: Pickles
+         - name: Patty
+      - name: Bacon Sourdough Mother Cruncher Melt
+        implied_ingredients:
+         - name: Sourdough Bun
+         - name: Bacon
+         - name: Swiss Cheese
+         - name: Mayo
+         - name: Cheese Sauce
+         - name: Ketchup
+         - name: Grilled Onions
+      - name: Cheddar Mother Cruncher Melt
+        implied_ingredients:
+         - name: Cheddar Bun
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Mustard
+         - name: Swiss Cheese
+         - name: Cheese
+         - name: Cheese Sauce
+         - name: Lettuce
+         - name: Garlic Parmesan Sauce
+      - name: Tangled Barbecue Swiss Burger
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Barbecue Sauce
+         - name: Onion Tanglers
+         - name: Swiss Cheese
+         - name: Patty
+      - name: Bacon Cheesy Buford
+        implied_ingredients:
+         - name: Texas Toast
+         - name: Cheese Sauce
+         - name: Ketchup
+         - name: Swiss Cheese
+         - name: Patty
+         - name: Bacon
+         - name: Cheese
+      - name: Cheesiest Grilled Cheese burger
+        implied_ingredients:
+         - name: Texas Toast
+         - name: Cheese Sauce
+         - name: Ketchup
+         - name: Swiss Cheese
+         - name: Patty
+         - name: Cheese
+         - name: Patty
+      - name: Cheesiest Grilled Cheese Spicy Chicken
+        implied_ingredients:
+         - name: Texas Toast
+         - name: Cheese Sauce
+         - name: Ketchup
+         - name: Swiss Cheese
+         # - name: Spicy Chicken Fillet # need to decide if we need to detail this ingredient
+         - name: Cheese
+      - name: Barbecue Brisket Melt
+        implied_ingredients:
+         - name: Texas Toast
+         - name: Mayo
+         - name: Barbecue Sauce
+         - name: Pickles
+         - name: Onions
+         - name: Cheese
+         - name: Patty # small patty
+         - name: Brisket
+         - name: Burnt Ends
+      - name: Brisket Bosswich # upcoming event item ingredients to follow
+        implied_ingredients:
+         - name: Texas Toast
+         - name: Mayo
+         - name: Barbecue Sauce
+         - name: Pickles
+         - name: Onions
+         - name: Cheese
+         - name: Patty # large patty
+         - name: Brisket
+         - name: Burnt Ends
+      - name: Honey Barbecue Bacon Burger
+        implied_ingredients:
+         - name: Patty
+         - name: Cheese
+         - name: Bacon
+         - name: Grilled Onions
+         - name: Honey Bourbon Barbecue Sauce
+         - name: Classic Bun
+      - name: Fully Loaded Fry Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Fries ingredient
+         - name: Ranch Sauce
+         - name: Bacon Chips
+         - name: Cheese Sauce
+         - name: Patty
+      - name: Bacon Ranch Burger
+        implied_ingredients:
+         - name: Bun
+         - name: Ranch Sauce
+         - name: Pickles
+         - name: Bacon
+         - name: Cheese
+         - name: Patty
+      - name: Philly Cheese Steak Burger
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Mayo
+         - name: Grilled Onions
+         - name: Philly Steak
+         - name: Swiss Cheese
+         - name: Patty
+      - name: Philly Cheese Steak Bosswich
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Mayo
+         - name: Grilled Onions
+      #   - name: Philly Steak
+         - name: Swiss Cheese
+         - name: Cheese
+         - name: Patty # large patty
+      - name: Barbecue Pretzel Double Stack
+        implied_ingredients:
+         - name: Pretzel Bun
+         - name: Mayo
+         - name: Barbecue sauce
+         - name: Bacon
+         - name: Onion Tanglers
+         - name: Cheese
+         - name: Patty # large patty
+      - name: Cheesy Egg Sandwich
+        implied_ingredients:
+         - name: Mayo
+         - name: Egg
+         - name: Cheese
+      - name: Bacon and Egg Sandwich
+        implied_ingredients:
+         - name: Mayo
+         - name: Egg
+         - name: Cheese
+         - name: Bacon
+      - name: Barbecue Jacked Burger
+        implied_ingredients:
+         - name: Patty
+         - name: Mayo
+         - name: Barbecue Sauce
+         - name: Grilled Onions
+         - name: Pepper Jacked Cheese
+
+  - with_template: clucker sandwich template
+    items:
+      - name: clucker sandwich # This is a virtual item that doesn't exist in the menu.
+        is_virtual: True
+      - name: Garlic Swiss Clucker
+        implied_ingredients:
+          - name: Chicken Patty
+          - name: Premium Bun
+          - name: Onion Tanglers
+          - name: Swiss Cheese
+      - name: Cheesy Bacon Clucker
+        implied_ingredients:
+          - name: Chicken Patty
+          - name: Premium Bun
+          - name: Pickles
+          - name: Bacon
+          - name: Cheese Sauce
+          - name: Cheese
+  - with_template: single sandwich template # Sandwiches that only come in single
+    items:
+      - name: Finish Line Burger
+        implied_ingredients:
+          - name: Premium Bun
+          - name: Patty
+          - name: Cheese
+          - name: Pickles
+          - name: Secret Sauce
+          - name: Onion Tanglers
+
+
+  - with_template: double sandwich template # Sandwiches that only come in double
+    items:
+      - name: Texas Barbecue Double 
+        implied_ingredients:
+          - name: Patty
+          - name: Cheese
+          - name: Pickles
+          - name: Barbecue Sauce
+          - name: Garlic Texas Toast
+      - name: Buckle Up Buford
+        implied_ingredients:
+          - name: Patty
+          - name: Fry Seasoned Onion Petals Ingredient
+          - name: Cheese
+          - name: Grilled Onions
+          - name: Pickles
+          - name: Barbecue Sauce
+          - name: Garlic Texas Toast
+      - name: Roadhouse Bacon Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Cheese
+         - name: Bacon
+         - name: Ranch Sauce
+         - name: Cheese Sauce
+         - name: Sweet and Smoky barbecue Sauce
+         - name: Onion Tanglers
+         - name: Patty
+      - name: TPain Cheesy Bacon Barbecue Buford
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Cheese Sauce
+         - name: Bacon
+         - name: Barbecue Sauce
+         - name: Swiss Cheese
+      - name: Double barbecue Bacon Cheese burger
+        implied_ingredients:
+         - name: Patty
+         - name: Cheese
+         - name: Bacon
+         - name: Onion Tanglers
+         - name: Barbecue Sauce
+      - name: Super Loaded Buford
+        implied_ingredients:
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Bacon
+         - name: Cheese
+         - name: Grilled Onions
+         - name: Onion Tanglers
+         - name: Patty
+      - name: Cheddar Buford
+        is_dont_carry: True
+        implied_ingredients:
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Mustard
+         - name: Swiss Cheese
+         - name: Cheese
+         - name: Lettuce
+         - name: Patty
+      - name: Fried Mushroom Buford # currently, not on the menu
+        is_dont_carry: True
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Swiss Cheese
+         - name: Mayo
+         - name: Mushroom Sauce
+         - name: Grilled Onions
+         - name: Sweet and Smoky barbecue Sauce
+         - name: Pickles
+         - name: Onions
+         - name: Fried Mushrooms
+         - name: Patty
+      - name: Bistro Buford
+        is_dont_carry: True
+        implied_ingredients:
+          - name: Patty
+      - name: Bacon Swiss Buford
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Bacon
+         - name: Swiss Cheese
+         - name: Shredded Lettuce
+         - name: Tomato
+         - name: Onions
+         - name: Mayo
+         - name: Ketchup
+         - name: Mustard
+         - name: Pickles
+         - name: Patty
+      - name: Double Bacon Tangler Burger # currently, not on the menu
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Bacon Chips
+         - name: Peppercorn Mayo
+         - name: Onion tanglers
+         - name: Swiss Cheese
+         - name: Patty
+      - name: Steakhouse Double Burger
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Mayo
+         - name: Pickles
+         - name: Onion Tanglers
+         - name: Grilled Onions
+         - name: Bacon
+         - name: A1 Steak Sauce
+         - name: Swiss Cheese
+         - name: Patty
+#      - name: Memphis barbecue Buford
+#        implied_ingredients:
+#         - name: Premium Bun
+#         - name: Mayo
+#         - name: Pickles
+#         - name: Lettuce
+#         - name: Roma Tomatoes
+#         - name: Onion Tanglers
+#         - name: Sweet and Smoky barbecue Sauce
+#         - name: Bacon Jam
+#         - name: Grilled Onions
+#         - name: Cheese
+#         - name: Patty
+      - name: Deep Sea Double
+        # Double Fish = Deep Sea Double
+        implied_ingredients:
+          - name: Classic Bun
+          - name: Tartar Sauce
+          - name: Lettuce
+          - name: Cheese
+      - name: Barbecue Baconzilla
+        implied_ingredients:
+          - name: Premium Bun
+          - name: Onion Tanglers
+          - name: Bacon
+          - name: Cheese
+          - name: Cheese Sauce
+          - name: Sweet and Smoky barbecue Sauce
+          - name: Pickles
+          - name: Onions
+          - name: Patty
+      - name: Bacon Pepper Jack Buford
+        implied_ingredients:
+          - name: Premium Bun
+          - name: Mayo
+          - name: Pickles
+          - name: Onions
+          - name: Lettuce
+          - name: Tomato
+          - name: Bacon
+          - name: Bacon Chips
+          - name: Barbecue Sauce
+          - name: Pepper Jacked Cheese
+          - name: Patty
+      - name: Sourdough Double Melt
+        implied_ingredients:
+          - name: Sourdough Bun
+          - name: Swiss Cheese
+          - name: Mayo
+          - name: Cheese Sauce
+          - name: Ketchup
+          - name: Grilled Onions
+          - name: Patty
+      - name: Bacon Buford Sourdough Melt
+        implied_ingredients:
+          - name: Sourdough Bun
+          - name: Bacon
+          - name: Swiss Cheese
+          - name: Mayo
+          - name: Cheese Sauce
+          - name: Ketchup
+          - name: Grilled Onions
+          - name: Patty
+      - name: Tots A Lot Buford
+        implied_ingredients:
+          - name: Premium Bun
+          - name: Bacon
+#          - name: Tater Tots # this is an item - can we add it here?
+          - name: Lettuce
+          - name: Cheese
+          - name: Mayo
+          - name: Pickles
+          - name: Ketchup
+          - name: Onions
+          - name: Mustard
+          - name: Tomato
+          - name: Patty
+      - name: Spicy Chicken Deluxe
+        implied_ingredients:
+          - name: Mayo
+          - name: Lettuce
+          - name: Tomato
+          - name: Cheese
+          - name: Bacon
+      - name: Double Bacon Philly Burger
+        implied_ingredients:
+          - name: Premium Bun
+          - name: Mayo
+          - name: Grilled Onions
+          - name: Swiss Cheese
+          - name: Bacon
+          - name: Philly Steak
+          - name: Patty
+      - name: Barbecue Buford
+        implied_ingredients:
+          - name: Patty
+          - name: Fry Seasoned Onion Petals Ingredient
+          - name: Cheese
+          - name: Grilled Onions
+          - name: Pickles
+          - name: Barbecue Sauce
+          - name: Garlic Texas Toast
+          - name: Pepper Jacked Cheese
+          - name: barbecue Sauce
+          - name: Mayo
+      - name: Barbecue Double
+        implied_ingredients:
+          - name: Patty
+          - name: Cheese
+          - name: Pickles
+          - name: Barbecue Sauce
+          - name: Garlic Texas Toast
+          - name: Mayo
+
+  - with_template: double/triple patty template
+    items:
+      - name: Big Buford
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Mustard
+         - name: Onions
+         - name: Cheese
+         - name: Lettuce
+         - name: Tomato
+         - name: Patty
+      - name: Smoky barbecue Bacon Buford
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Sweet and Smoky barbecue Sauce
+         - name: Pickles
+         - name: Onions
+         - name: Bacon
+         - name: Cheese
+         - name: Lettuce
+         - name: Tomato
+         - name: Patty
+         - name: Mayo
+      - name: Baconzilla
+        # Baconator = Baconzilla
+        implied_ingredients:
+         - name: Premium Bun
+         - name: Mayo
+         - name: Ketchup
+         - name: Bacon
+         - name: Cheese
+         - name: Cheese Sauce
+         - name: Patty
+
+  - with_template: single/double sandwich template
+    items:
+      - name: hamburger # This is a virtual item that doesn't exist in the menu. It needs to be resolved by the system
+        is_virtual: True
+        properties:
+          - name: Is Regular
+      - name: Cheese burger # This is a virtual item that doesn't exist in the menu. It needs to be resolved to
+#        is_virtual: True
+        properties:
+          - name: Is Classic
+      - name: Fry Lovers Burger
+        implied_ingredients:
+         - name: Fries ingredient
+         - name: Classic Bun
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Mustard
+         - name: Cheese
+         - name: Patty
+      - name: Brisket Sandwich # Virtual item that should be resolved to either Barbecue Brisket Melt or Brisket Bosswich
+        is_virtual: True
+      - name: Checker Burger # includes also the "checker burger bacon cheese"
+        implied_ingredients: # NOTE: the double checker burger also includes cheese
+          - name: Classic Bun
+          - name: Mayo
+          - name: Ketchup
+          - name: Pickles
+          - name: Mustard
+          - name: Onions
+          - name: Lettuce
+          - name: Tomato
+          - name: Patty
+          - name: Cheese
+            when_properties_set:
+              - name: single/double patty
+                values:
+                  - double
+#      - name: Rally Burger # alias for checker burger
+#        implied_ingredients:
+#         - name: Classic Bun
+#         - name: Mayo
+#         - name: Ketchup
+#         - name: Pickles
+#         - name: Mustard
+#         - name: Onions
+#         - name: Lettuce
+#         - name: Tomato
+#         - name: Patty
+      - name: Chili Cheese Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Cheese # Confirming if this is American Cheese or Cheese Sauce
+         - name: Chili
+         - name: Ketchup
+         - name: Pickles
+         - name: Mustard
+         - name: Patty
+      - name: Chili Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Chili
+         - name: Patty
+      - name: Bacon Cheddar Crisp
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Onions
+         - name: Bacon Chips
+         - name: Bacon
+         - name: Ketchup
+         - name: Cheese Sauce
+      - name: Olive Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Lettuce
+         - name: Tomato
+         - name: Onions
+         - name: Pickles
+         - name: Ketchup
+         - name: Mayo
+         - name: Mustard
+         - name: Olives
+         - name: Patty
+      - name: Mushroom Swiss Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Swiss Cheese
+         - name: Mushroom Sauce
+         - name: Patty
+      - name: Fish Sandwich
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Tartar Sauce
+         - name: Lettuce
+      - name: Spicy Chicken
+        implied_ingredients: # NOTE: the double spicy chicken also includes cheese
+         - name: Classic Bun
+         - name: Mayo
+         - name: Lettuce
+         - name: Cheese
+           when_properties_set:
+             - name: single/double patty
+               values:
+                 - double
+        # Spicy Chicken Deluxe = Double Spicy Chicken
+      - name: Crispy Chicken # Virtual item that should be resolved to one of the chicken sandwiches
+        # Includes also "chicken sandwich" as a readable name
+        is_virtual: True
+      - name: Jacked Barbecue Cheese Burger
+        implied_ingredients:
+         - name: Classic Bun
+         - name: Mayo
+         - name: Barbecue Sauce
+         - name: Pepper Jacked Cheese
+         - name: Grilled Onions
+         - name: Patty
+      - name: Classic Burger
+        implied_ingredients:
+         - name: Bun
+         - name: Mayo
+         - name: Ketchup
+         - name: Pickles
+         - name: Onions
+         - name: Lettuce
+         - name: Mustard
+         - name: Patty
+         - name: Cheese
+           when_properties_set:
+             - name: single/double patty
+               values:
+                 - double        
+
+  - with_template: other sandwich template
+    items:
+      - name: hot dog
+        # Grilled hot dog = hot dog
+        properties:
+          - name: Chili Dog Quantity
+        default_properties:
+          - name: Chili Dog Quantity
+            value: "1"
+        implied_ingredients:
+          - name: Ketchup
+          - name: Mustard
+      - name: Chili Dog
+        # Coney = Chili Dog
+        # Poney Dogs = Chili Dog
+        properties:
+          - name: Chili Dog Quantity
+        default_properties:
+          - name: Chili Dog Quantity
+            value: "1"
+        implied_ingredients:
+         - name: Ketchup
+         - name: Mustard
+         - name: Onions
+         - name: Chili
+#        properties:
+#         - name: Chili hot dog Quantity
+      - name: Chili Cheese Dog
+        implied_ingredients:
+          - name: Ketchup
+          - name: Mustard
+          - name: Onions
+          - name: Chili
+          - name: Cheese Sauce
+        properties:
+          - name: Chili Dog Quantity
+        default_properties:
+          - name: Chili Dog Quantity
+            value: "1"
+      - name: Cheese Dog
+        implied_ingredients:
+          - name: Ketchup
+          - name: Mustard
+          - name: Onions
+          - name: Cheese Sauce
+        properties:
+          - name: Chili Dog Quantity
+        default_properties:
+          - name: Chili Dog Quantity
+            value: "1"
+      - name: Corn dog # unavailable item that is usually ordered by mistake instead of chili dog
+        is_dont_carry: True
+        implied_ingredients:
+          - name: Ketchup
+          - name: Mustard
+        properties:
+          - name: Chili Dog Quantity
+        default_properties:
+          - name: Chili Dog Quantity
+            value: "1"
+      - name: Texas barbecue Chicken Tender Pile Up
+        implied_ingredients:
+#         - name: Fries ingredient #it exists but is almost never modified by the user. The simulation
+          #          # modification to this looks weird
+         - name: Cheese Sauce
+         - name: Onions
+         - name: barbecue Sauce
+         - name: Jalapenos
+      - name: Chicken Tender Club Sandwich
+        implied_ingredients:
+         - name: Mayo
+         - name: Pickles
+         - name: Lettuce
+         - name: Tomato
+         - name: Bacon
+         - name: Cheese
+      - name: Chicken Tender Sandwich
+        implied_ingredients:
+         - name: Mayo
+         - name: Pickles
+      - name: Fry Seasoned Chicken Tender Wrap
+        implied_ingredients:
+#         - name: tenders - not mentioned since it is an item
+         - name: Lettuce
+         - name: Ranch Sauce
+         - name: Shredded Cheddar Cheese
+     #    - name: Tortilla # Flour Tortilla
+      - name: Bayou Tender Stack
+        implied_ingredients:
+         - name: Sweet and Smoky Barbecue Sauce
+         - name: Cheese Sauce
+         - name: Onion Tanglers
+         - name: Jalapenos
+  - with_template: dipping template
+    items:
+      - name: Kid's Chicken Bites
+        solo_permitted: False # Not supported yet in the simulation
+      - name: Chicken Bites and Fries Box
+        # Popcorn Chicken = Chicken Bites and Fries Box
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+          - name: second dipping slot
+            ingredient_group: regular dippings group
+            when_properties_set:
+              - name: Chicken Box Size
+                values:
+                  - Half Pound
+        properties:
+         - name: Chicken Box Size
+      - name: Tenders
+        # Nuggets = Tenders
+        ingredient_slots:
+          - name: dipping slot
+            ingredient_group: regular dippings group
+            when_properties_set:
+              - name: Tenders Style
+                values:
+                  - classic
+          - name: second dipping slot
+            ingredient_group: regular dippings group
+            when_properties_set:
+              - name: Tenders Style
+                values:
+                  - classic
+              - name: Tender Quantity
+                values:
+                  - "5"
+                  - "8"
+        properties:
+         - name: Tender Quantity
+         - name: Tenders Style
+        default_properties:
+           - name: Tenders Style # This isn't always a default. In the simulation we sometimes remove it
+             value: Classic
+      - name: Chicken Nuggets # virtual item
+        is_virtual: True
+        properties:
+          - name: Tender Quantity
+          - name: Tenders Style
+          - name: Chicken Box Size
+        default_properties:
+           - name: Tenders Style # This isn't always a default. In the simulation we sometimes remove it
+             value: Classic
+      - name: Wings
+        properties:
+         - name: Wing Quantity
+         - name: Wing Flavor
+
+      - name: Buford Bites # 4pc and it doesn't come with dipping sauce, comes in 1 size
+
+      - name: Cheese Steak Bites # 4pc and it doesn't come with dipping sauce, comes in 1 size
+#       implied ingredients: for future reference
+#         - name: Mayo
+#         - name: Ketchup
+#         - name: Pickles
+#         - name: Mustard
+#         - name: Onions
+#         - name: Cheese
+#         - name: Lettuce
+#         - name: Tomato
+
+      - name: Boneless Wings
+        properties:
+        - name: Wing Quantity
+          constraints:
+            - type: "excludes"
+              values:
+                - '20'
+            - type: "alias"
+              alias: large
+              value: '10'
+        - name: Wing Flavor
+
+      - name: Fries
+        properties:
+          - name: V/S/M/L/XL Size
+        # Seasoned Fries = Fries
+        # Checker's Fries = Fries
+        implied_ingredients:
+          - name: Salt
+      - name: Curly Fries # Unavailable item in Checkers
+        is_dont_carry: True
+        properties:
+          - name: V/S/M/L/XL Size
+            constraints:
+              - type: "alias"
+                alias: Regular
+                value: Small
+
+      - name: Fry lovers fry
+        properties:
+          - name: V/S/M/L/XL Size
+            constraints:
+              - type: "exclusive"
+                values:
+                  - Extra Large
+        default_properties:
+          - name: V/S/M/L/XL Size
+            value: Extra Large
+        implied_ingredients:
+          - name: Salt
+
+      - name: Sweet Potato Fries
+
+      - name: Monsterella Stix
+        # Cheese Sticks = Monsterella Stix
+        properties:
+          - name: Monsterella Piece Quantity
+        implied_ingredients:
+          - name: Marinara Sauce
+
+      - name: Sauced Chicken Bites and Fries Box
+        properties:
+        - name: Chicken Box Size
+        - name: Sauced Chicken Bites Flavor
+
+  - with_template: s/l size fries template
+    items:
+      - name: Chili Fries
+        implied_ingredients:
+          - name: Chili
+      - name: Chili Cheese Fries
+        implied_ingredients:
+          - name: Cheese Sauce
+          - name: Chili
+      - name: Fully Loaded Fries
+        implied_ingredients:
+          - name: Cheese Sauce
+          - name: Ranch Sauce
+          - name: Bacon Chips
+      - name: Garlic Parmesan Fries
+        implied_ingredients:
+          - name: Cheese Sauce
+          - name: Bacon Chips
+      - name: Cheese Fries
+        implied_ingredients:
+          - name: Cheese Sauce
+      - name: Brisket Loaded Fries
+        implied_ingredients:
+#          - name: Fries
+          - name: Onions
+          - name: Pickles
+          - name: Cheese Sauce
+          - name: Barbecue Sauce
+          - name: Burnt Ends
+      - name: Philly Cheese Steak Loaded Fries
+        implied_ingredients:
+          - name: Cheese Sauce
+        #  - name: Philly Steak # waiting if this can also be modified in this item
+          - name: Bacon Chips
+      - name: Texas Loaded Fries
+        implied_ingredients:
+          - name: Cheese Sauce
+          - name: Jalapenos
+          - name: Bacon Chips
+
+  - name: Shake
+    accepted_ingredient_groups:
+      - dessert toppings group
+    implied_ingredients:
+     - name: whipped cream
+    properties:
+     - name: Shake Flavor
+     - name: Milkshake Size # Updated with XL size
+       constraints:
+        - type: "alias"
+          alias: Regular
+          value: Small
+
+  - name: Sundae
+    # Stacker = Sundae
+    ingredient_slots:
+      - name: Sundae Main Ingredient
+        ingredient_group: sundae main ingredient group
+    implied_ingredients:
+     - name: Cheesecake Ingredient
+     - name: Golden Graham
+    accepted_ingredients:
+      - name: Fudge Ingredient
+      - name: Caramel Ingredient
+      - name: Strawberry Ingredient
+      - name: Choco Ingredient
+
+  - name: Ice Cream
+    # Ice Cream = Soft Serve
+    accepted_ingredient_groups:
+     - dessert toppings group
+    properties:
+     - name: Ice Cream Flavor
+     - name: Ice Cream Container
+
+  - name: Funnel Cake Fries
+    implied_ingredients:
+     - name: Powder Sugar
+    accepted_ingredient_groups:
+     - sweet dippings ingredients group
+
+  - name: Choco Chip Brookie
+    # Brownie Cookie = Choco Chip Brookie
+
+  - name: Choco Chip Brookie with Vanilla
+    # Brookie with Soft Serve = Choco Chip Brookie with Vanilla
+    # Brookie with Ice Cream = Choco Chip Brookie with Vanilla
+
+  - name: Fry lovers # virtual item that needs to be resolved either to "Fry lovers Fry" OR "Fry lovers burger"
+    is_virtual: True
+    properties:
+      - name: V/S/M/L/XL Size # like the fry lovers fry
+        constraints:
+          - type: "exclusive"
+            values:
+              - Extra Large
+      - name: Single/Double Patty
+    default_properties:
+      - name: V/S/M/L/XL Size
+        value: Extra Large
+      - name: Single/Double Patty
+        value: Single
+
+  - name: Fried Mushroom Side
+    implied_ingredients:
+      - name: Fried Mushrooms
+      - name: Ranch Sauce
+
+  - name: Apple Pie
+    implied_ingredients:
+      - name: Cinnamon
+      - name: Powder Sugar
+
+  - name: Bowl of Chili
+    properties:
+      - name: S/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+
+
+  #  - name: Garlic Stix and Fries Box
+
+  - name: Taco
+
+  - name: Bag of Ice
+
+  - name: Coupon # virtual item
+    is_virtual: True
+
+  - name: Cup of Ice
+    properties:
+      - name: S/M/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+
+  - name: Cup of Mushrooms
+  - name: Fry Seasoned Onion Petals
+  - name: Fry Seasoned Onion Fries
+  - name: Fried Strawberry Cheesecake Bites
+    implied_ingredients:
+      - name: Powder Sugar
+
+  - name: Fried Bites # virtual item that needs to be resolved either to chicken bites or fried strawberry bites
+    is_virtual: true
+
+  - name: Water
+    properties:
+      - name: S/M/L Size # This property is only relevant for the cup container. Bottles don't have a size property
+        constraints:
+        - type: "alias"
+          alias: Regular
+          value: Small
+      - name: Water Container
+    default_properties:
+      - name: S/M/L Size
+        value: small
+      - name: Water Container # This isn't always a default. In the simulation we sometimes remove it
+        value: cup
+
+    accepted_ingredients:
+      - name: ice # Relevant only in the cup
+
+  - name: Grilled chicken # unavailable item
+    is_dont_carry: True
+#  - name: Dollar burger # unavailable item
+  - name: Onion rings # unavailable item
+    is_dont_carry: True
+
+  - name: Small Chicken Bites
+
+#  - name: 5pc Medium Buffalo Side
+  - name: Coke # outside of the template as we do not want to alias the regular
+    properties:
+      - name: V/S/M/L Size
+        constraints:
+          - type: "excludes"
+            values:
+              - Value
+    accepted_ingredients:
+      - name: ice
+    implied_ingredients:
+      - name: ice
+
+  - name: Tea # outside of the template as we do not want to alias the regular
+    properties:
+      - name: V/S/M/L Size
+        constraints:
+          - type: "excludes"
+            values:
+              - Value
+      - name: Tea Flavor
+    accepted_ingredients:
+      - name: ice
+    implied_ingredients:
+      - name: ice
+
+  - with_template: drink template
+    items:
+     - name: Ale Eight
+     - name: Diet Ale Eight
+     - name: Diet Coke
+     - name: Coke Zero
+     - name: Cherry Coke
+     - name: Sprite
+     - name: Mister Pibb
+     - name: Doctor Pepper # unavailable
+     - name: Diet Doctor Pepper # unavailable
+       is_dont_carry: True
+     - name: Barq's root beer
+     - name: Soda # virtual item
+       is_virtual: true
+       properties:
+         - name: Soda Flavor
+     - name: Fanta
+       properties:
+         - name: Fanta Flavor
+     - name: Lemonade
+       # Minute Maid = Lemonade
+     - name: Fruit Punch
+       # hi c = Fruit Punch
+     - name: Powerade
+     - name: Hi C Orange # Also alias for orange juice
+     - name: Mellow Yellow
+     - name: Arnold Palmer
+       # Half Lemonade Half Sweet = Arnold Palmer
+     - name: pepsi # unavailable item.needs to be replaced by coke
+       is_dont_carry: True
+     - name: diet pepsi # unavailable item.needs to be replaced by diet coke
+       is_dont_carry: True
+     - name: strawberry lemonade # unavailable item
+       is_dont_carry: True
+     - name: seven up # unavailable item - replace by sprite
+       is_dont_carry: True
+     - name: mountain dew # unavailable item - replace by sprite
+       is_dont_carry: True
+     - name: sierra mist # unavailable item - replace by sprite
+       is_dont_carry: True
+     - name: missing diet sprite variants # unavailable item
+       is_dont_carry: True
+     - name: smoothie # unavailable item - usually a mistake with slushie
+       is_dont_carry: True
+       properties:
+         - name: Slushie Flavor
+     - name: coffee # unavailable item
+       is_dont_carry: True
+     - name: apple juice # unavailable item
+       is_dont_carry: True
+     - name: juice # virtual item
+       is_virtual: True
+     - name: drink # Virtual item - representing the user wants some general drink
+       is_virtual: True
+       properties:
+         - name: Fanta Flavor
+  - name: Slushie
+    # Chill Stop = Slushie
+    properties:
+      - name: Slushie Flavor
+      - name: S/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    accepted_ingredients:
+      - name: Whipped cream
+
+  - name: Fanta Slushie
+    # Chill Stop = Fanta Slushie
+    properties:
+     - name: Fanta Slushie Flavor
+     - name: S/L Size
+       constraints:
+        - type: "alias"
+          alias: Regular
+          value: Small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    accepted_ingredients:
+     - name: Whipped cream
+
+  - name: Fruity Freeze Slushie
+    # Chill Stop = Fruity Freeze Slushie
+    properties:
+     - name: Fruity Freeze Slushie Flavor
+     - name: S/L Size
+       constraints:
+        - type: "alias"
+          alias: Regular
+          value: Small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    implied_ingredients:
+     - name: Mango Topping
+    accepted_ingredients:
+      - name: Whipped cream
+
+  - name: Pina Colada Slushie
+    properties:
+      - name: Pina Colada Slushie Flavor
+      - name: S/L Size
+        constraints:
+          - type: "alias"
+            alias: Regular
+            value: Small
+    default_properties:
+      - name: S/L Size
+        value: Small
+    accepted_ingredients:
+      - name: Energy Shot
+
+  - with_template: kid's sandwich template
+    items:
+     - name: Kid's Burger
+       implied_ingredients:
+         - name: Mustard
+         - name: Ketchup
+         - name: Pickles
+     - name: Kid's Cheese burger
+       implied_ingredients:
+         - name: Mustard
+         - name: Ketchup
+         - name: Pickles
+         - name: Cheese
+     - name: Kid's hot dog
+       implied_ingredients:
+         - name: Mustard
+         - name: Ketchup
+ 
+  # other unvailable items
+  - name: breaded wings
+    is_dont_carry: True
+  - name: burrito
+    is_dont_carry: True
+  - name: frosty
+    is_dont_carry: True
+  - name: jalapeno poppers
+    is_dont_carry: True
+  - name: mac and cheese
+    is_dont_carry: True
+  - name: mashed potatoes
+    is_dont_carry: True
+  - name: salad
+    is_dont_carry: True
+  - name: senior discounts
+    is_dont_carry: True
+  - name: tater tots
+    is_dont_carry: True
+  - name: whopper
+    is_dont_carry: True
